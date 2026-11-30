@@ -4,6 +4,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client._ADT.Guidebook.Lazy;
 
+[Virtual]
 public class ADTLazyList : BoxContainer
 {
     private const int MaterializePerPass = 8;

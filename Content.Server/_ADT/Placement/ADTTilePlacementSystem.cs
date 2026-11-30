@@ -6,7 +6,7 @@ using Robust.Shared.Network.Messages;
 
 namespace Content.Server._ADT.Placement;
 
-public sealed class ADTTilePlacementSystem : EntitySystem
+public sealed partial class ADTTilePlacementSystem : EntitySystem
 {
     [Dependency] private SharedMapSystem _map = default!;
     [Dependency] private SharedTransformSystem _transform = default!;

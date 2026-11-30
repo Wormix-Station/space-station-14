@@ -10,7 +10,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client._ADT.Guidebook.Lazy;
 
 [UsedImplicitly]
-public sealed class GuideADTReagentGroupEmbed : ADTLazyList, IDocumentTag
+public sealed partial class GuideADTReagentGroupEmbed : ADTLazyList, IDocumentTag
 {
     private const float EstimatedHeight = 150f;
 

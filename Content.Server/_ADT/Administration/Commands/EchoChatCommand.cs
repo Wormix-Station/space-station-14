@@ -14,7 +14,7 @@ using System.Linq;
 namespace Content.Server._ADT.Administration.Commands;
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed class EchoChatCommand : LocalizedEntityCommands
+public sealed partial class EchoChatCommand : LocalizedEntityCommands
 {
     [Dependency] private IEntityManager _entManager = default!;
     [Dependency] private IPlayerManager _playerManager = default!;

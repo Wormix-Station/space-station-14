@@ -47,7 +47,7 @@ public sealed class ADTTileSpawnEntry
     }
 }
 
-public sealed class ADTTileSpawnIndex
+public sealed partial class ADTTileSpawnIndex
 {
     [Dependency] private ITileDefinitionManager _tiles = default!;
 

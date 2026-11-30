@@ -41,7 +41,7 @@ public sealed class ADTDecalSpawnItem
     }
 }
 
-public sealed class ADTDecalSpawnIndex
+public sealed partial class ADTDecalSpawnIndex
 {
     [Dependency] private IPrototypeManager _prototypes = default!;
 
