@@ -15,7 +15,7 @@ using static Robust.Client.UserInterface.Controls.BaseButton;
 namespace Content.Client._ADT.SpawnMenu;
 
 [UsedImplicitly]
-public sealed class ADTEntitySpawningUIController : UIController
+public sealed partial class ADTEntitySpawningUIController : UIController
 {
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private ILogManager _log = default!;

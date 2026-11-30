@@ -12,7 +12,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client._ADT.Guidebook.Lazy;
 
 [UsedImplicitly]
-public sealed class GuideADTMicrowaveGroupEmbed : ADTLazyList, IDocumentTag
+public sealed partial class GuideADTMicrowaveGroupEmbed : ADTLazyList, IDocumentTag
 {
     private const float EstimatedHeight = 140f;
     // Wormix-Changes: vanilla recipes default to MicrowaveRecipeType.Microwave, so it is part of the active set

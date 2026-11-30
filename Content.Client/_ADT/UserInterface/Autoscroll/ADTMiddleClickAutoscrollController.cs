@@ -11,7 +11,7 @@ using Robust.Shared.Map;
 namespace Content.Client._ADT.UserInterface.Autoscroll;
 
 [UsedImplicitly]
-public sealed class ADTMiddleClickAutoscrollController : UIController
+public sealed partial class ADTMiddleClickAutoscrollController : UIController
 {
     public const string StyleClassAutoscroll = "ADTAutoscroll";
 

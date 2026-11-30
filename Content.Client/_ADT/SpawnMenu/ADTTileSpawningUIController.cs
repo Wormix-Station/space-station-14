@@ -14,7 +14,7 @@ using static Robust.Client.UserInterface.Controls.BaseButton;
 namespace Content.Client._ADT.SpawnMenu;
 
 [UsedImplicitly]
-public sealed class ADTTileSpawningUIController : UIController
+public sealed partial class ADTTileSpawningUIController : UIController
 {
     [Dependency] private IPlacementManager _placement = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;

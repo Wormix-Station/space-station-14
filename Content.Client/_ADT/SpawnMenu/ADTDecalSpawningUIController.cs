@@ -11,7 +11,7 @@ using static Robust.Client.UserInterface.Controls.BaseButton;
 namespace Content.Client._ADT.SpawnMenu;
 
 [UsedImplicitly]
-public sealed class ADTDecalSpawningUIController : UIController, IOnStateExited<GameplayState>
+public sealed partial class ADTDecalSpawningUIController : UIController, IOnStateExited<GameplayState>
 {
     [Dependency] private IPrototypeManager _prototypes = default!;
 

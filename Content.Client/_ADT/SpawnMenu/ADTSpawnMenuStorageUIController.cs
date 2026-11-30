@@ -14,7 +14,7 @@ using Timer = Robust.Shared.Timing.Timer;
 namespace Content.Client._ADT.SpawnMenu;
 
 [UsedImplicitly]
-public sealed class ADTSpawnMenuStorageUIController : UIController
+public sealed partial class ADTSpawnMenuStorageUIController : UIController
 {
     [Dependency] private IResourceManager _resources = default!;
     [Dependency] private ISerializationManager _serialization = default!;

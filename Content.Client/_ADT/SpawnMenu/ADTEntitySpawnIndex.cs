@@ -102,7 +102,7 @@ public sealed class ADTSpawnListItem
     }
 }
 
-public sealed class ADTEntitySpawnIndex
+public sealed partial class ADTEntitySpawnIndex
 {
     [Dependency] private IComponentFactory _factory = default!;
     [Dependency] private ILocalizationManager _loc = default!;
