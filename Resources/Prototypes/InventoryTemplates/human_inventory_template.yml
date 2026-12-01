@@ -136,7 +136,7 @@
       slotTexture: ears_right
       fullTextureName: template_small
       slotFlags: EARSRIGHT
-      slotGroup: SecondHotbar
+      slotGroup: Extra
       stripTime: 3
       uiWindowPos: 2,1
       strippingWindowPos: 3,0
@@ -145,7 +145,7 @@
       slotTexture: undershirt
       fullTextureName: template_small
       slotFlags: UNDERSHIRT
-      slotGroup: SecondHotbar
+      slotGroup: Extra
       stripTime: 6
       uiWindowPos: 0,3
       strippingWindowPos: 3,2
@@ -154,7 +154,7 @@
       slotTexture: socks
       fullTextureName: template_small
       slotFlags: SOCKS
-      slotGroup: SecondHotbar
+      slotGroup: Extra
       stripTime: 3
       uiWindowPos: 0,1
       strippingWindowPos: 3,3
@@ -163,7 +163,7 @@
       slotTexture: underwear
       fullTextureName: template_small
       slotFlags: UNDERWEAR
-      slotGroup: SecondHotbar
+      slotGroup: Extra
       stripTime: 6
       uiWindowPos: 0,2
       strippingWindowPos: 3,1
@@ -172,7 +172,7 @@
       slotTexture: wrists
       fullTextureName: template_small
       slotFlags: WRISTS
-      slotGroup: SecondHotbar
+      slotGroup: Extra
       stripTime: 3
       uiWindowPos: 1,1
       strippingWindowPos: 3,4
@@ -183,7 +183,7 @@
       slotTexture: plug
       fullTextureName: template_small
       slotFlags: PLUG
-      slotGroup: SecondHotbar
+      slotGroup: Extra
       stripTime: 3
       uiWindowPos: 1,2
       strippingWindowPos: 3,5

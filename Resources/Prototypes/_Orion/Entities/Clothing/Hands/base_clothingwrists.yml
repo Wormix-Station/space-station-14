@@ -3,8 +3,7 @@
   parent: Clothing
   id: ClothingWristsBase
   components:
-  - type: Sprite
-    state: icon
+  - type: Sprite # Orion-Edit: state removed, base has no sprite, children provide their own
   - type: Clothing
     slots: [ wrists ]
   # Goobstation edit start
@@ -19,7 +18,6 @@
   - type: Tag
     tags:
     - WhitelistChameleon
-  - type: Armor
 
 - type: entity
   abstract: true

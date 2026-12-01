@@ -74,6 +74,10 @@
   name: snowjacks boots
   description: Nanotrasen-issue Security combat boots for combat scenarios or combat situations. Now in winter edition.
   components:
+  - type: Sprite
+    sprite: _Goobstation/Clothing/Shoes/Boots/winterbootsjackboot.rsi
+  - type: Clothing
+    sprite: _Goobstation/Clothing/Shoes/Boots/winterbootsjackboot.rsi
   - type: ClothingSlowOnDamageModifier
     modifier: 0.6
 

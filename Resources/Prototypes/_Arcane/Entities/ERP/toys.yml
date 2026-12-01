@@ -309,6 +309,10 @@
   - type: Item
     sprite: _Arcane/ERP/Toys/Dildo/human.rsi
     size: Small
+  - type: Clothing # Arcane-Edit: dildos fit the plug slot like plugs do; hidden when worn (no equipped-PLUG state in RSI)
+    sprite: _Arcane/ERP/Toys/Dildo/human.rsi
+    slots: [ plug ]
+    equipDelay: 3
   - type: Tag
     tags:
     - HumanDildo
@@ -662,6 +666,7 @@
   - type: Clothing
     sprite: _Arcane/ERP/Toys/Plug/anal_plug.rsi
     slots: [ plug ]
+    equipDelay: 3
   - type: Item
     size: Tiny
 

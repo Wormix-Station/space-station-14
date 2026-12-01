@@ -1,0 +1,461 @@
+# Orion-Start: abstract armored hat base, ported from Orion (_Orion hats.yml),
+# traumaDeductions/coverage stripped — not present in this fork's ArmorComponent.
+- type: entity
+  abstract: true
+  parent: [ClothingHeadBase]
+  id: ClothingHeadHatArmoredPlus
+  components:
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.6
+        Slash: 0.6
+        Piercing: 0.6
+        Heat: 0.7
+# Orion-End
+
+- type: entity
+  parent: ClothingHeadHatArmored
+  id: ClothingHeadHatGarrisonCapAdjutant
+  name: adjutant garrisoncap
+  description: A little cotton cap that's just about to fall off his head.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/garrisoncap_adj.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/garrisoncap_adj.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: ClothingHeadHatArmored
+  id: ClothingHeadHatCapAdjutant
+  name: adjutant cap
+  description: Blue and white, suspiciously reminiscent of the captain's.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/adjcap.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/adjcap.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatCommandMaid
+  name: cap
+  description: An exquisite cap for an impeccable person.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/hat_maid.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/hat_maid.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatBowsCommandMaid
+  name: bows cap
+  description: An exquisite cap with bows for an impeccable person.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/hat_maid_bows.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/hat_maid_bows.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatBlackCommandMaid
+  name: black cap
+  description: An exquisite cap for an impeccable person.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/hat_black_maid.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/hat_black_maid.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: ClothingHeadHatCentcom
+  id: ClothingHatBeretBlueShield
+  name: “Blue Shield” Officer's Beret
+  description: A beret designed for “Blue Shield” employees.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/blueshieldhatberet.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/blueshieldhatberet.rsi
+
+- type: entity
+  parent: ClothingHeadHatCentcom
+  id: ClothingHatCapBlueShield
+  name: “Blue Shield” Officer's Cap
+  description: A cap designed for “Blue Shield” employees.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/blueshieldhatcap.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/blueshieldhatcap.rsi
+
+# Sponsor
+
+- type: entity
+  parent: ClothingHeadHatArmoredPlus
+  id: ClothingHatNTRBlackBeret
+  categories: [ HideSpawnMenu ]
+  name: NTR's black beret
+  description: NTR's black beret.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/NTR_beret.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/NTR_beret.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatClownPink
+  categories: [ HideSpawnMenu ]
+  name: pink clown hat
+  description: Pink clown hat.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/clown.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/clown.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatCMO
+  categories: [ HideSpawnMenu ]
+  name: CMO's hat
+  description: CMO's hat.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/CMO_hat.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/CMO_hat.rsi
+
+- type: entity
+  parent: ClothingHeadHatArmoredPlus
+  id: ClothingHatHOSCap
+  categories: [ HideSpawnMenu ]
+  name: HOS' cap.
+  description: HOS' cap.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/HOS_cap.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/HOS_cap.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatQMBlackBeret
+  categories: [ HideSpawnMenu ]
+  name: QM's black beret
+  description: QM's black beret.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/QM_beret.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/QM_beret.rsi
+
+- type: entity
+  parent: ClothingHeadHatCentcom
+  id: ClothingHatSanitar
+  categories: [ HideSpawnMenu ]
+  name: sanitar hat
+  description: Sanitar hat.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/sanitar_hat.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/sanitar_hat.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatBotanist
+  categories: [ HideSpawnMenu ]
+  name: botanical hat
+  description: A wide-brimmed hat for working in the sun.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/botanist.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/botanist.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatCamouflage
+  categories: [ HideSpawnMenu ]
+  name: camouflage hat
+  description: Camouflage hat.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/camouflage.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/camouflage.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatClownCilinder
+  categories: [ HideSpawnMenu ]
+  name: clown's cilinder
+  description: Funny stripped cilinder.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/clown_cilinder.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/clown_cilinder.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatCow
+  categories: [ HideSpawnMenu ]
+  name: cow helmet
+  description: Cow.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/cow.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/cow.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatFishCookBandana
+  categories: [ HideSpawnMenu ]
+  name: cook's fish bandana
+  description: Fish cutter's bandana.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/fish_cook_bandana.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/fish_cook_bandana.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatCookHigh
+  categories: [ HideSpawnMenu ]
+  name: high cook hat
+  description: Probably hides a rat.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/high_cook_hat.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/high_cook_hat.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatCookInclined
+  categories: [ HideSpawnMenu ]
+  name: inclined cook hat
+  description: Inclined cook hat.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/inclined_cook_hat.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/inclined_cook_hat.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatJester
+  categories: [ HideSpawnMenu ]
+  name: jester's hat
+  description: Old-fashioned clown hat.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/jester_hat.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/jester_hat.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatCookRed
+  categories: [ HideSpawnMenu ]
+  name: red cook hat
+  description: Red cook hat.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Sponsor/red_cook_hat.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Sponsor/red_cook_hat.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatFlyAgaric
+  name: fly agaric hat
+  description: A hat resempling a cap of a poisonous mushroom.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/fly_agaric_hat.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/fly_agaric_hat.rsi
+
+# USSP
+
+- type: entity
+  parent: ClothingHeadHatArmored
+  id: ClothingHeadHatUSSPBeretPolice
+  name: policer beret
+  description: A beret with the emblem of USSP police department.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/USSP/police_beret.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/USSP/police_beret.rsi
+
+- type: entity
+  parent: ClothingHeadHatArmored
+  id: ClothingHeadHatUSSPCapPolice
+  name: policer cap
+  description: A beret with the emblem of USSP police department.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/USSP/police_cap.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/USSP/police_cap.rsi
+
+- type: entity
+  parent: ClothingHeadHatArmored
+  id: ClothingHeadHatUSSPInvestigator
+  name: investigator hat
+  description: The investigator's black hat.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/USSP/investigator_hat.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/USSP/investigator_hat.rsi
+
+- type: entity
+  parent: ClothingHeadHatArmored
+  id: ClothingHeadHatUSSPBlueUshanka
+  name: blue ushanka
+  description: Warm fur winter ushanka hat with a USSP police department emblem.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/USSP/blue_ushanka.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/USSP/blue_ushanka.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatUSSPPolicePilotka
+  name: policer pilotka
+  description: A pilotka cap with the emblem of the USSP police department.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/USSP/police_pilotka.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/USSP/police_pilotka.rsi
+
+# Lovemate
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHatOficerCapLovemate
+  name: officer cap
+  description: Stop, you scum! You're arrested!
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/officer_cap.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/officer_cap.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadbandCat
+  name: cat headband
+  description: A headband with cat ears.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/headband_cat.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/headband_cat.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadbandCow
+  name: cow headband
+  description: A decorative headband with cow ears and horns.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/headband_cow.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/headband_cow.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadbandDog
+  name: dog headband
+  description: A soft headband that mimics dog ears.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/headband_dog.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/headband_dog.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadbandFox
+  name: fox headband
+  description: A red headband with fluffy fox ears.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/headband_fox.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/headband_fox.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadbandKitsune
+  name: kitsune headband
+  description: A traditional element of a costume in the style of a mythical fox.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/headband_kitsune.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/headband_kitsune.rsi
+
+# Command
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatMaidFura
+  name: maid cap
+  description: A neat cap fitting for a head maid.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/maid_fura.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/maid_fura.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatPolicemanHat
+  name: policeman hat
+  description: A strict police cap. Respect the law!
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/policeman_hat.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/policeman_hat.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatNurseCap
+  name: nurse cap
+  description: A white cap with a red cross. For real angels of mercy.
+  components:
+  - type: Sprite
+    sprite: _Arcane/Clothing/Head/Hats/nurse_cap.rsi
+  - type: Clothing
+    sprite: _Arcane/Clothing/Head/Hats/nurse_cap.rsi
