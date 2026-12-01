@@ -15,7 +15,10 @@
   - Glasses
   - AssistiveItems
   - SurvivalMedical
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   - WLCMOGlasses # WL-Changes: Glasses add
   # - ChiefMedicalOfficerJobTrinkets
@@ -39,7 +42,10 @@
   - Glasses
   - AssistiveItems
   - SurvivalMedical
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   - MedicalDoctorNeck # WL-Changes
   # - MedicalDoctorJobTrinkets
@@ -58,7 +64,10 @@
   - Glasses
   - AssistiveItems
   - SurvivalMedical
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   # - MedicalInternJobTrinkets
   - GroupSpeciesBreathToolMedical
@@ -79,7 +88,10 @@
   - Glasses
   - AssistiveItems
   - SurvivalMedical
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   # - ChemistJobTrinkets
   - GroupSpeciesBreathToolMedical
@@ -101,7 +113,10 @@
   - Glasses
   - AssistiveItems
   - SurvivalMedical
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   # - ParamedicJobTrinkets
   - GroupSpeciesBreathToolMedical

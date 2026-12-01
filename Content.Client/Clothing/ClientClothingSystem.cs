@@ -45,6 +45,14 @@ public sealed partial class ClientClothingSystem : ClothingSystem
         {"pocket1", "POCKET1"},
         {"pocket2", "POCKET2"},
         {"suitstorage", "SUITSTORAGE"},
+        // Orion-Start
+        {"earsright", "EARSRIGHT"},
+        {"underwear", "UNDERWEAR"},
+        {"undershirt", "UNDERSHIRT"},
+        {"socks", "SOCKS"},
+        {"wrists", "WRISTS"},
+        // Orion-End
+        {"plug", "PLUG"}, // Arcane
     };
 
     [Dependency] private IResourceCache _cache = default!;
@@ -334,6 +342,16 @@ public sealed partial class ClientClothingSystem : ClothingSystem
         var slotLayerExists = _sprite.LayerMapTryGet((equipee, sprite), insertionSlot, out var index, false);
         if (!slotLayerExists && insertionSlot != slot)
             slotLayerExists = _sprite.LayerMapTryGet((equipee, sprite), slot, out index, false);
+
+        // Orion-Edit-Start: Keep underwear below the jumpsuit after upstream removed its dedicated layer bookmarks.
+        if (!slotLayerExists &&
+            (slot is "underwear" or "undershirt" or "socks") &&
+            _sprite.LayerMapTryGet((equipee, sprite), Jumpsuit, out index, false))
+        {
+            index--;
+            slotLayerExists = true;
+        }
+        // Orion-Edit-End
 
         if (slotLayerExists && ev.InsertionSlot != null && !ev.InsertBeforeSlot &&
             inventorySlots.VisualLayerKeys.TryGetValue(insertionSlot, out var targetLayers))
