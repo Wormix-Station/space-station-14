@@ -18,6 +18,12 @@
     - Felinid
     - Murine
 #Corvax WhiteList-End
+    - Shadowkin # Orion
+
+- type: guideEntry
+  id: Shadowkin # Orion
+  name: species-name-shadowkin
+  text: "/ServerInfo/Guidebook/Mobs/Shadowkin.xml"
 
 - type: guideEntry
   id: Arachnid

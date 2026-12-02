@@ -1,7 +1,7 @@
 {
-    "version": 1,
+    "version": 2,
     "license": "CC-BY-SA-3.0",
-    "copyright": "Made by discord:filokini",
+    "copyright": "Made by discord:filokini, Made blackhole color changeable discord:archero0",
     "size": {
         "x": 32,
         "y": 32
@@ -13,10 +13,6 @@
         },
         {
             "name": "body_blackhole",
-            "directions": 4
-        },
-        {
-            "name": "body_brace",
             "directions": 4
         },
         {
@@ -75,6 +71,30 @@
         },
         {
             "name": "body_vacuum",
+            "directions": 4
+        },
+        {
+            "name": "gauze_lowerarm_r_shadekin",
+            "directions": 4
+        },
+		{
+            "name": "gauze_shoulder_shadekin",
+            "directions": 4
+        },
+		{
+            "name": "gauze_upperarm_l_shadekin",
+            "directions": 4
+        },
+		{
+            "name": "gauze_upperarm_r_shadekin",
+            "directions": 4
+        },
+		{
+            "name": "gauze_upperleg_l_shadekin",
+            "directions": 4
+        },
+		{
+            "name": "gauze_upperleg_r_shadekin",
             "directions": 4
         }
     ]

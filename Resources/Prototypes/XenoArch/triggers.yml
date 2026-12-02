@@ -320,6 +320,7 @@
     - ZombieBlood
     - Sap
     - SulfurBlood
+    - BlackBlood # Orion
 
 - type: entity
   parent: BaseXenoArtifactTrigger

@@ -462,7 +462,7 @@
   blacklist:
     components:
     - BorgChassis
-  chatMessages: [ mars ]
+  chatMessages: [ chat-emote-msg-mars ]
   chatTriggers:
     - mars
 
@@ -476,7 +476,7 @@
   blacklist:
     components:
     - BorgChassis
-  chatMessages: [ wurble ]
+  chatMessages: [ chat-emote-msg-wurble ]
   chatTriggers:
     - wurble
 

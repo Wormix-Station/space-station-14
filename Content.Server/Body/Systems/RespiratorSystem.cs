@@ -87,7 +87,9 @@ public sealed partial class RespiratorSystem : EntitySystem
             if (_mobState.IsDead(uid))
                 continue;
 
-            UpdateSaturation(uid, -(float)respirator.UpdateInterval.TotalSeconds, respirator);
+            // Orion-Edit-Start
+            UpdateSaturation(uid, -(float)respirator.UpdateInterval.TotalSeconds * respirator.SaturationLoss, respirator);
+            // Orion-Edit-End
 
             if (!_mobState.IsIncapacitated(uid)) // cannot breathe in crit.
             {

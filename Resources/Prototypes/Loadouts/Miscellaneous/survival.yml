@@ -27,6 +27,7 @@
     - Vulpkanin
     - Tajaran
     #Corvax-Species-End
+    - Shadowkin # Orion
 
 - type: loadoutEffectGroup
   id: EffectSpeciesVox

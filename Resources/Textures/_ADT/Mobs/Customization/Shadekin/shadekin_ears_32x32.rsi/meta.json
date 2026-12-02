@@ -1,12 +1,24 @@
 {
     "version": 1,
     "license": "CC-BY-SA-3.0",
-    "copyright": "shadekin, shadekin_stripes made by team Adventure Time. Other made by discord:filokini",
+    "copyright": "shadekin, shadekin_stripes made by team Adventure Time. experiment_default by discord:sadboiiiiiiiiiiiiiiiiiiiii. Other made by discord:filokini",
     "size": {
         "x": 32,
         "y": 32
     },
     "states": [
+        {
+            "name": "shadekin",
+            "directions": 4
+        },
+        {
+            "name": "shadekin_stripes",
+            "directions": 4
+        },
+        {
+            "name": "striped_secondary",
+            "directions": 4
+        },
         {
             "name": "aqua_default",
             "directions": 4
@@ -25,6 +37,10 @@
         },
         {
             "name": "cowling_secondary",
+            "directions": 4
+        },
+        {
+            "name": "elegant_secondary",
             "directions": 4
         },
         {
@@ -69,6 +85,10 @@
         },
         {
             "name": "fluffy_spidy",
+            "directions": 4
+        },
+        {
+            "name": "experiment_default",
             "directions": 4
         },
         {

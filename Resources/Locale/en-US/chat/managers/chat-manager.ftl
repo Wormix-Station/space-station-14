@@ -184,3 +184,9 @@ chat-speech-verb-wawa-3 = declares
 chat-speech-verb-wawa-4 = ponders
 
 chat-speech-verb-name-horror = Horror
+
+# Orion-Edit-Start (Goobstation - Starlight collective mind port)
+collective-mind-chat-wrap-message = [bold]{$channel} {$number}[/bold]: {$message}
+collective-mind-chat-wrap-message-admin = [bold]\[ADMIN|{$channel} {$number}\]: {$source}[/bold]: {$message}
+collective-mind-chat-wrap-message-named = [bold]\[{$channel}\] {$source}[/bold]: {$message}
+# Orion-Edit-End

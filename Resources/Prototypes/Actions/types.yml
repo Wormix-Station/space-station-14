@@ -520,7 +520,7 @@
     layers:
     - state: icon
   - type: InstantAction
-    event: !type:ToggleNightVisionEvent {}
+    event: !type:Content.Shared.Overlays.ToggleNightVisionEvent {}
 
 - type: entity
   parent: ActionToggleWagging

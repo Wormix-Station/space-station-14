@@ -82,8 +82,25 @@ internal sealed partial class ChatManager : IChatManager
                 _consoleHost.ExecuteCommand($"whisper \"{CommandParsing.Escape(str)}\"");
                 break;
 
+            // Orion-Edit-Start
+            // Goobstation - Starlight collective mind port
+            case ChatSelectChannel.CollectiveMind:
+                _consoleHost.ExecuteCommand($"cmsay \"{CommandParsing.Escape(str)}\"");
+                break;
+            // Orion-Edit-End
+
             default:
                 throw new ArgumentOutOfRangeException(nameof(channel), channel, null);
         }
     }
+
+    // Orion-Edit-Start
+    // Goobstation - Starlight collective mind port
+    public event Action? PermissionsUpdated;
+
+    public void UpdatePermissions()
+    {
+        PermissionsUpdated?.Invoke();
+    }
+    // Orion-Edit-End
 }
