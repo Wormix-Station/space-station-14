@@ -1,0 +1,2 @@
+species-name-xeno = Ксеноморф
+

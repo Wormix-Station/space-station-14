@@ -42,6 +42,10 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
     private StrippingWindow? _strippingWindow;
     private ItemSlotButtonContainer? _inventoryHotbar;
     private SlotButton? _inventoryButton;
+    // Orion-Start
+    private ItemSlotButtonContainer? _extraHotbar;
+    private SlotButton? _extraHotbarButton;
+    // Orion-End
 
     private SlotControl? _lastHovered;
 
@@ -59,7 +63,12 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
             return;
 
         if (UIManager.GetActiveUIWidgetOrNull<InventoryGui>() is { } inventoryGui)
+        {
             RegisterInventoryButton(inventoryGui.InventoryButton);
+            // Orion-Start
+            RegisterExtraButton(inventoryGui.ExtraButton);
+            // Orion-End
+        }
     }
 
     public void OnStateEntered(GameplayState state)
@@ -87,6 +96,11 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
             _inventoryHotbar.Visible = false;
         }
 
+        // Orion-Start
+        if (_extraHotbar != null)
+            _extraHotbar.Visible = false;
+        // Orion-End
+
         CommandBinds.Unregister<ClientInventorySystem>();
     }
 
@@ -104,6 +118,13 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
     {
         _inventoryHotbar = inventoryHotbar;
     }
+
+    // Orion-Start
+    public void RegisterExtraHotbarContainer(ItemSlotButtonContainer extraHotbar)
+    {
+        _extraHotbar = extraHotbar;
+    }
+    // Orion-End
 
     public void RegisterInventoryButton(SlotButton? button)
     {
@@ -161,6 +182,13 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
 
         if (_inventoryButton != null)
             _inventoryButton.Visible = clothing.Count != 0;
+
+        // Orion-Start
+        var extraHotbarSlots = clientInv.SlotData.Where(p => p.Value.HasExtraSlotGroup).ToList();
+        if (_extraHotbarButton != null)
+            _extraHotbarButton.Visible = extraHotbarSlots.Count != 0 && _inventoryHotbar.Visible;
+        // Orion-End
+
         if (clothing.Count == 0)
             return;
 
@@ -198,6 +226,93 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
             return position.Y * maxWidth + position.X;
         }
     }
+
+    // Orion-Start
+    private void UpdateExtraHotbar(InventorySlotsComponent? clientInv)
+    {
+        if (clientInv == null || _extraHotbar == null)
+        {
+            _extraHotbar?.ClearButtons();
+            return;
+        }
+
+        var extraSlots = clientInv.SlotData.Where(p => p.Value.HasExtraSlotGroup).ToList();
+        if (extraSlots.Count != 0)
+        {
+            foreach (var child in new List<Control>(_extraHotbar.Children))
+            {
+                if (child is not SlotControl)
+                    _extraHotbar.RemoveChild(child);
+            }
+
+            var maxWidth = extraSlots.Max(p => p.Value.ButtonOffset.X) + 1;
+            var maxIndex = extraSlots.Select(p => GetIndex(p.Value.ButtonOffset)).Max();
+
+            _extraHotbar.MaxColumns = maxWidth;
+            _extraHotbar.Columns = maxWidth;
+
+            for (var i = 0; i <= maxIndex; i++)
+            {
+                var index = i;
+                if (extraSlots.FirstOrNull(p => GetIndex(p.Value.ButtonOffset) == index) is { } pair)
+                {
+                    if (_extraHotbar.TryGetButton(pair.Key, out var slot))
+                        slot.SetPositionLast();
+                }
+                else
+                {
+                    _extraHotbar.AddChild(new Control
+                    {
+                        MinSize = new Vector2(64, 64),
+                    });
+                }
+            }
+
+            int GetIndex(Vector2i position)
+            {
+                return position.Y * maxWidth + position.X;
+            }
+        }
+        else
+        {
+            _extraHotbar.ClearButtons();
+        }
+    }
+
+    public void RegisterExtraButton(SlotButton? button)
+    {
+        if (_extraHotbarButton != null)
+            _extraHotbarButton.Pressed -= ExtraButtonPressed;
+
+        if (button == null)
+            return;
+
+        _extraHotbarButton = button;
+        _extraHotbarButton.Pressed += ExtraButtonPressed;
+    }
+
+    private void ExtraButtonPressed(GUIBoundKeyEventArgs args, SlotControl control)
+    {
+        if (args.Function != EngineKeyFunctions.UIClick)
+            return;
+
+        ToggleExtraHotbar();
+        args.Handle();
+    }
+
+    private void ToggleExtraHotbar()
+    {
+        if (_inventoryHotbar is not { Visible: true })
+            return;
+
+        var inventoryGui = UIManager.GetActiveUIWidgetOrNull<InventoryGui>();
+        if (inventoryGui == null)
+            return;
+
+        inventoryGui.ToggleExtraHotbarVisibility();
+        UpdateExtraHotbar(_playerInventory);
+    }
+    // Orion-End
 
     private void UpdateStrippingWindow(InventorySlotsComponent? clientInv)
     {
@@ -244,10 +359,22 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
             return;
         }
 
-        UpdateInventoryHotbar(_playerInventory);
         var shouldBeVisible = !_inventoryHotbar.Visible;
         _inventoryHotbar.Visible = shouldBeVisible;
 
+        // Update after toggling so the Extra button visibility is computed against the new hotbar state.
+        UpdateInventoryHotbar(_playerInventory);
+
+        // Orion-Start
+        if (!shouldBeVisible)
+        {
+            var inventoryGui = UIManager.GetActiveUIWidgetOrNull<InventoryGui>();
+            if (inventoryGui?.ExtraHotbar != null && inventoryGui.ExtraHotbar.Visible)
+            {
+                inventoryGui.ToggleExtraHotbarVisibility();
+            }
+        }
+        // Orion-End
     }
 
     // Neuron Activation
@@ -406,6 +533,9 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
         }
 
         UpdateInventoryHotbar(_playerInventory);
+        // Orion-Start
+        UpdateExtraHotbar(_playerInventory);
+        // Orion-End
     }
 
     private void UnloadSlots()
@@ -421,6 +551,9 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
         }
 
         UpdateInventoryHotbar(null);
+        // Orion-Start
+        UpdateExtraHotbar(null);
+        // Orion-End
     }
 
     private void SpriteUpdated(SlotSpriteUpdate update)

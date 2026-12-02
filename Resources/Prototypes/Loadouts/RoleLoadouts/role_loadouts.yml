@@ -14,7 +14,10 @@
   - CaptainOuterClothing
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- CaptainJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -36,7 +39,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   - WLHoPGlasses # WL-Changes: Glasses add
   - GroupSpeciesBreathTool
@@ -71,7 +77,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- PassengerJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -92,7 +101,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   - BartenderJobTrinkets
   - GroupSpeciesBreathTool
@@ -110,7 +122,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- ServiceWorkerJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -131,7 +146,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- ChefJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -150,7 +168,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- LibrarianJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -169,7 +190,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- LawyerJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - WLLawyerGlasses # WL-Changes: Glasses add
@@ -195,7 +219,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- ChaplainJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -216,7 +243,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   - JanitorJobTrinkets
   - GroupSpeciesBreathTool
@@ -236,7 +266,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- BotanistJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -258,7 +291,10 @@
   - Glasses
   - AssistiveItems
   - SurvivalClown
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   - ClownJobTrinkets
   - WormixSponsorGroup # Wormix: ported from Goobstation
@@ -280,7 +316,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- MimeJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - WormixSponsorGroup # Wormix: ported from Goobstation
@@ -300,7 +339,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- MusicianJobTrinkets
   - WLNeck # WL-Changes: Neck add
   #WL-Changes: remove duplicate loadout group - Instruments
@@ -324,7 +366,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- QuartermasterJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - WLQMGlasses # WL-Changes: Glasses add
@@ -347,7 +392,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- CargoTechnicianJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -368,7 +416,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- SalvageSpecialistJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -390,7 +441,10 @@
   - ChiefEngineerShoes
   - AssistiveItems
   - SurvivalExtended
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- ChiefEngineerJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - WLCEGlasses # WL-Changes: Glasses add
@@ -408,7 +462,10 @@
   - StationEngineerBackpack
   - AssistiveItems
   - SurvivalExtended
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- TechnicalAssistantJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -429,7 +486,10 @@
   - StationEngineerID
   - AssistiveItems
   - SurvivalExtended
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- StationEngineerJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -449,7 +509,10 @@
   - AtmosphericTechnicianHead # WL-Changes
   - AssistiveItems
   - SurvivalExtended
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- AtmosphericTechnicianJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -473,7 +536,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- ResearchDirectorJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - WLRDGlasses # WL-Changes: Glasses add
@@ -498,7 +564,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- ScientistJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -516,7 +585,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- ResearchAssistantJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -539,7 +611,10 @@
   - SecurityShoes
   - AssistiveItems
   - SurvivalSecurity
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   - HOSBadges # WL-Changes
   - WLHOSGlasses # WL-Changes: Glasses add
@@ -561,7 +636,10 @@
   - SecurityShoes
   - AssistiveItems
   - SurvivalSecurity
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   - WardenBadges # WL-Changes
   - WardenJobTrinkets
@@ -584,7 +662,10 @@
   - SecurityBelt
   - AssistiveItems
   - SurvivalSecurity
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   - OfficerBadges # WL-Changes
   - SecurityJobTrinkets
@@ -605,7 +686,10 @@
   - SecurityShoes
   - AssistiveItems
   - SurvivalSecurity
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   - WLNeck # WL-Changes: Neck add
   - DetectiveBadges # WL-Changes
   - DetectiveJobTrinkets
@@ -623,7 +707,10 @@
   - SecurityBackpack
   - AssistiveItems
   - SurvivalSecurity
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- SecurityCadetJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - CadetBadges # WL-Changes
@@ -645,7 +732,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- ReporterJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -664,7 +754,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- PsychologistJobTrinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
@@ -683,7 +776,10 @@
   - Glasses
   - AssistiveItems
   - Survival
-  - Trinkets
+  - Trinkets  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
   #- TramDriverJobTrinkets
   - GroupSpeciesBreathTool
   - WormixSponsorGroup # Wormix: ported from Goobstation

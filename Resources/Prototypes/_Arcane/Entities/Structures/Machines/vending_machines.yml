@@ -1,0 +1,53 @@
+- type: entity
+  parent: VendingMachine
+  id: VendingMachineLove
+  name: LoveMate
+  description: A wide selection of fun for you!
+  components:
+  - type: VendingMachine
+    pack: LoveMateInventory
+  - type: SpeakOnUIClosed
+    pack: GenericVendGoodbyes
+  - type: Sprite
+    sprite: _Arcane/Structures/Machines/VendingMachines/lovemate.rsi
+    layers:
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.Base"]
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.BaseUnshaded"]
+      shader: unshaded
+    - state: panel
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+  - type: PointLight
+    radius: 2
+    energy: 1.6
+    color: "#FF69B4"
+    mask: /Textures/Effects/LightMasks/cone.png
+    autoRot: true
+
+- type: entity
+  parent: VendingMachine
+  id: VendingMachineUnderwear
+  name: UnderMate
+  description: Underclothes for you!
+  components:
+  - type: VendingMachine
+    pack: UnderMateInventory
+  - type: SpeakOnUIClosed
+    pack: GenericVendGoodbyes
+  - type: Sprite
+    sprite: _Arcane/Structures/Machines/VendingMachines/pantymate.rsi
+    layers:
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.Base"]
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.BaseUnshaded"]
+      shader: unshaded
+    - state: panel
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+  - type: PointLight
+    radius: 2
+    energy: 1.6
+    color: "#a625e2"
+    mask: /Textures/Effects/LightMasks/cone.png
+    autoRot: true

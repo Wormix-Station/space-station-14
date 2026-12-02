@@ -1,0 +1,10 @@
+# Orion-Edit: species that cannot wear socks are excluded from sock loadouts.
+# Vanila's SpeciesLoadoutEffect has no "inverted" field, so we list the species
+# that CAN wear socks (diona's socks slot is commented out in its template).
+- type: loadoutEffectGroup
+  id: ArcaneSocksNoSpecies
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Human
+    - Arachnid
