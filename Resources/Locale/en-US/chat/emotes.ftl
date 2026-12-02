@@ -1,4 +1,6 @@
 # Names
+chat-emote-name-mars = Mars
+chat-emote-name-wurble = Wurble
 chat-emote-name-scream = Scream
 chat-emote-name-laugh = Laugh
 chat-emote-name-honk = Honk
