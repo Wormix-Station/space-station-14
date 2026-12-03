@@ -1,0 +1,121 @@
+# SPDX-FileCopyrightText: 2025 GoobBot <uristmchands@proton.me>
+# SPDX-FileCopyrightText: 2025 Roudenn <romabond091@gmail.com>
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  id: OrganShadowkinBrain
+  parent: OrganHumanBrain
+  description: "Oops, I should put this back where I found it."
+  components:
+  - type: Sprite
+    sprite: _EinsteinEngines/Mobs/Species/Shadowkin/organs.rsi
+    state: brain
+
+- type: entity
+  id: OrganShadowkinEars
+  parent: OrganHumanEars
+  description: "Hey, listen!"
+  components:
+  - type: Sprite
+    sprite: _EinsteinEngines/Mobs/Species/Shadowkin/organs.rsi
+    state: ears
+
+- type: entity
+  id: OrganShadowkinCore
+  parent: OrganHumanLungs
+  description: "What is this thing?"
+  components:
+  - type: Sprite
+    sprite: _EinsteinEngines/Mobs/Species/Shadowkin/organs.rsi
+    layers:
+    - state: core
+
+
+- type: entity
+  id: OrganShadowkinTongue
+  parent: OrganHumanTongue
+  description: "What does this do again?"
+  components:
+  - type: Sprite
+    sprite: _EinsteinEngines/Mobs/Species/Shadowkin/organs.rsi
+    state: tongue
+
+
+- type: entity
+  id: OrganShadowkinAppendix
+  parent: OrganHumanAppendix
+  description: "I think it does nothing..."
+  components:
+  - type: Sprite
+    sprite: _EinsteinEngines/Mobs/Species/Shadowkin/organs.rsi
+    layers:
+      - state: appendix
+
+
+- type: entity
+  id: OrganShadowkinHeart
+  parent: OrganHumanHeart
+  description: "Oops, I think this belongs to someone!"
+  components:
+  - type: Sprite
+    sprite: _EinsteinEngines/Mobs/Species/Shadowkin/organs.rsi
+    state: heart
+    layers: # Orion: inherited base layers reference states absent from organs.rsi
+    - state: heart
+  - type: Metabolizer
+    metabolizerTypes: [Shadowkin]
+  - type: Tag # goob edit # Orion: Organ/Heart tags don't exist in this fork, dropped
+    tags:
+    - Meat
+
+- type: entity
+  id: OrganShadowkinStomach
+  parent: OrganHumanStomach
+  description: '"Yummy!", says the stomach, although you are unable to hear it.'
+  components:
+  - type: Sprite
+    sprite: _EinsteinEngines/Mobs/Species/Shadowkin/organs.rsi
+    state: stomach
+  - type: Metabolizer
+    metabolizerTypes: [Shadowkin]
+  - type: FoodSequenceElement # Orion: fork format is tag -> element id; Goob used custom name/sprite entries, not supported here
+    entries:
+      Burger: MeatPatty
+      Taco: MeatPatty
+  - type: Tag # goob edit # Orion: Organ/Stomach tags don't exist in this fork, dropped
+    tags:
+    - Meat
+
+- type: entity
+  id: OrganShadowkinLiver
+  parent: OrganHumanLiver
+  description: "Live 'er? I hardly know 'er!"
+  components:
+  - type: Sprite
+    sprite: _EinsteinEngines/Mobs/Species/Shadowkin/organs.rsi
+    state: liver
+  - type: Metabolizer
+    metabolizerTypes: [Shadowkin]
+  - type: FoodSequenceElement # Orion: fork format is tag -> element id; Goob used custom name/sprite entries, not supported here
+    entries:
+      Burger: MeatPatty
+      Taco: MeatPatty
+  - type: Tag # goob edit # Orion: Organ/Liver tags don't exist in this fork, dropped
+    tags:
+    - Meat
+
+- type: entity
+  id: OrganShadowkinKidneys
+  parent: OrganHumanKidneys
+  description: "Give the kid their knees back, please, this is the third time this week."
+  components:
+  - type: Sprite
+    sprite: _EinsteinEngines/Mobs/Species/Shadowkin/organs.rsi
+    layers:
+    - state: kidneys
+  - type: Metabolizer
+    metabolizerTypes: [Shadowkin]
+  - type: Tag # goob edit # Orion: Organ/Kidneys tags don't exist in this fork, dropped
+    tags:
+    - Meat

@@ -66,6 +66,12 @@ namespace Content.Server.Body.Components
         [DataField]
         public float MinSaturation = -2.0f;
 
+        /// <summary>
+        /// Multiplier applied to saturation drain each update. Orion: ported from Goobstation shadowkin (d900002200).
+        /// </summary>
+        [DataField]
+        public float SaturationLoss = 1f;
+
         // TODO HYPEROXIA?
 
         [DataField(required: true)]

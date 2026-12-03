@@ -85,10 +85,17 @@ namespace Content.Shared.Chat
         /// </summary>
         Unspecified = 1 << 14,
 
+        // Orion-Edit-Start
+        /// <summary>
+        ///     Collective Mind channel (Goobstation collective mind port).
+        /// </summary>
+        CollectiveMind = 1 << 15,
+        // Orion-Edit-End
+
         /// <summary>
         ///     Channels considered to be IC.
         /// </summary>
-        IC = Local | Whisper | Radio | Dead | Emotes | Damage | Visual | Notifications,
+        IC = Local | Whisper | Radio | Dead | Emotes | Damage | Visual | CollectiveMind | Notifications, // Orion
 
         AdminRelated = Admin | AdminAlert | AdminChat,
     }

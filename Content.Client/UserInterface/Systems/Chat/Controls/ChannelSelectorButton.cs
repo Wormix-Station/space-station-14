@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Shared.Chat;
+using Content.Shared._Goobstation.CollectiveMind;
 
 namespace Content.Client.UserInterface.Systems.Chat.Controls;
 
@@ -64,13 +65,30 @@ public sealed class ChannelSelectorButton : ChatPopupButton<ChannelSelectorPopup
             ChatSelectChannel.OOC => Color.LightSkyBlue,
             ChatSelectChannel.Dead => Color.MediumPurple,
             ChatSelectChannel.Admin => Color.HotPink,
+            ChatSelectChannel.CollectiveMind => Color.FromHex("#7f32a8"), // Orion
             _ => Color.DarkGray
         };
     }
 
-    public void UpdateChannelSelectButton(ChatSelectChannel channel, Shared.Radio.RadioChannelPrototype? radio)
+    // Orion-Edit-Start
+    // Goobstation - Starlight collective mind port
+    public void UpdateChannelSelectButton(ChatSelectChannel channel, Shared.Radio.RadioChannelPrototype? radio, CollectiveMindPrototype? collectiveMind = null)
     {
-        Text = radio != null ? Loc.GetString(radio.Name) : ChannelSelectorName(channel);
-        Modulate = radio?.Color ?? ChannelSelectColor(channel);
+        if (radio != null)
+        {
+            Text = Loc.GetString(radio.Name);
+            Modulate = radio?.Color ?? ChannelSelectColor(channel);
+        }
+        else if (collectiveMind != null)
+        {
+            Text = Loc.GetString(collectiveMind.Name);
+            Modulate = collectiveMind.Color;
+        }
+        else
+        {
+            Text = ChannelSelectorName(channel);
+            Modulate = ChannelSelectColor(channel);
+        }
     }
+    // Orion-Edit-End
 }

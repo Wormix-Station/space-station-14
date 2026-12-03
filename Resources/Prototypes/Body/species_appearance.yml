@@ -17,6 +17,9 @@
       visible: false
     # Torso
     - map: [ "enum.HumanoidVisualLayers.Chest" ]
+    # Orion-Edit-Start
+    - map: [ "enum.HumanoidVisualLayers.Groin" ] # Orion: shadowkin splits chest/groin sprites
+    # Orion-Edit-End
 
     # Head
     - map: [ "enum.HumanoidVisualLayers.Head" ]

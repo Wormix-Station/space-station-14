@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Shared.Body; // Orion
 using Content.Shared.Charges.Components;
 using Content.Shared.Charges.Systems;
 using Content.Shared.Clothing.Components;
@@ -42,6 +43,11 @@ public abstract partial class SharedFlashSystem : EntitySystem
     [Dependency] private UseDelaySystem _useDelay = default!;
 
     [Dependency] private EntityQuery<DamagedByFlashingComponent> _damagedByFlashingQuery = default!;
+
+    // Orion-Edit-Start
+    [Dependency] private EntityQuery<FlashVulnerableComponent> _flashVulnerableQuery = default!;
+    [Dependency] private BodySystem _body = default!;
+    // Orion-Edit-End
 
     private readonly HashSet<EntityUid> _entSet = [];
 
@@ -218,11 +224,18 @@ public abstract partial class SharedFlashSystem : EntitySystem
         bool melee = false,
         TimeSpan? stunDuration = null)
     {
-        var attempt = new FlashAttemptEvent(target, user, used);
-        RaiseLocalEvent(target, ref attempt, true);
+        // Orion-Edit-Start
+        // Port of Goobstation: a flash-vulnerable target (component on the target itself or on one of its
+        // organs, e.g. shadowkin eyes) cannot be protected from any flashes, so protection is never consulted.
+        if (!IsFlashVulnerable(target))
+        {
+            var attempt = new FlashAttemptEvent(target, user, used);
+            RaiseLocalEvent(target, ref attempt, true);
 
-        if (attempt.Cancelled)
-            return;
+            if (attempt.Cancelled)
+                return;
+        }
+        // Orion-Edit-End
 
         // don't paralyze, slowdown or convert to rev if the target is immune to flashes
         if (!_statusEffectsSystem.TryAddStatusEffectDuration(target, FlashedKey, flashDuration))
@@ -247,6 +260,19 @@ public abstract partial class SharedFlashSystem : EntitySystem
         if (used != null)
             RaiseLocalEvent(used.Value, ref ev);
     }
+
+    // Orion-Edit-Start
+    /// <summary>
+    /// Checks whether the target itself, or one of its organs (e.g. its eyes), has <see cref="FlashVulnerableComponent"/>.
+    /// </summary>
+    private bool IsFlashVulnerable(EntityUid target)
+    {
+        if (_flashVulnerableQuery.HasComponent(target))
+            return true;
+
+        return _body.EnumerateOrgans<FlashVulnerableComponent>(target).Any();
+    }
+    // Orion-Edit-End
 
     /// <summary>
     /// Cause all entities in range of a source entity to be flashed.

@@ -35,6 +35,8 @@ chat-emote-name-snore = Храпеть
 chat-emote-name-snarl = Скалиться
 chat-emote-name-howl = Выть
 chat-emote-name-growl = Рычать
+chat-emote-name-mars = Марр
+chat-emote-name-wurble = Вурбл
 chat-emote-name-flap = Взмахнуть крыльями
 
 # Message
@@ -69,6 +71,9 @@ chat-emote-msg-sneeze = чихает.
 chat-emote-msg-cough = кашляет.
 chat-emote-msg-catmeow = мяукает.
 chat-emote-msg-cathisses = шипит.
+# Shadowkin (Orion)
+chat-emote-msg-mars = издаёт «марр».
+chat-emote-msg-wurble = издаёт «вурбл».
 chat-emote-msg-monkeyscreeches = кричит.
 chat-emote-msg-yawn = зевает.
 chat-emote-msg-snore = храпит.

@@ -51,6 +51,13 @@ namespace Content.Shared.Chat
         /// </summary>
         Admin = ChatChannel.AdminChat,
 
-        Console = ChatChannel.Unspecified
+        Console = ChatChannel.Unspecified,
+
+        // Orion-Edit-Start
+        /// <summary>
+        ///     Collective Mind channel (Goobstation collective mind port).
+        /// </summary>
+        CollectiveMind = ChatChannel.CollectiveMind,
+        // Orion-Edit-End
     }
 }

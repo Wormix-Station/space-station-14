@@ -452,6 +452,34 @@
   - рычит
   # Corvax-Localization-End
 
+- type: emote
+  id: Mars
+  name: chat-emote-name-mars
+  category: Vocal
+  whitelist:
+    tags:
+    - ShadowkinEmotes
+  blacklist:
+    components:
+    - BorgChassis
+  chatMessages: [ chat-emote-msg-mars ]
+  chatTriggers:
+    - mars
+
+- type: emote
+  id: Wurble
+  name: chat-emote-name-wurble
+  category: Vocal
+  whitelist:
+    tags:
+    - ShadowkinEmotes
+  blacklist:
+    components:
+    - BorgChassis
+  chatMessages: [ chat-emote-msg-wurble ]
+  chatTriggers:
+    - wurble
+
 #vox
 - type: emote
   id: Caw

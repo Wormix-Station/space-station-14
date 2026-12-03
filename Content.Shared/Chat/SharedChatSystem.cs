@@ -1,6 +1,7 @@
 using System.Collections.Frozen;
 using System.Linq;
 using System.Text.RegularExpressions;
+using Content.Shared._Goobstation.CollectiveMind; // Orion
 using Content.Shared.ActionBlocker;
 using Content.Shared.CCVar;
 using Content.Shared.Chat.Prototypes;
@@ -34,6 +35,7 @@ public abstract partial class SharedChatSystem : EntitySystem
     public const char EmotesAltPrefix = '*';
     public const char AdminPrefix = ']';
     public const char WhisperPrefix = ',';
+    public const char CollectiveMindPrefix = '~'; // Orion
     public const char DefaultChannelKey = 'р'; // Corvax-Localization
 
     public const int VoiceRange = 10; // how far voice goes in world units
@@ -62,6 +64,14 @@ public abstract partial class SharedChatSystem : EntitySystem
     /// </summary>
     private FrozenDictionary<char, RadioChannelPrototype> _keyCodes = default!;
 
+    // Orion-Edit-Start
+    // Goobstation - Starlight collective mind port
+    /// <summary>
+    /// Cache of the collective mind keycodes for faster lookup.
+    /// </summary>
+    private FrozenDictionary<char, CollectiveMindPrototype> _mindKeyCodes = default!;
+    // Orion-Edit-End
+
     public override void Initialize()
     {
         base.Initialize();
@@ -72,6 +82,7 @@ public abstract partial class SharedChatSystem : EntitySystem
         SubscribeAllEvent<ChatLinkClickedRequestEvent>(OnChatMessageLinkClicked);
         CacheRadios();
         CacheEmotes();
+        CacheCollectiveMinds(); // Orion
 
         Subs.CVar(Config, CCVars.ChatNameLinks, v => ChatNameLinks = v, true);
     }
@@ -83,6 +94,11 @@ public abstract partial class SharedChatSystem : EntitySystem
 
         if (obj.WasModified<EmotePrototype>())
             CacheEmotes();
+
+        // Orion-Edit-Start
+        if (obj.WasModified<CollectiveMindPrototype>())
+            CacheCollectiveMinds();
+        // Orion-Edit-End
     }
 
     private void OnChatMessageLinkClicked(ChatLinkClickedRequestEvent msg, EntitySessionEventArgs args)
@@ -104,6 +120,15 @@ public abstract partial class SharedChatSystem : EntitySystem
         _keyCodes = ProtoMan.EnumeratePrototypes<RadioChannelPrototype>()
             .ToFrozenDictionary(x => x.KeyCode);
     }
+
+    // Orion-Edit-Start
+    // Goobstation - Starlight collective mind port
+    private void CacheCollectiveMinds()
+    {
+        _mindKeyCodes = ProtoMan.EnumeratePrototypes<CollectiveMindPrototype>()
+            .ToFrozenDictionary(x => x.KeyCode);
+    }
+    // Orion-Edit-End
 
     /// <summary>
     ///     Attempts to find an applicable <see cref="SpeechVerbPrototype"/> for a speaking entity's message.
@@ -221,6 +246,66 @@ public abstract partial class SharedChatSystem : EntitySystem
 
         return true;
     }
+
+    // Orion-Edit-Start
+    // Goobstation - Starlight collective mind port
+    /// <summary>
+    ///     Attempts to resolve the collective mind prefix in chat messages
+    ///     (e.g., remove a leading "~e" and resolve the requested collective mind channel).
+    ///     Returns true if a collective mind message was attempted, even if the channel is invalid.
+    /// </summary>
+    public bool TryProccessCollectiveMindMessage(
+        EntityUid source,
+        string input,
+        out string output,
+        out CollectiveMindPrototype? channel,
+        bool quiet = false)
+    {
+        output = input.Trim();
+        channel = null;
+
+        if (input.Length == 0)
+            return false;
+
+        if (!input.StartsWith(CollectiveMindPrefix))
+            return false;
+
+        ProtoId<CollectiveMindPrototype>? defaultChannel = null;
+        if (TryComp<CollectiveMindComponent>(source, out var mind))
+            defaultChannel = mind.DefaultChannel;
+
+        if (input.Length < 2 || (char.IsWhiteSpace(input[1]) && defaultChannel == null))
+        {
+            output = SanitizeMessageCapital(input[1..].TrimStart());
+            if (!quiet)
+                _popup.PopupEntity(Loc.GetString("chat-manager-no-radio-key"), source, source);
+            return true;
+        }
+
+        var channelKey = input[1];
+        channelKey = char.ToLower(channelKey);
+
+        if (_mindKeyCodes.TryGetValue(channelKey, out channel))
+        {
+            output = SanitizeMessageCapital(input[2..].TrimStart());
+            return true;
+        }
+        else if (defaultChannel != null)
+        {
+            output = SanitizeMessageCapital(input[1..].TrimStart());
+            channel = ProtoMan.Index<CollectiveMindPrototype>(defaultChannel.Value);
+            return true;
+        }
+
+        if (quiet)
+            return false;
+
+        var msg = Loc.GetString("chat-manager-no-such-channel", ("key", channelKey));
+        _popup.PopupEntity(msg, source, source);
+
+        return false;
+    }
+    // Orion-Edit-End
 
     public string SanitizeMessageCapital(string message)
     {
@@ -572,7 +657,10 @@ public enum InGameICChatType : byte
 {
     Speak,
     Emote,
-    Whisper
+    // Orion-Edit-Start
+    Whisper,
+    CollectiveMind
+    // Orion-Edit-End
 }
 
 /// <summary>

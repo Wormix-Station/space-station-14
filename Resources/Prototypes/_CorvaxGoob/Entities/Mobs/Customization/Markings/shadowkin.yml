@@ -1,0 +1,14 @@
+# Orion: ported from Goobstation "Shadowkin eyes" (#460). EE put unshaded on the whole marking;
+# this fork only supports shader per sprite entry (see _CD markings/arachnid.yml).
+- type: marking
+  id: ShadowkinGlowingEyes
+  bodyPart: Eyes
+  groupWhitelist: [ Shadowkin ]
+  coloring:
+    default:
+      type:
+        !type:EyeColoring # used based eyes colors as based
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Shadowkin/parts.rsi # used same sprite as based eyes
+    state: eyes
+    shader: unshaded # make them glow again
