@@ -14,11 +14,11 @@ namespace Content.Shared._Arcane.Leash;
 /// General system for managing leash and collar logic
 /// Responsible for physically tying entities, handling contextual actions, and syncing
 /// </summary>
-public abstract class SharedLeashSystem : EntitySystem
+public abstract partial class SharedLeashSystem : EntitySystem
 {
-    [Dependency] private readonly InventorySystem _inventorySystem = default!;
-    [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
-    [Dependency] private readonly SharedContainerSystem _containerSystem = default!;
+    [Dependency] private InventorySystem _inventorySystem = default!;
+    [Dependency] private SharedPopupSystem _popupSystem = default!;
+    [Dependency] private SharedContainerSystem _containerSystem = default!;
 
     public override void Initialize()
     {
