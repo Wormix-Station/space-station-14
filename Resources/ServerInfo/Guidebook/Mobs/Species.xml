@@ -25,7 +25,7 @@
   <GuideEntityEmbed Entity="AppearanceFelinid" Caption="Феленид"/>
   <GuideEntityEmbed Entity="AppearanceMurine" Caption="Мурин"/>
   <GuideEntityEmbed Entity="AppearanceAkula" Caption="Акула"/>
-  <GuideEntityEmbed Entity="AppearanceShadowkin" Caption="Тенекин"/> # Orion
+  <GuideEntityEmbed Entity="AppearanceShadowkin" Caption="Шадовкин"/> # Orion
   </Box>
 
 </Document>
