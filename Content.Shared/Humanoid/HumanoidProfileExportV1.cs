@@ -69,6 +69,17 @@ public sealed partial class HumanoidCharacterProfileV1
     [DataField]
     public string OocText; //WL-Changes: OOC text
 
+    // Orion-Edit-Start: Wormix-Goob imports - Goobstation forks export these under different names.
+    [DataField("oocFlavorText")]
+    public string? GoobOocText;
+
+    [DataField("customSpecies")]
+    public string? GoobCustomSpecies;
+
+    [DataField("voice")]
+    public string? GoobVoice;
+    // Orion-Edit-End
+
     [DataField]
     public EnumERPStatus ERPStatus; // Wormix-ERPStatus
 
@@ -140,7 +151,12 @@ public sealed partial class HumanoidCharacterProfileV1
     {
         // EE edit - height: legacy cm -> multiplier
         var height = Height > 10f ? Height / HumanoidCharacterProfile.LegacyHeightBase : Height;
-        return new HumanoidCharacterProfile(Name, FlavorText, OocText, ERPStatus, Species, CustomSpeciesName, TTSVoice, Age, height, Sex, GetDefaultVoice(Species, Sex), Gender, Appearance.ToV2(Species), SpawnPriority, JobPriorities, PreferenceUnavailable, JobSubnames, AntagPreferences, TraitPreferences, new Dictionary<ProtoId<TraitPrototype>, int>(), Loadouts, JobUnblockings, MedicalRecord, SecurityRecord, EmploymentRecord, FullName, DateOfBirth, Confederation, BrainSource, Country, Skills).WithWidth(Width); //Wormix-Changes; Wormix fiches
+        // Orion-Edit-Start: Wormix-Goob imports - fall back to Goob field names when the WL ones are absent.
+        var oocText = OocText ?? GoobOocText ?? "";
+        var customSpecies = string.IsNullOrEmpty(CustomSpeciesName) ? (GoobCustomSpecies ?? "") : CustomSpeciesName;
+        var ttsVoice = GoobVoice ?? TTSVoice;
+        // Orion-Edit-End
+        return new HumanoidCharacterProfile(Name, FlavorText, oocText, ERPStatus, Species, customSpecies, ttsVoice, Age, height, Sex, GetDefaultVoice(Species, Sex), Gender, Appearance.ToV2(Species), SpawnPriority, JobPriorities, PreferenceUnavailable, JobSubnames, AntagPreferences, TraitPreferences, new Dictionary<ProtoId<TraitPrototype>, int>(), Loadouts, JobUnblockings, MedicalRecord, SecurityRecord, EmploymentRecord, FullName, DateOfBirth, Confederation, BrainSource, Country, Skills).WithWidth(Width); //Wormix-Changes; Wormix fiches
     }
 
     // In V2 voices are stored as a separate database entry, this picks the default for the species and sex, which would give the same voice as pre-nubody.
