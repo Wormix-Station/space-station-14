@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Tags referenced by the ported Justice sword and HoS sheath.
+# Some correspond to Goob items not yet ported; they are kept so the
+# sheath storage whitelist stays identical to upstream Goob.
+- type: Tag
+  id: Justice
+
+- type: Tag
+  id: BolaEnergy
+
+- type: Tag
+  id: EnergySpeedloader
+
+- type: Tag
+  id: MilitaryPowerCell
+
+- type: Tag
+  id: EnergyMagAmmo
+
+- type: Tag
+  id: TelescopicBaton
+
+- type: Tag
+  id: TelescopicShield

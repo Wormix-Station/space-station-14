@@ -1,0 +1,84 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Goobstation? Move this
+- type: entity
+  parent: [BaseWeaponLauncher, BaseSecurityEngineeringContraband, BaseGunWieldable]
+  id: WeaponLauncherSingularityBuster
+  name: singularity buster rocket launcher
+  description: An experimental rocket launcher designed to fire rockets capable of decomposing a singularity or tesla.
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Launchers/buster_rocket.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-0
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: Objects/Weapons/Guns/Launchers/buster_rocket.rsi
+    slots:
+    - Back
+    - suitStorage #note the speed malus
+  - type: Item
+    shape:
+    - 0,0,5,2
+  - type: Gun
+    fireRate: 0.5
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/rpgfire.ogg
+  - type: BallisticAmmoProvider
+    whitelist:
+      tags:
+      - CartridgeRocket
+    proto: CartridgeRocketSingularityBuster
+    capacity: 1
+    soundInsert:
+      path: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+  - type: Appearance
+  - type: StaticPrice
+    price: 1000
+  - type: GunRequiresWield
+  - type: MagazineVisuals
+    magState: mag
+    steps: 2
+    zeroVisible: false
+  - type: ClothingSpeedModifier #Look at the size of this thing, absolute unit to carry on you
+    walkModifier: 0.7
+    sprintModifier: 0.7
+
+- type: entity
+  id: CartridgeRocketSingularityBuster
+  name: rocket-propelled anti-singularity grenade
+  parent: [BaseItem, BaseCommandContraband]
+  description: A warhead containing a large amount of anti-particles. Upon hitting a singularity, the anti-particles are released, decomposing the singularity. Warranty void if the rocket hits anything besides a singularity or tesla.
+  components:
+    - type: Item
+      size: Small
+    - type: CartridgeAmmo
+      proto: BulletSingularityBusterRocket
+      deleteOnSpawn: true
+    - type: Sprite
+      sprite: Objects/Weapons/Guns/Ammunition/Explosives/explosives.rsi
+      state: buster
+    - type: Tag
+      tags:
+      - CartridgeRocket
+
+- type: entity
+  parent: BulletRocket
+  id: BulletSingularityBusterRocket
+  categories: [ HideSpawnMenu ]
+  name: singularity buster rocket
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    layers:
+    - state: buster
+  - type: SinguloFood
+    energy: -500
+  - type: Explosive # Goob
+    explosionType: Default
+    maxIntensity: 10
+    intensitySlope: 3
+    totalIntensity: 150
+    maxTileBreak: 1

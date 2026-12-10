@@ -16,6 +16,7 @@
       prob: 0.02
     - id: PrinterDocFlatpack # Corvax-Printer
     - id: FundingAllocationComputerCircuitboard # WL-Changes: FAcomputer go to QM
+    - id: HoloprojectorCrate # CorvaxGoob-CargoHoloprojector
 
 - type: entity
   id: LockerQuarterMasterFilled
@@ -188,6 +189,11 @@
     - id: RCDAmmo
     - id: RubberStampCE
     - id: MetalFoamGrenade
+    # Goobstation - start
+    - id: CartridgeRocketSingularityBuster
+    - id: CartridgeRocketSingularityBuster
+    - id: WeaponLauncherSingularityBuster
+    # Goobstation - end
     - id: PlushieLizardJobChiefengineer
       prob: 0.02
     - id: PrinterDocFlatpack # Corvax-Printer
@@ -368,6 +374,7 @@
     - id: PrinterDocFlatpack
     # Corvax-End
     - id: ClothingBeltHolsterDSS #wl-holsters
+    - id: ClothingBeltSheathHeadOfSecurityFilled # Goobstation - security revamp
 
 # Hardsuit table, used for suit storage as well
 - type: entityTable
