@@ -327,3 +327,9 @@ error.glsl
 
 # C# Dev Kit cache file
 *.lscache
+
+.agents
+.claude
+AGENTS.md
+CLAUDE.md
+Scripts

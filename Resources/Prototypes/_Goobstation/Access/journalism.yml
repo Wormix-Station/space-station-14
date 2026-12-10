@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Ported from GoobStation: Journalism access level.
+
+- type: accessLevel
+  id: Journalism
+  name: id-card-access-level-journalism

@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Ported from GoobStation: threats called in by playing the Number Station CD.
+# Restricted to the ninjaHackingThreat prototypes present in this fork.
+
+- type: weightedRandom
+  id: NumberStationThreats
+  weights:
+    Dragon: 1
+    Revenant: 1

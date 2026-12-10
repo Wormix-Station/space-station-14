@@ -1,0 +1,65 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Ported from GoobStation: Radio Host job. Requirements adapted to local fork conventions (WL).
+
+- type: job
+  id: RadioHost
+  name: job-name-radiohost
+  description: job-description-radiohost
+  playTimeTracker: JobRadioHost
+  requirements:
+    - !type:AgeRequirement
+      age: 4 # WL-Changes-AgeRequirement
+  startingGear: RadioHostGear
+  icon: "JobIconRadioHost"
+  supervisors: job-supervisors-hop
+  guides: [ Service ]
+  access:
+    - Maintenance
+    - Journalism
+    - Service
+  # WL-Skills-start
+  bonusSkillPoints: 24
+  defaultSkills:
+    Bureaucracy: 2
+  # WL-Skills-end
+
+- type: startingGear
+  id: RadioHostGear
+  equipment:
+    ears: ClothingHeadsetAltRadioHost
+    belt: ClothingBeltStorageWaistbag
+    shoes: ClothingShoesColorBlack
+    id: RadioHostPDA
+
+- type: chameleonOutfit
+  id: RadioHostChameleonOutfit
+  job: RadioHost
+  equipment:
+    eyes: ClothingEyesGlassesCheapSunglasses
+    ear: ClothingHeadsetAltRadioHost
+    jumpsuit: ClothingUniformJumpsuitHawaiBlack
+    shoes: ClothingShoesColorBlack
+    id: RadioHostPDA
+
+- type: playTimeTracker
+  id: JobRadioHost
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconRadioHost
+  icon:
+    sprite: /Textures/_Goobstation/Interface/Misc/job_icons.rsi
+    state: radiohost
+  jobName: job-name-radiohost
+
+- type: entity
+  id: SpawnPointRadioHost
+  parent: SpawnPointJobBase
+  name: SpawnPointRadioHost
+  components:
+  - type: SpawnPoint
+    job_id: RadioHost
+  - type: Sprite
+    layers:
+    - state: green
+    - state: radiohost

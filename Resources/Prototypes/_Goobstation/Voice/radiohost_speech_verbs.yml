@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Ported from GoobStation: station radio speaker speech verb.
+
+- type: speechVerb
+  id: StationRadio
+  name: chat-speech-verb-name-station-radio
+  speechVerbStrings:
+  - chat-speech-verb-station-radio-1

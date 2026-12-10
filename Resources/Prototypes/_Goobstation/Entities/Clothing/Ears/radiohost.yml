@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Ported from GoobStation: Radio Host headset.
+
+- type: entity
+  parent: ClothingHeadsetAlt
+  id: ClothingHeadsetAltRadioHost
+  name: Radio host's over-ear headset
+  description: An over-ear headset with extra foam padding around the ears.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyCommon
+      - EncryptionKeyService # CorvaxGoob
+  - type: Sprite
+    sprite: _Goobstation/Clothing/Ears/Headsets/radiohost.rsi
+  - type: Clothing
+    sprite: _Goobstation/Clothing/Ears/Headsets/radiohost.rsi

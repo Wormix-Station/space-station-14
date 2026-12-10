@@ -1,0 +1,56 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Ported from GoobStation: Radio Host loadouts.
+# Hawaiian jumpsuit loadouts use the variants present in this fork (no Green).
+
+- type: roleLoadout
+  id: JobRadioHost
+  groups:
+  - Inventory
+  - RadioHostJumpsuit
+  - RadiohostGlasses # CorvaxGoob-loadouts
+  - CommonBackpack
+  - Survival
+
+- type: loadout
+  id: JumpsuitHawaiBlack
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHawaiBlack
+
+- type: loadout
+  id: JumpsuitHawaiBlue
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHawaiBlue
+
+- type: loadout
+  id: JumpsuitHawaiRed
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHawaiRed
+
+- type: loadout
+  id: JumpsuitHawaiYellow
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHawaiYellow
+
+- type: loadoutGroup
+  id: RadioHostJumpsuit
+  name: loadout-group-radiohost-jumpsuit
+  loadouts:
+  - JumpsuitHawaiBlack
+  - JumpsuitHawaiBlue
+  - JumpsuitHawaiRed
+  - JumpsuitHawaiYellow
+
+- type: loadout
+  id: Sunglasses
+  equipment:
+    eyes: ClothingEyesGlassesSunglasses
+
+- type: loadoutGroup
+  id: RadiohostGlasses
+  name: loadout-group-radiohost-glasses
+  minLimit: 0
+  loadouts:
+  - Sunglasses
+  - Glasses
+  - GlassesJamjar
+  - GlassesJensen

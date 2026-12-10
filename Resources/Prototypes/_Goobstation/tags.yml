@@ -1,0 +1,5 @@
+- type: Tag
+  id: CD # whitelist: vinyl player slot
+
+- type: Tag
+  id: VinylSleeveFit # whitelist: vinyl sleeves slot
