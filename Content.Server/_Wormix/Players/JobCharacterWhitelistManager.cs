@@ -1,4 +1,4 @@
-ï»¿// SPDX-FileCopyrightText: 2026 sablerti <work.feliks@proton.me>
+// SPDX-FileCopyrightText: 2026 sablerti <work.feliks@proton.me>
 //
 // SPDX-License-Identifier: MIT
 
@@ -16,7 +16,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Wormix.Players;
 
-public sealed class JobCharacterWhitelistManager: IPostInjectInit
+public sealed partial class JobCharacterWhitelistManager: IPostInjectInit
 {
     [Dependency] private IServerDbManager _db = default!;
     [Dependency] private INetManager _net = default!;
@@ -24,7 +24,7 @@ public sealed class JobCharacterWhitelistManager: IPostInjectInit
     [Dependency] private IPlayerLocator _locator = default!;
     [Dependency] private UserDbDataManager _userDb = default!;
 
-    // Character restrictions: key â€” user, value â€” list keyed by CHARACTER NAME.
+    // Character restrictions: key — user, value — list keyed by CHARACTER NAME.
     private readonly Dictionary<NetUserId, List<CharacterWhitelistRole>> _whitelists = new();
 
 
@@ -81,7 +81,7 @@ public sealed class JobCharacterWhitelistManager: IPostInjectInit
     }
 
 
-    // Sets the character role state: null removes the entry, true/false â€” deny/allow.
+    // Sets the character role state: null removes the entry, true/false — deny/allow.
     public async Task<bool> TrySetCharacterWhitelist(int characterId, ProtoId<JobPrototype> jobId, bool? isRestricted)
     {
         var username = await _db.FindPlayerByCharacter(characterId, CancellationToken.None);

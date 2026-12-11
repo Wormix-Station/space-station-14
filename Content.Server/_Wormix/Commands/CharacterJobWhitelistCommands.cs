@@ -1,4 +1,4 @@
-﻿// SPDX-FileCopyrightText: 2026 sablerti <work.feliks@proton.me>
+// SPDX-FileCopyrightText: 2026 sablerti <work.feliks@proton.me>
 //
 // SPDX-License-Identifier: MIT
 
@@ -20,7 +20,7 @@ namespace Content.Server._Wormix.Commands;
 // Add
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class CharacterAddJobWhitelistCommand : LocalizedCommands
+public sealed partial class CharacterAddJobWhitelistCommand : LocalizedCommands
 {
     [Dependency] private JobCharacterWhitelistManager _manager = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;
@@ -96,7 +96,7 @@ public sealed class CharacterAddJobWhitelistCommand : LocalizedCommands
 // Remove
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class CharacterRemoveJobWhitelistCommand : LocalizedCommands
+public sealed partial class CharacterRemoveJobWhitelistCommand : LocalizedCommands
 {
     [Dependency] private JobCharacterWhitelistManager _manager = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;
@@ -156,7 +156,7 @@ public sealed class CharacterRemoveJobWhitelistCommand : LocalizedCommands
 // Show lists
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class CharacterShowJobWhitelistCommand : LocalizedCommands
+public sealed partial class CharacterShowJobWhitelistCommand : LocalizedCommands
 {
     [Dependency] private IServerDbManager _db = default!;
 
@@ -199,7 +199,7 @@ public sealed class CharacterShowJobWhitelistCommand : LocalizedCommands
 }
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class GetListPlayersCharacters : LocalizedCommands
+public sealed partial class GetListPlayersCharacters : LocalizedCommands
 {
     [Dependency] private IServerDbManager _db = default!;
     [Dependency] private IPlayerLocator _playerLocator = default!;

@@ -16,7 +16,7 @@ using Robust.Server.Player;
 namespace Content.Server._Wormix.Commands;
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class PlayerCharactersPanelCommand : LocalizedCommands
+public sealed partial class PlayerCharactersPanelCommand : LocalizedCommands
 {
     [Dependency] private IPlayerLocator _locator = default!;
     [Dependency] private EuiManager _euis = default!;
@@ -68,10 +68,9 @@ public sealed class PlayerCharactersPanelCommand : LocalizedCommands
 }
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class CharacterWhitelistPanelCommand : LocalizedCommands
+public sealed partial class CharacterWhitelistPanelCommand : LocalizedCommands
 {
     [Dependency] private JobCharacterWhitelistManager _manager = default!;
-    [Dependency] private IPlayerManager _players = default!;
     [Dependency] private EuiManager _euis = default!;
 
     public override string Command => "characterwhitelistpanel";

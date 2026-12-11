@@ -4,7 +4,6 @@
 
 using Content.Server.Administration;
 using Content.Server.Administration.Managers;
-using Content.Server.Database;
 using Content.Server.EUI;
 using System.Threading.Tasks;
 using Content.Server._Wormix.Players;
@@ -17,11 +16,10 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Wormix.PlayerCharacterList;
 
-public sealed class CharacterWhitelistEui : BaseEui
+public sealed partial class CharacterWhitelistEui : BaseEui
 {
     [Dependency] private IAdminManager _admins = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;
-    [Dependency] private IServerDbManager _db = default!;
     [Dependency] private JobCharacterWhitelistManager _manager = default!;
 
     public CharacterWhitelistEui(SharedCharacter character)

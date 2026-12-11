@@ -17,7 +17,7 @@ using Robust.Shared.Network;
 
 namespace Content.Server._Wormix.PlayerCharacterList;
 
-public sealed class PlayerCharacterListEui : BaseEui
+public sealed partial class PlayerCharacterListEui : BaseEui
 {
     [Dependency] private ILogManager _log = default!;
     [Dependency] private IAdminManager _admins = default!;
