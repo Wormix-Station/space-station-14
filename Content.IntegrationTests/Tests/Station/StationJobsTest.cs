@@ -7,6 +7,7 @@ using Content.Shared.Maps;
 using Content.Shared.Preferences;
 using Content.Shared.Roles;
 using Content.Shared.Station.Components;
+using Content.Shared._Wormix.Players; // Wormix
 using Robust.Shared.Configuration;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Network;
@@ -176,7 +177,7 @@ public sealed class StationJobsTest : GameTest
             };
 
             var stations = new[] { firstStation, secondStation };
-            var assigned = stationJobs.AssignJobs(fakePlayers, stations);
+            var assigned = stationJobs.AssignJobs(fakePlayers, stations, new List<CharacterWhitelistRoleWithUser>()); // Wormix
             stationJobs.AssignOverflowJobs(ref assigned, fakePlayers.Keys, fakePlayers, stations);
 
             Assert.Multiple(() =>
@@ -236,16 +237,16 @@ public sealed class StationJobsTest : GameTest
             await server.WaitAssertion(() =>
             {
                 configuration.SetCVar(CCVars.GameMinimumJobFallback, MinimumJobFallback.SameDepartment);
-                var sameDepartmentAssignments = stationJobs.AssignJobs(sameDepartmentProfiles, [station]);
+                var sameDepartmentAssignments = stationJobs.AssignJobs(sameDepartmentProfiles, [station], new List<CharacterWhitelistRoleWithUser>()); // Wormix
                 Assert.That(sameDepartmentAssignments[sameDepartmentDummy.UserId].Item1, Is.EqualTo((ProtoId<JobPrototype>?) "TCaptain"));
 
                 configuration.SetCVar(CCVars.GameMinimumJobFallback, MinimumJobFallback.AnyEligiblePlayer);
-                var anyEligibleAssignments = stationJobs.AssignJobs(anyEligibleProfiles, [station]);
+                var anyEligibleAssignments = stationJobs.AssignJobs(anyEligibleProfiles, [station], new List<CharacterWhitelistRoleWithUser>()); // Wormix
                 Assert.That(anyEligibleAssignments[sameDepartmentDummy.UserId].Item1, Is.EqualTo((ProtoId<JobPrototype>?) "TCaptain"));
                 Assert.That(anyEligibleAssignments[noPreferenceDummy.UserId].Item1, Is.EqualTo((ProtoId<JobPrototype>?) "TChaplain"));
 
                 configuration.SetCVar(CCVars.GameMinimumJobFallback, MinimumJobFallback.None);
-                var noFallbackAssignments = stationJobs.AssignJobs(noPreferenceProfiles, [station]);
+                var noFallbackAssignments = stationJobs.AssignJobs(noPreferenceProfiles, [station], new List<CharacterWhitelistRoleWithUser>()); // Wormix
                 Assert.That(noFallbackAssignments, Is.Empty);
             });
         }

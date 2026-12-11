@@ -22,6 +22,7 @@ using Content.Shared.Roles;
 using Content.Shared.Roles.Jobs;
 using Content.Shared.Spawners.Components;
 using Content.Shared.Station.Components;
+using Content.Shared._Wormix.Players; // Wormix
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Network;
@@ -91,8 +92,18 @@ namespace Content.Server.GameTicking
                 }
             }
 
+            // Wormix start
+            var profilesRestrictions = new List<CharacterWhitelistRoleWithUser>();
+
+            foreach (var (player, profile) in profiles)
+            {
+                foreach (var restriction in _whitelistManager.GetCharacterRestrictions(player, profile.Name))
+                    profilesRestrictions.Add(new CharacterWhitelistRoleWithUser(player, restriction.job, restriction.isRestricted));
+            }
+            // Wormix end
+
             var spawnableStations = GetSpawnableStations();
-            var assignedJobs = _stationJobs.AssignJobs(profiles, spawnableStations);
+            var assignedJobs = _stationJobs.AssignJobs(profiles, spawnableStations, profilesRestrictions); // Wormix
 
             _stationJobs.AssignOverflowJobs(ref assignedJobs, playerNetIds, profiles, spawnableStations);
 
@@ -134,7 +145,7 @@ namespace Content.Server.GameTicking
                 force));
         }
 
-        private void SpawnPlayer(ICommonSession player,
+        private void SpawnPlayer(ICommonSession player, // Wormix
             EntityUid station,
             string? jobId = null,
             bool lateJoin = true,
@@ -145,6 +156,17 @@ namespace Content.Server.GameTicking
             var jobBans = _banManager.GetJobBans(player.UserId);
             if (jobBans == null || jobId != null && jobBans.Contains(jobId)) //TODO: use IsRoleBanned directly?
                 return;
+
+            // Wormix start
+            if (jobId != null && _whitelistManager.IsJobDenied(player.UserId, character.Name, jobId))
+                return;
+
+            if (jobId != null && _whitelistManager.IsJobAllowed(player.UserId, character.Name, jobId))
+            {
+                SpawnPlayer(player, character, station, jobId, lateJoin, silent);
+                return;
+            }
+            // Wormix end
 
             if (jobId != null)
             {
@@ -158,7 +180,7 @@ namespace Content.Server.GameTicking
             SpawnPlayer(player, character, station, jobId, lateJoin, silent);
         }
 
-        private void SpawnPlayer(ICommonSession player,
+        private void SpawnPlayer(ICommonSession player, // Wormix
             HumanoidCharacterProfile character,
             EntityUid station,
             string? jobId = null,
@@ -245,6 +267,11 @@ namespace Content.Server.GameTicking
                 PlayerJoinGame(player, silent);
                 return;
             }
+
+            // Wormix start
+            if (jobId != null && _whitelistManager.IsJobDenied(player.UserId, originalCharacter.Name, jobId))
+                return;
+            // Wormix end
 
             // Figure out job restrictions
             var restrictedRoles = new HashSet<ProtoId<JobPrototype>>();

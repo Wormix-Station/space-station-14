@@ -1,4 +1,4 @@
-using Content.Server.Administration;
+﻿using Content.Server.Administration;
 using Content.Server.Administration.Managers;
 using Content.Server.Afk;
 using Content.Server.Database;
@@ -6,6 +6,7 @@ using Content.Server.GameTicking;
 using Content.Server.GameTicking.Events;
 using Content.Server.Preferences.Managers;
 using Content.Server.Station.Events;
+using Content.Shared._Wormix.Players; // Wormix
 using Content.Shared.Afk.Events;
 using Content.Shared.CCVar;
 using Content.Shared.GameTicking;
@@ -34,6 +35,7 @@ public sealed partial class PlayTimeTrackingSystem : EntitySystem
 {
     [Dependency] private IAdminManager _adminManager = default!;
     [Dependency] private IAfkManager _afk = default!;
+    [Dependency] private IBanManager _banManager = default!; // Wormix
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private IPlayerManager _playerManager = default!;
     [Dependency] private IServerPreferencesManager _preferencesManager = default!;
@@ -180,7 +182,7 @@ public sealed partial class PlayTimeTrackingSystem : EntitySystem
 
     private void OnStationJobsGetCandidates(ref StationJobsGetCandidatesEvent ev)
     {
-        RemoveDisallowedJobs(ev.Player, ev.Jobs);
+        RemoveDisallowedJobs(ev.Player, ev.Jobs, ev.ProfilesRestrictions); // Wormix
     }
 
     private void OnIsRoleAllowed(ref IsRoleAllowedEvent ev)
@@ -327,16 +329,51 @@ public sealed partial class PlayTimeTrackingSystem : EntitySystem
     }
     // WL-Changes-end
 
-    public void RemoveDisallowedJobs(NetUserId userId, List<ProtoId<JobPrototype>> jobs)
+    public void RemoveDisallowedJobs(NetUserId userId, List<ProtoId<JobPrototype>> jobs, List<CharacterWhitelistRoleWithUser> ProfilesRestrictions) // Wormix
     {
         // WL-Changes-start
         if (!_playerManager.TryGetSessionById(userId, out var player))
             return;
 
         var disallowed = GetDisallowedJobs(player);
+        // WL-Changes-end
+
+        // Wormix start
+        var playerRestrictions = ProfilesRestrictions
+            .Where(x => x.player == userId)
+            .ToList();
+
+        var jobBans = _banManager.GetJobBans(userId);
+        // Wormix end
 
         for (var i = 0; i < jobs.Count; i++)
         {
+            // Wormix start
+            var isRestricted = playerRestrictions.Find(x => x.job == jobs[i].Id);
+
+            if (isRestricted != null)
+            {
+                switch (isRestricted.isRestricted)
+                {
+                    case true:
+                        jobs.RemoveSwap(i);
+                        i--;
+                        continue;
+
+                    case false:
+                        // allow bypasses requirements, but not job bans
+                        if (jobBans is { } banned && banned.Contains(jobs[i]))
+                        {
+                            jobs.RemoveSwap(i);
+                            i--;
+                        }
+
+                        continue;
+                }
+            }
+
+            // Wormix end
+
             if (!disallowed.Contains(jobs[i]))
                 continue;
 

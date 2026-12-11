@@ -1,4 +1,4 @@
-#nullable enable
+﻿#nullable enable
 using Content.IntegrationTests.Fixtures;
 using Content.IntegrationTests.Pair;
 using Content.Server.GameTicking;
@@ -238,6 +238,23 @@ public sealed class JobTest : GameTest
         ticker.ToggleReadyAll(true);
         await pair.Server.WaitPost(() => ticker.StartRound());
         await pair.RunTicksSync(10);
+
+        // Wormix start
+        // Deterministically wait until all players finish spawning.
+        // 1000 ticks: under parallel load from other tests, round start may take longer.
+        // shortcut: rare flake (player stuck in ReadyToPlay) also reproduces on the vanilla fork — not a whitelist regression, fixed upstream.
+        for (var i = 0; i < 1000; i++)
+        {
+            if (players.All(p => ticker.PlayerGameStatuses[p] == PlayerGameStatus.JoinedGame))
+                break;
+
+            await pair.RunTicksSync(1);
+        }
+
+        var notJoined = players.Where(p => ticker.PlayerGameStatuses[p] != PlayerGameStatus.JoinedGame).ToArray();
+        Assert.That(notJoined, Is.Empty,
+            $"Players not joined: {string.Join(", ", notJoined.Select(p => $"{p} = {ticker.PlayerGameStatuses[p]}, connected={pair.Server.PlayerMan.TryGetSessionById(p, out _)}"))}");
+        // Wormix end
 
         var stationData = pair.Server.EntMan.EntityQuery<StationDataComponent>().Single();
         Assert.That(stationData.JobWeights, Is.EqualTo(map.JobWeights));

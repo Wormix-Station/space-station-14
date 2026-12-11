@@ -1,4 +1,6 @@
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
+using Content.Client.Lobby;
+using Content.Shared._Wormix.Players;
 using Content.Shared.CCVar;
 using Content.Shared.Players;
 using Content.Shared.Players.JobWhitelist;
@@ -24,10 +26,14 @@ public sealed partial class JobRequirementsManager : ISharedPlaytimeManager
     [Dependency] private IPlayerManager _playerManager = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;
 
+    [Dependency] private IClientPreferencesManager _preferences = default!; // Wormix
+
     private readonly Dictionary<string, TimeSpan> _roles = new();
     private readonly List<ProtoId<JobPrototype>> _jobBans = new();
     private readonly List<ProtoId<AntagPrototype>> _antagBans = new();
     private readonly List<string> _jobWhitelists = new();
+
+    private readonly List<CharacterWhitelistRole> _restrictions = new(); // Wormix
 
     private ISawmill _sawmill = default!;
 
@@ -41,9 +47,43 @@ public sealed partial class JobRequirementsManager : ISharedPlaytimeManager
         _net.RegisterNetMessage<MsgRoleBans>(RxRoleBans);
         _net.RegisterNetMessage<MsgPlayTime>(RxPlayTime);
         _net.RegisterNetMessage<MsgJobWhitelist>(RxJobWhitelist);
+        _net.RegisterNetMessage<MsgJobCharacterWhitelist>(RxJobCharacterWhitelist); // Wormix
 
         _client.RunLevelChanged += ClientOnRunLevelChanged;
     }
+
+    // Wormix start
+
+    private void RxJobCharacterWhitelist(MsgJobCharacterWhitelist message)
+    {
+        _restrictions.Clear();
+
+        _restrictions.AddRange(message.CharactersWhitelist);
+
+        Updated?.Invoke();
+    }
+
+    public bool IsListAllowed(ProtoId<JobPrototype> job)
+    {
+        var characterName = _preferences?.Preferences?.SelectedCharacter?.Name;
+
+        if (characterName == null)
+            return false;
+
+        return _restrictions.Exists(r => r.characterName == characterName && r.job == job.Id && !r.isRestricted);
+    }
+
+    public bool IsListDenied(ProtoId<JobPrototype> job)
+    {
+        var characterName = _preferences?.Preferences?.SelectedCharacter?.Name;
+
+        if (characterName == null)
+            return false;
+
+        return _restrictions.Exists(r => r.characterName == characterName && r.job == job.Id && r.isRestricted);
+    }
+
+    // Wormix end
 
     private void ClientOnRunLevelChanged(object? sender, RunLevelChangedEventArgs e)
     {
@@ -54,6 +94,8 @@ public sealed partial class JobRequirementsManager : ISharedPlaytimeManager
             _jobWhitelists.Clear();
             _jobBans.Clear();
             _antagBans.Clear();
+
+            _restrictions.Clear(); // Wormix
         }
     }
 
@@ -142,6 +184,24 @@ public sealed partial class JobRequirementsManager : ISharedPlaytimeManager
             reasons = [FormattedMessage.FromUnformatted(Loc.GetString("role-ban"))]; // WL-Changes
             return false;
         }
+
+        // Wormix start
+
+        // Deny if not allowed
+        if (IsListDenied(job))
+        {
+            reasons = [FormattedMessage.FromUnformatted(Loc.GetString("background-not-allow"))];
+            return false;
+        }
+
+        // Allow if allowed
+        if (IsListAllowed(job))
+        {
+            reasons = [];
+            return true;
+        }
+
+        // Wormix end
 
         // Check whitelist requirements
         if (!CheckWhitelist(job, out reasons))

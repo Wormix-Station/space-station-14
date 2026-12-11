@@ -792,6 +792,26 @@ namespace Content.Server.Database.Migrations.Postgres
                     b.ToTable("blacklist", (string)null);
                 });
 
+            modelBuilder.Entity("Content.Server.Database.CharacterWhitelist", b =>
+                {
+                    b.Property<int>("ProfileId")
+                        .HasColumnType("integer")
+                        .HasColumnName("profile_id");
+
+                    b.Property<bool>("IsRestricted")
+                        .HasColumnType("boolean")
+                        .HasColumnName("is_restricted");
+
+                    b.Property<string>("RoleId")
+                        .HasColumnType("text")
+                        .HasColumnName("role_id");
+
+                    b.HasKey("ProfileId", "RoleId")
+                        .HasName("PK_character_whitelists");
+
+                    b.ToTable("character_whitelists", (string)null);
+                });
+
             modelBuilder.Entity("Content.Server.Database.ConnectionLog", b =>
                 {
                     b.Property<int>("Id")
@@ -1221,14 +1241,14 @@ namespace Content.Server.Database.Migrations.Postgres
                         .HasColumnType("text")
                         .HasColumnName("date_of_birth");
 
+                    b.Property<int>("ERPStatus")
+                        .HasColumnType("integer")
+                        .HasColumnName("erpstatus");
+
                     b.Property<string>("EmploymentRecord")
                         .IsRequired()
                         .HasColumnType("text")
                         .HasColumnName("employment_record");
-
-                    b.Property<int>("ERPStatus")
-                        .HasColumnType("integer")
-                        .HasColumnName("erpstatus");
 
                     b.Property<string>("EyeColor")
                         .IsRequired()
@@ -1274,7 +1294,6 @@ namespace Content.Server.Database.Migrations.Postgres
                         .HasColumnType("integer")
                         .HasColumnName("height");
 
-                    // EE edit - height
                     b.Property<float?>("HeightScale")
                         .HasColumnType("real")
                         .HasColumnName("height_scale");
@@ -2071,6 +2090,18 @@ namespace Content.Server.Database.Migrations.Postgres
                     b.Navigation("Round");
                 });
 
+            modelBuilder.Entity("Content.Server.Database.CharacterWhitelist", b =>
+                {
+                    b.HasOne("Content.Server.Database.Profile", "Profile")
+                        .WithMany("JobWhitelists")
+                        .HasForeignKey("ProfileId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_character_whitelists_profile_profile_id");
+
+                    b.Navigation("Profile");
+                });
+
             modelBuilder.Entity("Content.Server.Database.ConnectionLog", b =>
                 {
                     b.HasOne("Content.Server.Database.Server", "Server")
@@ -2463,6 +2494,8 @@ namespace Content.Server.Database.Migrations.Postgres
                     b.Navigation("JobSubnames");
 
                     b.Navigation("JobUnblockings");
+
+                    b.Navigation("JobWhitelists");
 
                     b.Navigation("Jobs");
 

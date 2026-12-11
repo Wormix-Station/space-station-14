@@ -1,4 +1,5 @@
 using Content.Server._Corvax.Events;
+using Content.Server._Wormix.Players; // Wormix
 using Content.Corvax.Interfaces.Server;
 using Content.Shared.Administration;
 using Content.Shared.CCVar;
@@ -21,6 +22,7 @@ namespace Content.Server.GameTicking
     public sealed partial class ServerGameTicker
     {
         [Dependency] private IPlayerManager _playerManager = default!;
+        [Dependency] private JobCharacterWhitelistManager _whitelistManager = default!; // Wormix
 
         private void InitializePlayer()
         {

@@ -2,6 +2,7 @@ using Content.Server.Acz;
 using Content.Server.Administration;
 using Content.Server.Administration.Logs;
 using Content.Server.Administration.Managers;
+using Content.Server._Wormix.Players; // Wormix
 using Content.Server.Afk;
 using Content.Server.Chat.Managers;
 using Content.Server.Connection;
@@ -73,6 +74,7 @@ namespace Content.Server.Entry
         [Dependency] private IVoteManager _voteManager = default!;
         [Dependency] private IWatchlistWebhookManager _watchlistWebhookManager = default!;
         [Dependency] private JobWhitelistManager _job = default!;
+        [Dependency] private JobCharacterWhitelistManager _jobWhitelistManager = default!; // Wormix
         [Dependency] private MultiServerKickManager _multiServerKick = default!;
         [Dependency] private PlayTimeTrackingManager _playTimeTracking = default!;
         [Dependency] private PlayerRateLimitManager _rateLimit = default!;
@@ -170,6 +172,10 @@ namespace Content.Server.Entry
             _multiServerKick.Initialize();
             _cvarCtrl.Initialize();
             _feedbackManager.Initialize();
+
+            //Wormix start
+            _jobWhitelistManager.Initialize();
+            //Wormix end
         }
 
         public override void Update(ModUpdateLevel level, FrameEventArgs frameEventArgs)

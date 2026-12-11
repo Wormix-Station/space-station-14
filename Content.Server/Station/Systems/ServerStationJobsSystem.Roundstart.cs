@@ -8,6 +8,7 @@ using Content.Shared.Preferences;
 using Content.Shared.Roles;
 using Content.Shared.Roles.Jobs;
 using Content.Shared.Station.Components;
+using Content.Shared._Wormix.Players; // Wormix
 using Robust.Shared.Network;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
@@ -71,6 +72,7 @@ public sealed partial class ServerStationJobsSystem
     /// </summary>
     /// <param name="profiles">The profiles to use for selection.</param>
     /// <param name="stations">List of stations to assign for.</param>
+    /// <param name="profilesRestrictions"></param> // Wormix
     /// <param name="useRoundStartJobs">Whether or not to use the round-start minimum jobs for the stations.</param>
     /// <returns>List of players and their assigned jobs.</returns>
     /// <remarks>
@@ -83,6 +85,7 @@ public sealed partial class ServerStationJobsSystem
     public Dictionary<NetUserId, (ProtoId<JobPrototype>?, EntityUid)> AssignJobs(
         Dictionary<NetUserId, HumanoidCharacterProfile> profiles,
         IReadOnlyList<EntityUid> stations,
+        List<CharacterWhitelistRoleWithUser> profilesRestrictions, // Wormix
         bool useRoundStartJobs = true)
     {
         DebugTools.Assert(stations.Count > 0);
@@ -111,7 +114,7 @@ public sealed partial class ServerStationJobsSystem
 
         // Jobs assigned after this point must satisfy bans, antag restrictions, and any other candidate filter.
         // The minimum phase selects players for a job*, and the maximum phase selects jobs for a player.
-        var jobCandidates = GetJobCandidates(profiles);
+        var jobCandidates = GetJobCandidates(profiles, profilesRestrictions); // Wormix
         var playerCandidates = GetPlayerCandidates(jobCandidates);
 
         // Phase one: complete every required role on a station before considering the next station.
@@ -135,7 +138,7 @@ public sealed partial class ServerStationJobsSystem
 
                     if (!TryPickCandidate(job, jobCandidates, out var player) &&
                         !TryPickMinimumJobFallbackCandidate(
-                            job, profiles, jobFallback, out player))
+                            job, profiles, jobFallback, profilesRestrictions, out player)) // Wormix
                     {
                         break;
                     }
@@ -323,7 +326,8 @@ public sealed partial class ServerStationJobsSystem
     /// <param name="profiles">Profiles to look in.</param>
     /// <returns>Jobs and their eligible players, grouped by player preference.</returns>
     private Dictionary<ProtoId<JobPrototype>, Dictionary<JobPriority, HashSet<NetUserId>>> GetJobCandidates(
-        IReadOnlyDictionary<NetUserId, HumanoidCharacterProfile> profiles)
+        IReadOnlyDictionary<NetUserId, HumanoidCharacterProfile> profiles,
+        List<CharacterWhitelistRoleWithUser> profilesRestrictions) // Wormix
     {
         var outputDict = new Dictionary<ProtoId<JobPrototype>, Dictionary<JobPriority, HashSet<NetUserId>>>();
 
@@ -333,7 +337,7 @@ public sealed partial class ServerStationJobsSystem
         {
             var roleBans = _banManager.GetJobBans(player);
             var profileJobs = profile.JobPriorities.Keys.Select(k => new ProtoId<JobPrototype>(k)).ToList();
-            var ev = new StationJobsGetCandidatesEvent(player, profileJobs);
+            var ev = new StationJobsGetCandidatesEvent(player, profileJobs, profilesRestrictions); // Wormix
             RaiseLocalEvent(ref ev);
 
             // Shouldn't happen but you know :P
@@ -385,18 +389,19 @@ public sealed partial class ServerStationJobsSystem
         ProtoId<JobPrototype> job,
         IReadOnlyDictionary<NetUserId, HumanoidCharacterProfile> profiles,
         MinimumJobFallback fallback,
+        List<CharacterWhitelistRoleWithUser> profilesRestrictions, // Wormix
         out NetUserId player)
     {
         switch (fallback)
         {
             case MinimumJobFallback.SameDepartment:
-                return TryPickSameDepartmentCandidate(job, profiles, out player);
+                return TryPickSameDepartmentCandidate(job, profiles, profilesRestrictions, out player); // Wormix
 
             case MinimumJobFallback.AnyEligiblePlayer:
-                if (TryPickSameDepartmentCandidate(job, profiles, out player))
+                if (TryPickSameDepartmentCandidate(job, profiles, profilesRestrictions, out player)) // Wormix
                     return true;
 
-                return TryPickCandidateIgnoringPreferences(job, profiles, out player);
+                return TryPickCandidateIgnoringPreferences(job, profiles, profilesRestrictions, out player); // Wormix
 
             default:
                 player = default;
@@ -410,6 +415,7 @@ public sealed partial class ServerStationJobsSystem
     private bool TryPickSameDepartmentCandidate(
         ProtoId<JobPrototype> job,
         IReadOnlyDictionary<NetUserId, HumanoidCharacterProfile> profiles,
+        List<CharacterWhitelistRoleWithUser> profilesRestrictions, // Wormix
         out NetUserId player)
     {
         if (!_jobs.TryGetPrimaryDepartment(job.Id, out var department) || department.IgnoreForDepartmentFallback)
@@ -422,7 +428,7 @@ public sealed partial class ServerStationJobsSystem
             .Where(pair => pair.Value.JobPriorities.Any(preference =>
                 preference.Value != JobPriority.Never && department.Roles.Contains(preference.Key)))
             .ToDictionary();
-        return TryPickCandidateIgnoringPreferences(job, matchingProfiles, out player);
+        return TryPickCandidateIgnoringPreferences(job, matchingProfiles, profilesRestrictions, out player); // Wormix
     }
 
     /// <summary>
@@ -435,6 +441,7 @@ public sealed partial class ServerStationJobsSystem
     private bool TryPickCandidateIgnoringPreferences(
         ProtoId<JobPrototype> job,
         IReadOnlyDictionary<NetUserId, HumanoidCharacterProfile> profiles,
+        List<CharacterWhitelistRoleWithUser> profilesRestrictions, // Wormix
         out NetUserId player)
     {
         if (!ProtoMan.HasIndex(job))
@@ -452,7 +459,7 @@ public sealed partial class ServerStationJobsSystem
                 continue;
 
             var jobs = new List<ProtoId<JobPrototype>> { job };
-            var ev = new StationJobsGetCandidatesEvent(userId, jobs);
+            var ev = new StationJobsGetCandidatesEvent(userId, jobs, profilesRestrictions); // Wormix
             RaiseLocalEvent(ref ev);
 
             if (!jobs.Contains(job))
