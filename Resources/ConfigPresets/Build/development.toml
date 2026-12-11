@@ -16,7 +16,7 @@ role_time = 0.5
 quick_lottery = true
 
 [movement]
-mob_pushing = true
+mob_pushing = false # Wormix off this sh#t
 
 [physics]
 # Makes mapping annoying

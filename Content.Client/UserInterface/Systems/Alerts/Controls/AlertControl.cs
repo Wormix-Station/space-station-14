@@ -1,4 +1,6 @@
 using System.Numerics;
+using Content.Client._Wormix.Alerts; // Wormix edit
+using Robust.Client.Player; // Wormix edit
 using Content.Client.Actions.UI;
 using Content.Client.Cooldown;
 using Content.Shared.Alert;
@@ -13,6 +15,7 @@ namespace Content.Client.UserInterface.Systems.Alerts.Controls
     public sealed partial class AlertControl : BaseButton
     {
         [Dependency] private IEntityManager _entityManager = default!;
+        [Dependency] private IPlayerManager _player = default!; // Wormix edit
 
         private readonly SpriteSystem _sprite;
 
@@ -81,7 +84,17 @@ namespace Content.Client.UserInterface.Systems.Alerts.Controls
         private Control SupplyTooltip(Control? sender)
         {
             var msg = FormattedMessage.FromMarkupOrThrow(Loc.GetString(Alert.Name));
-            var desc = FormattedMessage.FromMarkupOrThrow(Loc.GetString(Alert.Description));
+            // Wormix-start: let systems fill the description
+            var descText = Loc.GetString(Alert.Description);
+            if (_player.LocalEntity is { } local)
+            {
+                var ev = new GetAlertDescriptionEvent(Alert.ID);
+                _entityManager.EventBus.RaiseLocalEvent(local, ref ev);
+                descText = ev.Description ?? descText;
+            }
+
+            var desc = FormattedMessage.FromMarkupOrThrow(descText);
+            // Wormix-end
             return new ActionAlertTooltip(msg, desc) { Cooldown = Cooldown };
         }
 

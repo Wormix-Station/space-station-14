@@ -240,6 +240,13 @@
   - type: CuffedMeleeWeapon
     weaponId: CuffedVulpkaninAttack
   #WL-Changes-End
+  # Wormix-start: faster runner, shorter breath
+  - type: Pace
+    maxPace: 8
+    accelerationMultiplier: 1.3
+  - type: Breath
+    drainMultiplier: 1.5
+  # Wormix-end
 
 - type: entity
   parent: OrganBaseOrganic

@@ -44,6 +44,11 @@ binds:
 - function: Walk
   type: State
   key: Shift
+# Wormix-start
+- function: PaceModifier
+  type: State
+  key: Shift
+# Wormix-end
 # Shuttle
 - function: ShuttleStrafeUp
   type: State

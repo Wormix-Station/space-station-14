@@ -1,4 +1,5 @@
 using Content.Shared.Input;
+using Content.Shared._Wormix.Input; // Wormix edit
 using Robust.Shared.Input;
 
 namespace Content.Client.Input
@@ -126,6 +127,7 @@ namespace Content.Client.Input
             human.AddFunction(ContentKeyFunctions.ToggleKnockdown);
             human.AddFunction(ContentKeyFunctions.OpenEmotesMenu);
             human.AddFunction(ContentKeyFunctions.TogglePosing);
+            human.AddFunction(WormixKeyFunctions.PaceModifier); // Wormix edit
 
             var ghost = contexts.New("ghost", "human");
             ghost.AddFunction(EngineKeyFunctions.MoveUp);

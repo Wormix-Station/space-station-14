@@ -1,5 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Numerics;
+using Content.Shared._Wormix.Movement; // Wormix edit
 using Content.Shared.ActionBlocker;
 using Content.Shared.CCVar;
 using Content.Shared.Friction;
@@ -46,6 +47,7 @@ public abstract partial class SharedMoverController : VirtualController
     [Dependency] private SharedMapSystem _mapSystem = default!;
     [Dependency] private SharedGravitySystem _gravity = default!;
     [Dependency] private SharedSwimSystem _swim = default!; //WLSwiming
+    [Dependency] private PaceSystem _pace = default!; // Wormix edit
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private TagSystem _tags = default!;
 
@@ -290,6 +292,20 @@ public abstract partial class SharedMoverController : VirtualController
             var walkSpeed = moveSpeedComponent?.CurrentWalkSpeed ?? MovementSpeedModifierComponent.DefaultBaseWalkSpeed;
             var sprintSpeed = moveSpeedComponent?.CurrentSprintSpeed ?? MovementSpeedModifierComponent.DefaultBaseSprintSpeed;
 
+            // Wormix-start: pace replaces walk/run speed
+            // Held keys as a world direction, without sub-tick blending.
+            var paceDirection = DirVecForButtons(mover.HeldMoveButtons);
+            if (_relativeMovement)
+                paceDirection = GetParentGridAngle(mover).RotateVec(paceDirection);
+
+            // velocity is still what physics left after the last step.
+            if (_pace.TryUpdatePace(uid, paceDirection, velocity.Length(), frameTime, moveSpeedComponent, out var paceSpeed))
+            {
+                walkSpeed = paceSpeed;
+                sprintSpeed = paceSpeed;
+            }
+            // Wormix-end
+
             wishDir = AssertValidWish(mover, walkSpeed, sprintSpeed);
 
             if (wishDir != Vector2.Zero)
@@ -336,6 +352,11 @@ public abstract partial class SharedMoverController : VirtualController
          * prevent jerky movement!
          */
         PhysicsSystem.SetLinearVelocity(uid, velocity, body: physicsComponent);
+
+        // Wormix-start: remember the set speed for collision checks
+        if (!weightless && !inAirHelpless)
+            _pace.RecordMoveSpeed(uid, velocity.Length());
+        // Wormix-end
 
         // Ensures that players do not spiiiiiiin
         PhysicsSystem.SetAngularVelocity(uid, 0, body: physicsComponent);

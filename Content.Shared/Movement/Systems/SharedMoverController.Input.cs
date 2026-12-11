@@ -367,6 +367,11 @@ namespace Content.Shared.Movement.Systems
 
             if (moverComp == null) return;
 
+            // Wormix-start: walk key does nothing with pace
+            if (_pace.HasPace(uid))
+                return;
+            // Wormix-end
+
             SetSprinting((uid, moverComp), subTick, walking);
         }
 

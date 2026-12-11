@@ -1,0 +1,4 @@
+- files: ["heavy1.ogg", "heavy2.ogg", "heavy3.ogg", "heavy4.ogg", "heavy5.ogg", "quickened1.ogg", "quickened2.ogg", "quickened3.ogg", "recovered.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Gleck"
+  source: "https://github.com/Wormix-Station/space-station-14"

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Gleck",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "progress0"
+    },
+    {
+      "name": "progress1"
+    },
+    {
+      "name": "progress2"
+    },
+    {
+      "name": "progress3"
+    },
+    {
+      "name": "progress4"
+    },
+    {
+      "name": "progress5"
+    }
+  ]
+}

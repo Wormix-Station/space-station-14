@@ -1,0 +1,102 @@
+- type: breathSounds
+  id: BreathBase
+  abstract: true
+  params:
+    variation: 0.08
+  heartbeat:
+    collection: BreathHeartbeat
+    params:
+      volume: -15
+
+- type: breathSounds
+  id: BreathMasculine
+  parent: BreathBase
+  voices:
+  - MaleHuman
+  - MaleReptilian
+  - MaleSlime
+  - MaleVulpkanin
+  - UnisexDwarf
+  params:
+    volume: -8
+  breathing:
+    Quickened:
+      collection: BreathMasculineQuickened
+    Heavy:
+      collection: BreathMasculineHeavy
+    Wheezing:
+      collection: BreathMasculineWheezing
+  recovered: /Audio/_Wormix/Breath/Masculine/recovered.ogg
+
+- type: breathSounds
+  id: BreathFeminine
+  parent: BreathBase
+  voices:
+  - FemaleHuman
+  - FemaleReptilian
+  - FemaleSlime
+  - FemaleVulpkanin
+  - FemaleDwarf
+  params:
+    volume: -12
+  breathing:
+    Quickened:
+      collection: BreathFeminineQuickened
+    Heavy:
+      collection: BreathFeminineHeavy
+    Wheezing:
+      collection: BreathMasculineWheezing
+  recovered: /Audio/_Wormix/Breath/Feminine/recovered.ogg
+
+# TODO Wormix: Vulp voice breath.
+
+# Fallback for unlisted voices.
+- type: breathSounds
+  id: BreathDefault
+  parent: BreathMasculine
+  voices: []
+
+- type: soundCollection
+  id: BreathHeartbeat
+  files:
+  - /Audio/_Wormix/Breath/Common/heartbeat1.ogg
+  - /Audio/_Wormix/Breath/Common/heartbeat2.ogg
+
+- type: soundCollection
+  id: BreathMasculineQuickened
+  files:
+  - /Audio/_Wormix/Breath/Masculine/quickened1.ogg
+  - /Audio/_Wormix/Breath/Masculine/quickened2.ogg
+  - /Audio/_Wormix/Breath/Masculine/quickened3.ogg
+  - /Audio/_Wormix/Breath/Masculine/quickened4.ogg
+
+- type: soundCollection
+  id: BreathMasculineHeavy
+  files:
+  - /Audio/_Wormix/Breath/Masculine/heavy1.ogg
+  - /Audio/_Wormix/Breath/Masculine/heavy2.ogg
+  - /Audio/_Wormix/Breath/Masculine/heavy3.ogg
+  - /Audio/_Wormix/Breath/Masculine/heavy4.ogg
+
+- type: soundCollection
+  id: BreathMasculineWheezing
+  files:
+  - /Audio/_Wormix/Breath/Masculine/wheezing1.ogg
+  - /Audio/_Wormix/Breath/Masculine/wheezing2.ogg
+  - /Audio/_Wormix/Breath/Masculine/wheezing3.ogg
+
+- type: soundCollection
+  id: BreathFeminineQuickened
+  files:
+  - /Audio/_Wormix/Breath/Feminine/quickened1.ogg
+  - /Audio/_Wormix/Breath/Feminine/quickened2.ogg
+  - /Audio/_Wormix/Breath/Feminine/quickened3.ogg
+
+- type: soundCollection
+  id: BreathFeminineHeavy
+  files:
+  - /Audio/_Wormix/Breath/Feminine/heavy1.ogg
+  - /Audio/_Wormix/Breath/Feminine/heavy2.ogg
+  - /Audio/_Wormix/Breath/Feminine/heavy3.ogg
+  - /Audio/_Wormix/Breath/Feminine/heavy4.ogg
+  - /Audio/_Wormix/Breath/Feminine/heavy5.ogg

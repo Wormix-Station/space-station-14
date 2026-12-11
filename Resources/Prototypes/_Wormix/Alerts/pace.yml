@@ -1,0 +1,20 @@
+# Target pace. Severity = filled sections (1-5).
+- type: alert
+  id: Pace
+  icons:
+  - sprite: /Textures/_Wormix/Interface/Pace.rsi
+    state: progress0
+  - sprite: /Textures/_Wormix/Interface/Pace.rsi
+    state: progress1
+  - sprite: /Textures/_Wormix/Interface/Pace.rsi
+    state: progress2
+  - sprite: /Textures/_Wormix/Interface/Pace.rsi
+    state: progress3
+  - sprite: /Textures/_Wormix/Interface/Pace.rsi
+    state: progress4
+  - sprite: /Textures/_Wormix/Interface/Pace.rsi
+    state: progress5
+  name: alerts-pace-name
+  description: alerts-pace-desc
+  minSeverity: 0
+  maxSeverity: 5

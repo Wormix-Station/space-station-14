@@ -19,6 +19,7 @@
   id: BaseSpeciesMobNoCrawl
   save: false
   components:
+  - type: Pace # Wormix edit
   - type: DamageVisuals
     thresholds: [ 10, 20, 30, 50, 70, 100 ]
     targetLayers:
@@ -186,6 +187,7 @@
   id: BaseSpeciesMobOrganicNoCrawl
   save: false
   components:
+  - type: Breath # Wormix edit
   - type: Satiation
     satiations:
       Hunger:
