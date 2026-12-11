@@ -237,7 +237,7 @@ public sealed partial class HumanoidProfileEditor
         Profile = Profile?.WithSpecies(newSpecies);
         OnSkinColorOnValueChanged(); // Species may have special color prefs, make sure to update it.
         _markingsModel.OrganData = _markingManager.GetMarkingData(newSpecies);
-        _markingsModel.ValidateMarkings();
+        _markingsModel.ValidateMarkings(true); // Wormix-edit
         // In case there's job restrictions for the species
         RefreshJobs();
         // In case there's species restrictions for loadouts

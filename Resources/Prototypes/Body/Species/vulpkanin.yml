@@ -14,7 +14,8 @@
       required: false
     enum.HumanoidVisualLayers.HeadTop:
       limit: 2 # WL-change
-      required: true
+      required: false # Wormix-edit
+      optionalDefault: true # Wormix-edit
       default: [ FoxEar ] # Corvax-Vulp_Port VulpEar
     enum.HumanoidVisualLayers.Snout:
       limit: 1

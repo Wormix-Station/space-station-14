@@ -183,6 +183,18 @@ public sealed partial class MarkingsViewModel
 
     private readonly Dictionary<ProtoId<MarkingPrototype>, List<Color>> _previousColors = new();
 
+    // Wormix-start
+    // Layers where a new marking takes the color of the previous one
+    private static readonly HashSet<HumanoidVisualLayers> KeepColorLayers =
+    [
+        HumanoidVisualLayers.Hair,
+        HumanoidVisualLayers.FacialHair,
+    ];
+
+    // Colors of the last removed marking per layer
+    private readonly Dictionary<(ProtoId<OrganCategoryPrototype>, HumanoidVisualLayers), List<Color>> _lastLayerColors = new();
+    // Wormix-end
+
     public MarkingsViewModel()
     {
         IoCManager.InjectDependencies(this);
@@ -278,6 +290,11 @@ public sealed partial class MarkingsViewModel
 
         var colors = _previousColors.GetValueOrDefault(markingId) ??
                      MarkingColoring.GetMarkingLayerColors(markingProto, profileData.SkinColor, profileData.EyeColor, layerMarkings);
+        // Wormix-start
+        if (GetKeptLayerColors(organ, layer, layerMarkings) is { } keptColors
+            && IsMarkingColorCustomizable(organ, layer, markingId))
+            colors = ApplyKeptColors(markingProto, colors, keptColors);
+        // Wormix-end
         var newMarking = new Marking(markingId, colors) { Forced = AnyEnforcementsLifted };
 
         var limits = groupPrototype.Limits.GetValueOrDefault(layer);
@@ -305,6 +322,35 @@ public sealed partial class MarkingsViewModel
 
         return false;
     }
+
+    // Wormix-start
+    // Color of the current marking on the layer, or of the last removed one
+    private List<Color>? GetKeptLayerColors(ProtoId<OrganCategoryPrototype> organ,
+        HumanoidVisualLayers layer,
+        List<Marking> layerMarkings)
+    {
+        if (!KeepColorLayers.Contains(layer))
+            return null;
+
+        if (layerMarkings.Count > 0)
+            return layerMarkings[^1].MarkingColors.ToList();
+
+        return _lastLayerColors.GetValueOrDefault((organ, layer));
+    }
+
+    // Copies kept colors onto the new marking, skipping forced layers
+    private static List<Color> ApplyKeptColors(MarkingPrototype proto, List<Color> colors, List<Color> kept)
+    {
+        var result = colors.ToList();
+        for (var i = 0; i < result.Count && i < kept.Count && i < proto.Sprites.Count; i++)
+        {
+            if (!proto.Sprites[i].ForcedColoring)
+                result[i] = kept[i];
+        }
+
+        return result;
+    }
+    // Wormix-end
 
     /// <summary>
     /// Returns the list of currently selected markings for the layer on the given organ
@@ -355,6 +401,10 @@ public sealed partial class MarkingsViewModel
         if (layerMarkings.Find(marking => marking.MarkingId == markingId) is { } removingMarking)
         {
             _previousColors[removingMarking.MarkingId] = removingMarking.MarkingColors.ToList();
+            // Wormix-start
+            if (KeepColorLayers.Contains(layer))
+                _lastLayerColors[(organ, layer)] = removingMarking.MarkingColors.ToList();
+            // Wormix-end
         }
         layerMarkings.RemoveAll(marking => marking.MarkingId == markingId);
         MarkingsChanged?.Invoke(organ, layer);
@@ -415,7 +465,7 @@ public sealed partial class MarkingsViewModel
     /// <summary>
     /// Ensures the markings within the model are valid.
     /// </summary>
-    public void ValidateMarkings()
+    public void ValidateMarkings(bool newAppearance = false) // Wormix-edit
     {
         foreach (var (organ, organData) in _organData)
         {
@@ -430,7 +480,7 @@ public sealed partial class MarkingsViewModel
             _marking.EnsureValidColors(actualMarkings);
             _marking.EnsureValidGroupAndSex(actualMarkings, organData.Group, organProfileData.Sex);
             _marking.EnsureValidLayers(actualMarkings, organData.Layers);
-            _marking.EnsureValidLimits(actualMarkings, organData.Group, organData.Layers, organProfileData.SkinColor, organProfileData.EyeColor);
+            _marking.EnsureValidLimits(actualMarkings, organData.Group, organData.Layers, organProfileData.SkinColor, organProfileData.EyeColor, newAppearance); // Wormix-edit
 
             _markings[organ] = actualMarkings;
         }

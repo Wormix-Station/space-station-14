@@ -66,6 +66,14 @@ public sealed partial class MarkingsLimits
     [DataField]
     public List<ProtoId<MarkingPrototype>> Default = new();
 
+    // Wormix-start
+    /// <summary>
+    /// Default markings are added only to new appearances, the layer can still be left empty.
+    /// </summary>
+    [DataField]
+    public bool OptionalDefault;
+    // Wormix-end
+
     /// <summary>
     /// Nudity markings for this layer that will be ensured if it is being enforced.
     /// </summary>

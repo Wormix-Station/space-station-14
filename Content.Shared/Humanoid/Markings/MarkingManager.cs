@@ -225,7 +225,7 @@ public sealed partial class MarkingManager
     /// <summary>
     /// Ensures the list of <see cref="markingSets"/> is valid per the limits of the <see cref="group"/>
     /// </summary>
-    public void EnsureValidLimits(Dictionary<HumanoidVisualLayers, List<Marking>> markingSets, ProtoId<MarkingsGroupPrototype> group, HashSet<HumanoidVisualLayers> layers, Color? skinColor, Color? eyeColor)
+    public void EnsureValidLimits(Dictionary<HumanoidVisualLayers, List<Marking>> markingSets, ProtoId<MarkingsGroupPrototype> group, HashSet<HumanoidVisualLayers> layers, Color? skinColor, Color? eyeColor, bool newAppearance = false) // Wormix-edit
     {
         var groupProto = _prototype.Index(group);
         var counts = new Dictionary<HumanoidVisualLayers, int>();
@@ -260,8 +260,11 @@ public sealed partial class MarkingManager
                 continue;
 
             var layerCounts = counts.GetValueOrDefault(layer);
-            if (layerCounts > 0 || !layerLimit.Required)
+            // Wormix-start
+            var addDefault = layerLimit.Required || newAppearance && layerLimit.OptionalDefault;
+            if (layerCounts > 0 || !addDefault)
                 continue;
+            // Wormix-end
 
             foreach (var marking in layerLimit.Default)
             {
