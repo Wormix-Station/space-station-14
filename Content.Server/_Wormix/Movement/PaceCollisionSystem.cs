@@ -1,6 +1,9 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Wormix
 using System.Numerics;
 using Content.Shared._Wormix.Movement;
 using Content.Shared.Damage.Systems;
+using Content.Shared.Gravity;
 using Content.Shared.Popups;
 using Content.Shared.Standing;
 using Content.Shared.Stunnable;
@@ -46,6 +49,7 @@ public sealed partial class PaceCollisionSystem : EntitySystem
     [Dependency] private SharedStunSystem _stun = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private StandingStateSystem _standing = default!;
+    [Dependency] private SharedGravitySystem _gravity = default!;
 
     // Reused to avoid allocations.
     private readonly HashSet<Entity<StandingStateComponent>> _nearby = new();
@@ -58,6 +62,10 @@ public sealed partial class PaceCollisionSystem : EntitySystem
         while (query.MoveNext(out var uid, out var pace, out var xform))
         {
             if (pace.CurrentPace < MinCollisionPace || pace.Heading == Vector2.Zero)
+                continue;
+
+            // Bumping needs both to stand on something; skip weightless drifters.
+            if (_gravity.IsWeightless(uid))
                 continue;
 
             if (FindBumped(uid, pace.Heading, xform) is not { } target)

@@ -49,49 +49,6 @@ namespace Content.Client.Options.UI.Tabs
             }
         }
 
-        private void HandleToggleWalk(BaseButton.ButtonToggledEventArgs args)
-        {
-            _cfg.SetCVar(CCVars.ToggleWalk, args.Pressed);
-            _cfg.SaveToFile();
-            InitToggleWalk();
-
-            if (!_keyControls.TryGetValue(EngineKeyFunctions.Walk, out var keyControl))
-            {
-                return;
-            }
-
-            var bindingType = args.Pressed ? KeyBindingType.Toggle : KeyBindingType.State;
-            for (var i = 0; i <= 1; i++)
-            {
-                var binding = (i == 0 ? keyControl.BindButton1 : keyControl.BindButton2).Binding;
-                if (binding == null)
-                {
-                    continue;
-                }
-
-                var registration = new KeyBindingRegistration
-                {
-                    Function = EngineKeyFunctions.Walk,
-                    BaseKey = binding.BaseKey,
-                    Mod1 = binding.Mod1,
-                    Mod2 = binding.Mod2,
-                    Mod3 = binding.Mod3,
-                    Priority = binding.Priority,
-                    Type = bindingType,
-                    CanFocus = binding.CanFocus,
-                    CanRepeat = binding.CanRepeat,
-                };
-
-                _deferCommands.Add(() =>
-                {
-                    _inputManager.RemoveBinding(binding);
-                    _inputManager.RegisterBinding(registration);
-                });
-            }
-
-            _deferCommands.Add(_inputManager.SaveToUserData);
-        }
-
         private void HandleStaticStorageUI(BaseButton.ButtonToggledEventArgs args)
         {
             _cfg.SetCVar(CCVars.StaticStorageUI, args.Pressed);
@@ -136,15 +93,6 @@ namespace Content.Client.Options.UI.Tabs
                 _keyControls.Add(function, control);
             }
 
-            void AddCheckBox(string checkBoxName, bool currentState, Action<BaseButton.ButtonToggledEventArgs>? callBackOnClick)
-            {
-                CheckBox newCheckBox = new CheckBox() { Text = Loc.GetString(checkBoxName) };
-                newCheckBox.Pressed = currentState;
-                newCheckBox.OnToggled += callBackOnClick;
-
-                KeybindsContainer.AddChild(newCheckBox);
-            }
-
             void AddToggleCvarCheckBox(string checkBoxName, CVarDef<bool> cvar)
             {
                 CheckBox newCheckBox = new CheckBox() { Text = Loc.GetString(checkBoxName) };
@@ -169,8 +117,7 @@ namespace Content.Client.Options.UI.Tabs
             AddButton(EngineKeyFunctions.MoveDown);
             AddButton(EngineKeyFunctions.MoveRight);
             AddButton(EngineKeyFunctions.Walk);
-            // Wormix edit: walk toggle is unused with pace
-            // AddCheckBox("ui-options-hotkey-toggle-walk", _cfg.GetCVar(CCVars.ToggleWalk), HandleToggleWalk);
+            // Wormix edit: walk toggle is unused with pace, checkbox intentionally not shown
             InitToggleWalk();
             AddButton(WormixKeyFunctions.PaceModifier); // Wormix edit
             AddButton(ContentKeyFunctions.ToggleKnockdown);

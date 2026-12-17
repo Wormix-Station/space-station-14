@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Wormix
 # Stub instead of breathing and heartbeat sounds
 breath-stage-normal = Your breathing evens out.
 breath-stage-quickened = You are breathing faster.

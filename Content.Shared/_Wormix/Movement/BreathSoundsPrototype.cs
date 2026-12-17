@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Wormix
 using Content.Shared.Chat.Prototypes;
 using Robust.Shared.Audio;
 using Robust.Shared.Prototypes;
@@ -8,7 +10,7 @@ namespace Content.Shared._Wormix.Movement;
 /// <summary>
 /// Breathing and heartbeat sounds for a set of voices.
 /// </summary>
-[Prototype("breathSounds")]
+[Prototype]
 public sealed partial class BreathSoundsPrototype : IPrototype, IInheritingPrototype
 {
     [IdDataField]

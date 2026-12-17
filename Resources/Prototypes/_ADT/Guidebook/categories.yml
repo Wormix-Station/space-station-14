@@ -10,6 +10,7 @@
   entries:
   - NewPlayer
   - Controls
+  - Pace # Wormix: pace movement guide
   - CharacterCreation
   - YourFirstCharacter
   - Survival

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Wormix
 using Content.Client._Wormix.Alerts;
 using Content.Shared._Wormix.Movement;
 using Content.Shared.Alert;

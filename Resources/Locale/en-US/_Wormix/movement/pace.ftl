@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Wormix
 ui-options-function-pace-modifier = Change pace (+ mouse wheel)
 
 alerts-pace-name = Pace

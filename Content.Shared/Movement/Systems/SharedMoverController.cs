@@ -293,8 +293,9 @@ public abstract partial class SharedMoverController : VirtualController
             var sprintSpeed = moveSpeedComponent?.CurrentSprintSpeed ?? MovementSpeedModifierComponent.DefaultBaseSprintSpeed;
 
             // Wormix-start: pace replaces walk/run speed
-            // Held keys as a world direction, without sub-tick blending.
-            var paceDirection = DirVecForButtons(mover.HeldMoveButtons);
+            // Input from GetVelocityInput: NPCs only write CurTickSprintMovement, HeldMoveButtons is player-only.
+            var (walkDir, sprintDir) = GetVelocityInput(mover);
+            var paceDirection = walkDir + sprintDir;
             if (_relativeMovement)
                 paceDirection = GetParentGridAngle(mover).RotateVec(paceDirection);
 
@@ -376,7 +377,7 @@ public abstract partial class SharedMoverController : VirtualController
             if (!weightless && MobMoverQuery.TryGetComponent(uid, out var mobMover) &&
                 TryGetSound(weightless, uid, mover, mobMover, xform, out var sound, tileDef: tileDef))
             {
-                var soundModifier = mover.Sprinting ? InputMoverComponent.SprintingSoundModifier : InputMoverComponent.WalkingSoundModifier;
+                var soundModifier = mover.Sprinting || _pace.IsPaceSprint(uid) ? InputMoverComponent.SprintingSoundModifier : InputMoverComponent.WalkingSoundModifier;
 
                 var audioParams = sound.Params
                     .AddVolume(soundModifier) // WL-changes
@@ -543,7 +544,7 @@ public abstract partial class SharedMoverController : VirtualController
             return false;
 
         var coordinates = xform.Coordinates;
-        var distanceNeeded = mover.Sprinting
+        var distanceNeeded = mover.Sprinting || _pace.IsPaceSprint(uid)
             ? mobMover.StepSoundMoveDistanceRunning
             : mobMover.StepSoundMoveDistanceWalking;
 

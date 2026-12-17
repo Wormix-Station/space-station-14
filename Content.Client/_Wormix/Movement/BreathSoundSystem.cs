@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Wormix
 using Content.Shared._Wormix.Movement;
 using Robust.Client.Player;
 using Robust.Shared.Audio;

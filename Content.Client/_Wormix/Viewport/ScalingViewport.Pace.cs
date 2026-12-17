@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Wormix
 using Content.Client._Wormix.Movement;
 using Robust.Client.UserInterface;
 

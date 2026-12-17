@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Wormix
 using System.Numerics;
 using Content.Shared.Alert;
 using Content.Shared.Movement.Components;
@@ -34,6 +36,18 @@ public sealed partial class PaceSystem : EntitySystem
 
     /// <summary>Heading smoothing time, in seconds.</summary>
     private const float HeadingSmoothingTime = 0.15f;
+
+    /// <summary>
+    /// Calibration rate for the per-tick turn penalty: the integral of t*t over an instant 90 degree
+    /// turn arc is ~0.05, so this factor restores parity with the old one-shot penalty (~0.25).
+    /// </summary>
+    private const float TurnPenaltyRate = 5f;
+
+    /// <summary>
+    /// Per-tick cap on the turn penalty as a fraction of the pace excess. Sharp turns would otherwise
+    /// dump up to ~55% of the excess in a single frame and feel like a rubber-band kickback.
+    /// </summary>
+    private const float MaxTurnPenaltyRatePerSecond = 1.5f;
 
     /// <summary>Turns up to this angle are free.</summary>
     private const float FreeTurnAngle = 45f;
@@ -97,7 +111,7 @@ public sealed partial class PaceSystem : EntitySystem
         _alerts.ShowAlert(ent.Owner, PaceAlert, GetAlertSeverity(ent.Comp.TargetPace));
     }
 
-    private static short GetAlertSeverity(float pace)
+    internal static short GetAlertSeverity(float pace)
     {
         if (pace <= 2f)
             return 1;
@@ -140,6 +154,12 @@ public sealed partial class PaceSystem : EntitySystem
         return _paceQuery.HasComp(uid);
     }
 
+    /// <summary>True when the current pace exceeds the reference sprint speed (louder, sparser footsteps).</summary>
+    public bool IsPaceSprint(EntityUid uid)
+    {
+        return _paceQuery.TryComp(uid, out var pace) && pace.CurrentPace > ReferenceSprintSpeed;
+    }
+
     public bool TryUpdatePace(EntityUid uid, Vector2 moveDirection, float actualSpeed, float frameTime, MovementSpeedModifierComponent? modifier, out float speed)
     {
         if (!_paceQuery.TryComp(uid, out var pace))
@@ -161,6 +181,7 @@ public sealed partial class PaceSystem : EntitySystem
             return;
 
         ent.Comp.CurrentPace = StartPace;
+        // Client predicts pace locally; without this dirty it keeps sprinting after a server-side bump reset.
         Dirty(ent);
     }
 
@@ -173,7 +194,6 @@ public sealed partial class PaceSystem : EntitySystem
             return;
 
         pace.LastMoveSpeed = speed;
-        Dirty(uid, pace);
     }
 
     private void UpdatePace(Entity<PaceComponent> ent, Vector2 moveDirection, float actualSpeed, float frameTime)
@@ -198,13 +218,12 @@ public sealed partial class PaceSystem : EntitySystem
             if (pace <= 0f)
             {
                 comp.Heading = Vector2.Zero;
-                comp.LastMoveDirection = Vector2.Zero;
             }
         }
         else
         {
-            pace = ApplyTurn(comp, pace, moveDirection, frameTime);
-            pace = ApplyCollision(comp, pace, actualSpeed);
+            pace = ApplyTurn(comp, pace, moveDirection, frameTime, out var turnT);
+            pace = ApplyCollision(comp, pace, actualSpeed, turnT);
 
             var target = comp.TargetPace;
 
@@ -218,42 +237,47 @@ public sealed partial class PaceSystem : EntitySystem
 
         comp.CurrentPace = pace;
         comp.LastPaceUpdate = now;
-        Dirty(ent);
     }
 
-    private static float ApplyTurn(PaceComponent comp, float pace, Vector2 moveDirection, float frameTime)
+    private static float ApplyTurn(PaceComponent comp, float pace, Vector2 moveDirection, float frameTime, out float turnT)
     {
+        var dir = Vector2.Normalize(moveDirection);
+
         if (comp.Heading == Vector2.Zero)
         {
-            comp.Heading = moveDirection;
-            comp.LastMoveDirection = moveDirection;
+            comp.Heading = dir;
+            turnT = 0f;
             return pace;
         }
 
-        if (Vector2.DistanceSquared(moveDirection, comp.LastMoveDirection) > 1e-4f)
+        // Penalty follows the smoothed heading: zero while running straight, strongest on sharp turns.
+        var cos = Math.Clamp(Vector2.Dot(comp.Heading, dir), -1f, 1f);
+        var angle = MathHelper.RadiansToDegrees(MathF.Acos(cos));
+
+        turnT = Math.Clamp((angle - FreeTurnAngle) / (FullPenaltyTurnAngle - FreeTurnAngle), 0f, 1f);
+        var t = turnT;
+
+        // frameTime/HeadingSmoothingTime * TurnPenaltyRate keeps the total slowdown over a turn arc close to the old one-shot penalty.
+        if (pace > StartPace)
         {
-            var cos = Math.Clamp(Vector2.Dot(comp.Heading, moveDirection), -1f, 1f);
-            var angle = MathHelper.RadiansToDegrees(MathF.Acos(cos));
-
-            var t = Math.Clamp((angle - FreeTurnAngle) / (FullPenaltyTurnAngle - FreeTurnAngle), 0f, 1f);
-
-            if (pace > StartPace)
-                pace -= (pace - StartPace) * t * t;
-
-            comp.LastMoveDirection = moveDirection;
+            var excess = pace - StartPace;
+            var penalty = excess * t * t * comp.TurnPenaltyMultiplier * TurnPenaltyRate * (frameTime / HeadingSmoothingTime);
+            // Rate-based cap keeps sharp turns from dumping speed in a single frame, regardless of tick rate.
+            pace -= Math.Min(penalty, excess * MaxTurnPenaltyRatePerSecond * frameTime);
         }
 
         var alpha = 1f - MathF.Exp(-frameTime / HeadingSmoothingTime);
-        var heading = Vector2.Lerp(comp.Heading, moveDirection, alpha);
+        var heading = Vector2.Lerp(comp.Heading, dir, alpha);
 
-        comp.Heading = heading.LengthSquared() > 1e-6f ? Vector2.Normalize(heading) : moveDirection;
+        comp.Heading = heading.LengthSquared() > 1e-6f ? Vector2.Normalize(heading) : dir;
 
         return pace;
     }
 
-    private static float ApplyCollision(PaceComponent comp, float pace, float actualSpeed)
+    private static float ApplyCollision(PaceComponent comp, float pace, float actualSpeed, float turnT)
     {
-        if (comp.LastMoveSpeed < MinCollisionCheckSpeed)
+        // While turning, the velocity dip comes from friction realigning to the new direction, not from an obstacle.
+        if (turnT > 0f || comp.LastMoveSpeed < MinCollisionCheckSpeed)
             return pace;
 
         var kept = actualSpeed / comp.LastMoveSpeed;

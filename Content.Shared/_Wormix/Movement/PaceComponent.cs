@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Wormix
 using System.Numerics;
 using Robust.Shared.GameStates;
 
@@ -21,10 +23,6 @@ public sealed partial class PaceComponent : Component
     [ViewVariables, AutoNetworkedField]
     public Vector2 Heading = Vector2.Zero;
 
-    /// <summary>Movement key direction on the last tick.</summary>
-    [ViewVariables, AutoNetworkedField]
-    public Vector2 LastMoveDirection = Vector2.Zero;
-
     /// <summary>Speed the mover set on the last step.</summary>
     [ViewVariables, AutoNetworkedField]
     public float LastMoveSpeed;
@@ -43,4 +41,8 @@ public sealed partial class PaceComponent : Component
     /// <summary>Acceleration multiplier.</summary>
     [DataField, AutoNetworkedField]
     public float AccelerationMultiplier = 1f;
+
+    /// <summary>Multiplier for the sharp-turn pace penalty (per-race tuning).</summary>
+    [DataField]
+    public float TurnPenaltyMultiplier = 1f;
 }

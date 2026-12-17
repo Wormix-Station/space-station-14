@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Wormix
 using Content.Shared.Buckle.Components;
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.Damage.Systems;
@@ -222,7 +224,7 @@ public sealed partial class BreathSystem : EntitySystem
     /// <summary>
     /// Picks the stage from breath left and whether it's recovering.
     /// </summary>
-    private static BreathStage GetStage(BreathComponent comp)
+    internal static BreathStage GetStage(BreathComponent comp)
     {
         var current = comp.Stage;
 

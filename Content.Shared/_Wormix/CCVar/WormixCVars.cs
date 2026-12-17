@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Wormix
 using Robust.Shared.Configuration;
 
 namespace Content.Shared._Wormix.CCVar;
