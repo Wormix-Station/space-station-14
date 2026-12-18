@@ -1,0 +1,20 @@
+# Orion: ported from AdventureTimeSS14/space_station_ADT (AGPL-3.0-only)
+# speedModifier fields removed: this fork's engine lacks ContentTileDefinition.SpeedModifier.
+- type: tile
+  id: ADTFloorSepia
+  parent: BaseStationTile
+  name: adt-tiles-sepia-floor
+  sprite: /Textures/ADT/Tiles/sepia.png
+  variants: 1
+  placementVariants:
+  - 1.0
+  itemDrop: FloorTileItemSepia
+
+- type: tile
+  id: ADTFloorBluespace
+  parent: BaseStationTile
+  name: adt-tiles-bluespace-floor
+  sprite: /Textures/ADT/Tiles/bluespace.png
+  footstepSounds:
+    collection: FootstepHoverBorg
+  itemDrop: FloorTileItemBluespace

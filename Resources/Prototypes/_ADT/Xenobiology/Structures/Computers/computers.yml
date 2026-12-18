@@ -1,0 +1,133 @@
+- type: entity
+  id: ComputerScienceXenobiologyBounty
+  parent: BaseComputerAiAccess
+  components:
+  - type: Sprite
+    layers:
+    - map: ["enum.ComputerVisualLayers.Frame"]
+      state: computer
+    - map: ["enum.ComputerVisualLayers.Keyboard"]
+      state: generic_keyboard
+    - map: ["enum.ComputerVisualLayers.Screen"]
+      sprite: ADT/Structures/Machines/xenobiology_console.rsi
+      state: screen
+    - map: ["enum.ComputerVisualLayers.Keys"]
+      state: tech_key
+    - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
+      state: generic_panel_open
+  - type: ComputerVisuals
+    stateScreen: screen
+  - type: ResearchClient
+  - type: XenobiologyBountyConsole
+  - type: ActivatableUI
+    key: enum.CargoConsoleUiKey.Bounty
+  - type: UserInterface
+    interfaces:
+      enum.CargoConsoleUiKey.Bounty:
+        type: XenobiologyBountyConsoleBoundUserInterface
+      enum.WiresUiKey.Key:
+        type: WiresBoundUserInterface
+  - type: Computer
+    board: XenobiologyBountyComputerCircuitboard
+  - type: PointLight
+    radius: 1.5
+    energy: 1.6
+    color: "#b89f25"
+  - type: AccessReader
+    access: [["Research"]]
+  - type: GuideHelp
+    guides:
+    - Xenobiology
+    - Science
+
+- type: entity
+  id: XenobiologyBountyComputerCircuitboard
+  parent: BaseComputerCircuitboard
+  components:
+  - type: Sprite
+    state: cpu_science
+  - type: ComputerBoard
+    prototype: ComputerScienceXenobiologyBounty
+  - type: StaticPrice
+
+- type: entity
+  id: ADTComputerXenobiologyControl
+  parent: BaseComputerAiAccess
+  components:
+  - type: Sprite
+    layers:
+    - map: ["enum.ComputerVisualLayers.Frame"]
+      state: computer
+    - map: ["enum.ComputerVisualLayers.Keyboard"]
+      state: generic_keyboard
+    - map: ["enum.ComputerVisualLayers.Screen"]
+      sprite: ADT/Structures/Machines/xenobiology_console.rsi
+      state: screen
+    - map: ["enum.ComputerVisualLayers.Keys"]
+      state: tech_key
+    - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
+      state: generic_panel_open
+  - type: ComputerVisuals
+    stateScreen: screen
+  - type: EyeControlConsole
+    eyeProto: ADTCameraEyeXeno
+    # Orion: fork maps have no Area zones, so an AllowedArea restriction would block all drone movement
+    actions:
+    - ADTActionXenobiologyAnalyzeSlime
+    - ADTActionXenobiologyCaptureSlime
+    - ADTActionXenobiologyPlaceSlime
+    - ADTActionXenobiologyFeedMonkey
+    - ADTActionXenobiologyRecycleMonkey
+    - ADTActionXenobiologyApplyMutationPotion
+    - ADTActionXenobiologyApplyStabilizerPotion
+  - type: XenobiologyControlConsole
+  - type: DeviceNetwork
+    deviceNetId: Wired
+    receiveFrequencyId: BasicDevice
+  - type: DeviceLinkSink
+    ports:
+    - XenobiologyRecyclerReceiver
+  - type: Storage
+    grid:
+    - 0,0,4,4
+    maxItemSize: Small
+    openOnActivate: false
+    clickInsert: false
+    whitelist:
+      tags:
+      - MonkeyCube
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: [ ]
+      board: !type:Container
+        ents: [ ]
+      pai_slot: !type:ContainerSlot {}
+  - type: UserInterface
+    interfaces:
+      enum.WiresUiKey.Key:
+        type: WiresBoundUserInterface
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: Computer
+    board: ADTXenobiologyControlComputerCircuitboard
+  - type: PointLight
+    radius: 1.5
+    energy: 1.6
+    color: "#b89f25"
+  - type: AccessReader
+    access: [["Research"]]
+  - type: GuideHelp
+    guides:
+    - Xenobiology
+    - Science
+
+- type: entity
+  id: ADTXenobiologyControlComputerCircuitboard
+  parent: BaseComputerCircuitboard
+  components:
+  - type: Sprite
+    state: cpu_science
+  - type: ComputerBoard
+    prototype: ADTComputerXenobiologyControl
+  - type: StaticPrice

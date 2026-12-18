@@ -1,0 +1,149 @@
+# Orion: slime-only sound collections extracted from ADT emotes.yml
+# (ADT species emote audio for Novakid/Drask/Tajaran/etc. not ported; fork has its own emotes.yml)
+
+- type: soundCollection
+  id: SlimeWhistles
+  files:
+  - /Audio/ADT/Voice/Slime/s_whistle_1.ogg
+  - /Audio/ADT/Voice/Slime/s_whistle_2.ogg
+  - /Audio/ADT/Voice/Slime/s_whistle_3.ogg
+  - /Audio/ADT/Voice/Slime/s_whistle_4.ogg
+  - /Audio/ADT/Voice/Slime/slimewhistle.ogg
+
+- type: soundCollection
+  id: MaleSlimeLaugh
+  files:
+  - /Audio/ADT/Voice/Slime/s_manlaugh1.ogg
+  - /Audio/ADT/Voice/Slime/s_manlaugh2.ogg
+
+- type: soundCollection
+  id: FemaleSlimeLaugh
+  files:
+  - /Audio/ADT/Voice/Slime/s_womanlaugh.ogg
+
+- type: soundCollection
+  id: MaleSlimeSigh
+  files:
+  - /Audio/ADT/Voice/Slime/s_male_sigh.ogg
+
+- type: soundCollection
+  id: FemaleSlimeSigh
+  files:
+  - /Audio/ADT/Voice/Slime/s_female_sigh.ogg
+
+- type: soundCollection
+  id: SlimePop
+  files:
+  - /Audio/ADT/Voice/Slime/s_pop.ogg
+
+- type: soundCollection
+  id: SlimeBubbles
+  files:
+  - /Audio/ADT/Voice/Slime/s_bubble_1.ogg
+  - /Audio/ADT/Voice/Slime/s_bubble_2.ogg
+  - /Audio/ADT/Voice/Slime/s_bubble_3.ogg
+  - /Audio/ADT/Voice/Slime/s_bubble_4.ogg
+  - /Audio/ADT/Voice/Slime/s_bubble_5.ogg
+
+- type: soundCollection
+  id: MaleSlimeCry
+  files:
+  - /Audio/ADT/Voice/Slime/s_cry_male_1.ogg
+  - /Audio/ADT/Voice/Slime/s_cry_male_2.ogg
+  - /Audio/ADT/Voice/Slime/s_cry_male_3.ogg
+  - /Audio/ADT/Voice/Slime/s_cry_male_4.ogg
+
+# Orion: female slime cry sounds are CC-BY-NC and excluded, reuse male cry set
+- type: soundCollection
+  id: FemaleSlimeCry
+  files:
+  - /Audio/ADT/Voice/Slime/s_cry_male_1.ogg
+  - /Audio/ADT/Voice/Slime/s_cry_male_2.ogg
+  - /Audio/ADT/Voice/Slime/s_cry_male_3.ogg
+  - /Audio/ADT/Voice/Slime/s_cry_male_4.ogg
+
+- type: soundCollection
+  id: MaleSlimeScreams
+  files:
+  - /Audio/ADT/Voice/Slime/s_malescream_1.ogg
+  - /Audio/ADT/Voice/Slime/s_malescream_2.ogg
+  - /Audio/ADT/Voice/Slime/s_malescream_3.ogg
+  - /Audio/ADT/Voice/Slime/s_malescream_4.ogg
+  - /Audio/ADT/Voice/Slime/s_malescream_5.ogg
+
+- type: soundCollection
+  id: FemaleSlimeScreams
+  files:
+  - /Audio/ADT/Voice/Slime/s_femalescream_1.ogg
+  - /Audio/ADT/Voice/Slime/s_femalescream_2.ogg
+  - /Audio/ADT/Voice/Slime/s_femalescream_3.ogg
+  - /Audio/ADT/Voice/Slime/s_femalescream_4.ogg
+  - /Audio/ADT/Voice/Slime/s_femalescream_5.ogg
+
+# Orion: sneeze/cough/yawn from ADT disease.yml, gasp/deathgasp from ADT gasp.yml + deathgasp.yml
+- type: soundCollection
+  id: MaleSlimeSneezes
+  files:
+  - /Audio/ADT/Voice/Slime/s_male_sneeze_1.ogg
+
+- type: soundCollection
+  id: FemaleSlimeSneezes
+  files:
+  - /Audio/ADT/Voice/Slime/s_female_sneeze_1.ogg
+
+- type: soundCollection
+  id: MaleSlimeCoughs
+  files:
+  - /Audio/ADT/Voice/Slime/s_male_cough_1.ogg
+  - /Audio/ADT/Voice/Slime/s_male_cough_2.ogg
+
+- type: soundCollection
+  id: FemaleSlimeCoughs
+  files:
+  - /Audio/ADT/Voice/Slime/s_female_cough_1.ogg
+  - /Audio/ADT/Voice/Slime/s_female_cough_2.ogg
+
+- type: soundCollection
+  id: MaleSlimeYawn
+  files:
+  - /Audio/ADT/Voice/Slime/s_male_yawn_1.ogg
+
+- type: soundCollection
+  id: FemaleSlimeYawn
+  files:
+  - /Audio/ADT/Voice/Slime/s_female_yawn_1.ogg
+
+- type: soundCollection
+  id: MaleSlimeGasp
+  files:
+  - /Audio/ADT/Effects/Gasp/Slime/s_gasp_male_1.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_gasp_male_2.ogg
+
+- type: soundCollection
+  id: FemaleSlimeGasp
+  files:
+  - /Audio/ADT/Effects/Gasp/Slime/s_gasp_female_1.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_gasp_female_2.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_gasp_female_3.ogg
+
+- type: soundCollection
+  id: MaleSlimeDeathGasp
+  files:
+  - /Audio/ADT/Effects/Gasp/Slime/s_male_deathgasp_1.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_male_deathgasp_2.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_male_deathgasp_3.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_male_deathgasp_4.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_male_deathgasp_5.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_deathgasp_1.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_deathgasp_2.ogg
+
+- type: soundCollection
+  id: FemaleSlimeDeathGasp
+  files:
+  - /Audio/ADT/Effects/Gasp/Slime/s_female_deathgasp_1.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_female_deathgasp_2.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_female_deathgasp_3.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_female_deathgasp_4.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_female_deathgasp_5.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_deathgasp_1.ogg
+  - /Audio/ADT/Effects/Gasp/Slime/s_deathgasp_2.ogg

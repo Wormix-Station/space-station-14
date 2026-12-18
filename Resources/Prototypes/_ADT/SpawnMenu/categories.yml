@@ -440,13 +440,6 @@
   - "Mobs/NPCs/Megafauna/"
 
 - type: adtSpawnCategory
-  id: ADTSpawnMobsMegafaunaByComponent
-  ruleFor: ADTSpawnMobsMegafauna
-  priority: 880
-  components:
-  - Megafauna
-
-- type: adtSpawnCategory
   id: ADTSpawnMobsPlayer
   name: adt-spawn-category-mobs-player
   parentCategory: ADTSpawnMobs

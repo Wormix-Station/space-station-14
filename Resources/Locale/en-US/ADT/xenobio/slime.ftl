@@ -1,0 +1,26 @@
+slime-action-latch-success = The {$slime} latches onto the {$target}!
+
+slime-action-eat-corpse = The {$slime} fully devours the corpse of the {$target}!
+
+slime-latch-attempt = The {$slime} tries to latch onto the {$ent}!
+
+slime-latch-fail-target-dead = You do not want to consume the {$ent}, it is dead!
+
+slime-latch-fail-already-latched = You can't latch to the {$ent}, it latched by somebody else!
+
+slime-latch-fail-max-entities = You cannot consume the {$ent}, you are full!
+
+slime-examined-stomach = [color=red]You can see something moving inside of it![/color]
+
+mob-slime-stage-baby = baby
+mob-slime-stage-adult = adult
+
+slime-examined-tamer = [color=green]It looks happy to see you![/color]
+
+slime-interaction-tame = It seems to like you now!
+
+slime-interaction-tame-fail = It seems to be not interested in you.
+
+# Jelly coating (SpeedBoosted from JellyCoatingComponent)
+jelly-coating-expired = The jelly coating on { $target } dries up and dissolves.
+jelly-coating-success = { $source } coats { $target } in jelly, boosting its speed for { $minutes } minutes!

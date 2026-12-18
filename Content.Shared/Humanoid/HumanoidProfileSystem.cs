@@ -7,6 +7,7 @@ using Content.Shared.Humanoid.Prototypes;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Preferences;
 using Content.Shared.Sprite;
+using Robust.Shared.Enums;
 using Robust.Shared.GameObjects.Components.Localization;
 using Robust.Shared.Prototypes;
 
@@ -34,6 +35,20 @@ public sealed partial class HumanoidProfileSystem : EntitySystem
 
         SubscribeLocalEvent<HumanoidProfileComponent, ExaminedEvent>(OnExamined);
     }
+
+    // Wormix-Edit-Start: ADT xenobiology port (gender change potion)
+    public void SetGender(Entity<HumanoidProfileComponent?> ent, Gender newGender)
+    {
+        if (!Resolve(ent, ref ent.Comp))
+            return;
+
+        if (ent.Comp.Gender == newGender)
+            return;
+
+        ent.Comp.Gender = newGender;
+        Dirty(ent);
+    }
+    // Wormix-Edit-End
 
     public void ApplyProfileTo(Entity<HumanoidProfileComponent?> ent, HumanoidCharacterProfile profile)
     {

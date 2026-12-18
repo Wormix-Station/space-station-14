@@ -3,6 +3,7 @@ using Content.Server.Administration.Logs;
 using Content.Server.Atmos.Components;
 using Content.Shared.Alert;
 using Content.Shared.Atmos;
+using Content.Shared.ADT.Atmos; // Wormix: ADT xenobiology pressure immunity status effect
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
 using Content.Shared.Database;
@@ -132,7 +133,9 @@ namespace Content.Server.Atmos.EntitySystems
         /// </summary>
         public float GetFeltLowPressure(EntityUid uid, BarotraumaComponent barotrauma, float environmentPressure)
         {
-            if (barotrauma.HasImmunity)
+            // Wormix-Edit-Start: ADT xenobiology pressure immunity status effect
+            if (barotrauma.HasImmunity || HasComp<SpecialPressureImmunityComponent>(uid))
+            // Wormix-Edit-End
             {
                 return Atmospherics.OneAtmosphere;
             }
@@ -146,7 +149,9 @@ namespace Content.Server.Atmos.EntitySystems
         /// </summary>
         public float GetFeltHighPressure(EntityUid uid, BarotraumaComponent barotrauma, float environmentPressure)
         {
-            if (barotrauma.HasImmunity)
+            // Wormix-Edit-Start: ADT xenobiology pressure immunity status effect
+            if (barotrauma.HasImmunity || HasComp<SpecialPressureImmunityComponent>(uid))
+            // Wormix-Edit-End
             {
                 return Atmospherics.OneAtmosphere;
             }

@@ -1,0 +1,204 @@
+# Orion: standalone version of ADT Wizard Chronofield (parent prototype not ported),
+# fork sprite/audio assets instead of unattributed ADT Wizard ones
+- type: entity
+  id: XenoExtractChronofield
+  name: sepia chronofield
+  components:
+  - type: TimedDespawn
+    lifetime: 15
+  - type: Sprite
+    color: "#FFFFFF80"
+    drawdepth: Effects
+    offset: 0, 0.5
+    noRot: true
+    snapCardinals: false
+    layers:
+      - shader: unshaded
+        sprite: Effects/chronofield.rsi
+        state: chronofield
+  - type: AnimationPlayer
+  - type: FreezeContacts
+  - type: GravPulseOnMapInit # This is required to trigger physics collision
+    maxRange: 2
+    baseRadialAcceleration: 0.01
+  - type: EmitSoundOnSpawn
+    sound:
+      path: /Audio/Effects/teleport_arrival.ogg
+      params:
+        volume: -6
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      projectile:
+        shape: !type:PhysShapeCircle
+          radius: 2
+        hard: false
+        layer:
+        - Opaque
+        - Impassable
+        - MidImpassable
+        - HighImpassable
+        - LowImpassable
+        - BulletImpassable
+        # Orion: BlobImpassable flag absent in this fork engine
+
+- type: entity
+  id: XenoGooWall
+  name: gelatinous growth
+  description: This could very well be the blob from space LIDL.
+  placement:
+    mode: SnapgridCenter
+    snap:
+      - Wall
+  components:
+  - type: Transform
+    anchored: true
+  - type: Physics
+  - type: Sprite
+    layers:
+    - sprite: ADT/Xenobiology/Specific/Xenobiology/goo_ball.rsi
+      state: goo-wall
+    drawdepth: WallMountedItems
+  - type: Clickable
+  - type: Damageable
+    damageModifierSet: Slime
+  - type: Injurable
+    damageContainer: Biological
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 30
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: MeleeSound
+    soundGroups:
+      Brute:
+        collection: desecration
+  - type: Fixtures
+    fixtures:
+      fix1:
+        hard: false
+        density: 7
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.5,-0.5,0.5,0.5"
+        layer:
+        - MidImpassable
+  - type: Airtight
+    noAirWhenFullyAirBlocked: false
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.5
+    sprintSpeedModifier: 0.5
+  - type: SpamEmitSound
+    minInterval: 20
+    maxInterval: 60
+    sound:
+      collection: MaleSlimeScreams
+      params:
+        variation: 0.125
+  - type: PointLight
+    enabled: true
+    radius: 3
+    color: teal
+
+- type: entity
+  name: random hostile mob spawner
+  id: RHostileMobSpawner
+  parent: MarkerBase
+  components:
+  - type: RandomSpawner
+    prototypes:
+    - MobAngryBee
+    - MobSpiderSpace
+    - MobCobraSpace
+    - MobCarp
+    - MobCarpMagic
+    - MobCarpHolo
+    - MobCarpRainbow
+    # Orion: MobGhoulStalker/MobGhoulProphet/MobGhoulRustWalker removed (ADT Heretic mobs not ported)
+    - ReagentSlimeSpawner
+    - MobAbomination
+    - MobHivebot
+    - MobHivebotRanged
+    - MobHivebotStrong
+    - MobWatcherLavaland
+    - MobWatcherIcewing
+    - MobWatcherMagmawing
+    - MobLuminousPerson
+    - MobLuminousObject
+    - MobLuminousEntity
+    - MobLaserRaptor
+    - MobTomatoKiller
+    - MobRatKing
+    - MobTick
+    - MobPurpleSnake
+    - MobSmallPurpleSnake
+    offset: 0.0
+
+- type: entity
+  name: random neutral mob spawner
+  id: RNeutralMobSpawner
+  parent: MarkerBase
+  components:
+  - type: RandomSpawner
+    prototypes:
+    - MobBee
+    - MobGorilla
+    - MobKangaroo
+    - MobMonkey
+    - MobKobold
+    - MobMouse
+    - MobMouseCancer
+    # Orion: MobGiantSpider removed (entity absent in this fork)
+    - MobGiantSpiderWizard
+    - MobFox
+    - MobReindeerBuck
+    - MobReindeerDoe
+    - MobCockroach
+    - MobSlimeXenobioBabyGrey
+    - MobSnail
+    - MobSnailSpeed
+    - MobSnailMoth
+    offset: 0.0
+
+- type: entity
+  name: random passive mob spawner
+  id: RPassiveMobSpawner
+  parent: MarkerBase
+  components:
+  - type: RandomSpawner
+    prototypes:
+    - MobChicken
+    - MobDuckMallard
+    - MobDuckWhite
+    - MobDuckBrown
+    - MobButterfly
+    - MobCow
+    - MobCrab
+    - MobGoat
+    - MobGoose
+    - MobLizard
+    - MobSlug
+    - ADTMobFrog
+    - MobParrot
+    - MobPenguin
+    - MobSnake
+    - MobPossum
+    - MobPossumOld
+    - MobRaccoon
+    - MobCorgi
+    - MobCorgiPuppy
+    - MobCat
+    - MobCatCalico
+    - MobCatCaracal
+    - MobCatKitten
+    - MobSloth
+    - MobFerret
+    - MobHamster
+    - MobPig
+    - MobDionaNymph
+    - MobCatShadow
+    offset: 0.0

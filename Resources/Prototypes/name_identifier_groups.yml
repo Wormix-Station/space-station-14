@@ -62,6 +62,14 @@
   minValue: 0
   maxValue: 999
 
+# Orion-Edit-Start: ADT xenobiology bounty number group
+- type: nameIdentifierGroup
+  id: Xenobounty
+  minValue: 0
+  maxValue: 999
+# Orion-Edit-End
+
+# ADT-Tweak
 - type: nameIdentifierGroup
   id: AdjectivePrefix
   identifierDataset: Adjectives

@@ -1,0 +1,9 @@
+# Orion: ported from AdventureTimeSS14/space_station_ADT (AGPL-3.0-only)
+- type: material
+  id: ADTBScrystal
+  stackEntity: ADTMaterialBScrystal1
+  name: materials-bluespace
+  unit: materials-unit-piece
+  icon: { sprite: ADT/Objects/Materials/crystal.rsi, state: crystal }
+  color: "#1d55c4"
+  price: 1

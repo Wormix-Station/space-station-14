@@ -363,6 +363,16 @@
 - type: Tag
   id: ConstructionMaterial # Storage whitelist: BorgModuleConstruction
 
+# Orion-Edit-Start: ADT xenobiology bluespace crystal tag
+- type: Tag
+  id: ADTBSCrystal
+# Orion-Edit-End
+
+# Orion-Edit-Start: ADT xenobiology tags
+- type: Tag
+  id: Organ
+# Orion-Edit-End
+
 - type: Tag
   id: Cooked # MetamorphRecipe: FoodBurgerCheese, FoodBurgerChicken, FoodBurgerCrab, FoodBurgerDuck
 
@@ -1622,6 +1632,83 @@
 - type: Tag
   id: WriteIgnoreStamps # Used by PaperSystem to allow tagged entity to bypass stamps.
 
+# Orion-Edit-Start: ADT xenobiology tags (XENOBIO block from ADT tags.yml)
+- type: Tag
+  id: XenobiologyGreyExtract
+
+- type: Tag
+  id: XenobiologyOrangeExtract
+
+- type: Tag
+  id: XenobiologyPurpleExtract
+
+- type: Tag
+  id: XenobiologyBlueExtract
+
+- type: Tag
+  id: XenobiologyMetalExtract
+
+- type: Tag
+  id: XenobiologyYellowExtract
+
+- type: Tag
+  id: XenobiologyDarkPurpleExtract
+
+- type: Tag
+  id: XenobiologyDarkBlueExtract
+
+- type: Tag
+  id: XenobiologySilverExtract
+
+- type: Tag
+  id: XenobiologyBluespaceExtract
+
+- type: Tag
+  id: XenobiologySepiaExtract
+
+- type: Tag
+  id: XenobiologyCeruleanExtract
+
+- type: Tag
+  id: XenobiologyPyriteExtract
+
+- type: Tag
+  id: XenobiologyRedExtract
+
+- type: Tag
+  id: XenobiologyGreenExtract
+
+- type: Tag
+  id: XenobiologyPinkExtract
+
+- type: Tag
+  id: XenobiologyGoldExtract
+
+- type: Tag
+  id: XenobiologyOilExtract
+
+- type: Tag
+  id: XenobiologyLightPinkExtract
+
+- type: Tag
+  id: XenobiologyBlackExtract
+
+- type: Tag
+  id: XenobiologyAdamantineExtract
+
+- type: Tag
+  id: XenoSlime
+
+- type: Tag
+  id: XenoNozzleBackTank
+
+- type: Tag
+  id: XenoVacNozzle
+
+- type: Tag
+  id: XenobiologyRainbowExtract
+# Orion-Edit-End
+
 ## X ##
 
 - type: Tag
@@ -1659,6 +1746,11 @@
 
 - type: Tag
   id: XenoborgModuleWithSimpleOverlay # Used for module blacklisting
+
+# Orion-Edit-Start: ADT silicon stealth (xenobiology) tag
+- type: Tag
+  id: ADTSiliconStealthWhitelist
+# Orion-Edit-End
 
 ## Y ##
 ## Z ##

@@ -1,0 +1,7 @@
+# Orion: ported from AdventureTimeSS14/space_station_ADT (AGPL-3.0-only)
+- type: stack
+  id: ADTBScrystal
+  name: materials-bluespace
+  icon: { sprite: ADT/Objects/Materials/crystal.rsi, state: crystal }
+  spawn: ADTMaterialBScrystal1
+  maxCount: 10

@@ -1,0 +1,4 @@
+# Orion: ported from AdventureTimeSS14/space_station_ADT (AGPL-3.0-only)
+- type: metabolizerType
+  id: XenobioSlime
+  name: metabolizer-type-xenobio-slime
