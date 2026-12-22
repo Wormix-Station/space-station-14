@@ -194,6 +194,7 @@ public sealed partial class PaceSystem : EntitySystem
             return;
 
         pace.LastMoveSpeed = speed;
+        Dirty(uid, pace);
     }
 
     private void UpdatePace(Entity<PaceComponent> ent, Vector2 moveDirection, float actualSpeed, float frameTime)
@@ -237,6 +238,9 @@ public sealed partial class PaceSystem : EntitySystem
 
         comp.CurrentPace = pace;
         comp.LastPaceUpdate = now;
+
+        // Without this the client never rolls pace back and re-applies it on every replayed tick.
+        Dirty(ent);
     }
 
     private static float ApplyTurn(PaceComponent comp, float pace, Vector2 moveDirection, float frameTime, out float turnT)

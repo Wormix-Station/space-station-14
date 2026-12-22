@@ -11,6 +11,9 @@ namespace Content.Shared._Wormix.Movement;
 [RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
 public sealed partial class PaceComponent : Component
 {
+    // Only the controlling player predicts pace; others see movement through the transform.
+    public override bool SendOnlyToOwner => true;
+
     /// <summary>Pace the entity is moving at now.</summary>
     [ViewVariables, AutoNetworkedField]
     public float CurrentPace = 0f;
