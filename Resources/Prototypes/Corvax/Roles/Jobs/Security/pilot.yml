@@ -6,15 +6,20 @@
   subnames:
   - Male: космический патрульный
   requirements:
-  - !type:DepartmentTimeRequirement
-    department: Security
-    time: 20h
+  - !type:OverallPlaytimeRequirement
+    time: 3h
   - !type:AgeRequirement
     age: 3 # Wormix-Changes-AgeRequirement
   - !type:TraitsRequirement
     inverted: true
     traits:
     - Muted
+  - !type:SpecializationRequirement # Wormix
+    specialization: Logistics
+    mainOnly: true
+  - !type:SpecializationRequirement # Wormix
+    specialization: Security
+    additionalOnly: true
   startingGear: PilotGear
   icon: "JobIconPilot"
   supervisors: job-supervisors-hos

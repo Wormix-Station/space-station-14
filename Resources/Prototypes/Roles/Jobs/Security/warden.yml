@@ -6,15 +6,16 @@
   subnames:
   - Male: администратор ИВС
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 50h # Corvax-RoleTime
+    - !type:OverallPlaytimeRequirement
+      time: 3h
     - !type:AgeRequirement
       age: 7 # Wormix-Changes-AgeRequirement
     - !type:TraitsRequirement #Corvax-TraitsRequirement
       inverted: true
       traits:
       - Muted
+    - !type:SpecializationRequirement # Wormix
+      specialization: Security
   startingGear: WardenGear
   icon: "JobIconWarden"
   supervisors: job-supervisors-hos

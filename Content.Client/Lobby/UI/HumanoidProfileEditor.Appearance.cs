@@ -256,6 +256,7 @@ public sealed partial class HumanoidProfileEditor
     private void SetAge(int newAge)
     {
         Profile = Profile?.WithAge(newAge);
+        UpdateSpecializations(); // Wormix
         UpdateRecordsEdit(); // WL-Changes-Records
         ReloadPreview();
         RefreshSkills(); // WL-Skills

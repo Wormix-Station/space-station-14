@@ -37,7 +37,8 @@ public sealed record RecordIdentityData(
     string Languages,
     string Confederation,
     string BrainSource,
-    string Country);
+    string Country,
+    string Specializations = ""); // Wormix
 
 public sealed record RecordViewData(
     RecordViewKind Kind,

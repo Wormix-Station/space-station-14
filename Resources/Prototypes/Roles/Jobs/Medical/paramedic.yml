@@ -4,11 +4,12 @@
   description: job-description-paramedic
   playTimeTracker: JobParamedic
   requirements:
+  - !type:OverallPlaytimeRequirement
+    time: 3h
   - !type:AgeRequirement
       age: 3 # Wormix-Changes-AgeRequirement
-  - !type:DepartmentTimeRequirement
-    department: Medical
-    time: 2.5h
+  - !type:SpecializationRequirement # Wormix
+    specialization: Medical
   startingGear: ParamedicGear
   icon: "JobIconParamedic"
   supervisors: job-supervisors-cmo

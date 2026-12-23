@@ -12,9 +12,13 @@
   - Male: кулинар
   - Male: работник столовой
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Service
-      time: 0.5h
+    - !type:OverallPlaytimeRequirement
+      time: 3h
+    - !type:SpecializationRequirement # Wormix
+      specialization: CentralCommand
+      inverted: true
+    - !type:SpecializationRequirement # Wormix
+      specialization: Service
   startingGear: ChefGear
   icon: "JobIconChef"
   supervisors: job-supervisors-hop

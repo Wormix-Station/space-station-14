@@ -7,11 +7,12 @@
   - Male: техник СЖО
   - Male: газовый технолог
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Engineering
-      time: 10h #10 hrs # Corvax-RoleTime
+    - !type:OverallPlaytimeRequirement
+      time: 3h
     - !type:AgeRequirement
       age: 3 # Wormix-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: Engineering
   startingGear: AtmosphericTechnicianGear
   icon: "JobIconAtmosphericTechnician"
   supervisors: job-supervisors-ce

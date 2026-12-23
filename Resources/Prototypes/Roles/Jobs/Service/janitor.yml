@@ -1,5 +1,11 @@
 - type: job
   id: Janitor
+  requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 3h
+    - !type:SpecializationRequirement # Wormix
+      specialization: CentralCommand
+      inverted: true
   name: job-name-janitor
   description: job-description-janitor
   playTimeTracker: JobJanitor

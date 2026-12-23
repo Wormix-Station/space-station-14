@@ -1,5 +1,13 @@
 - type: job
   id: Musician
+  requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 3h
+    - !type:SpecializationRequirement # Wormix
+      specialization: CentralCommand
+      inverted: true
+    - !type:SpecializationRequirement # Wormix
+      specialization: Service
   name: job-name-musician
   description: job-description-musician
   playTimeTracker: JobMusician

@@ -752,13 +752,13 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("INTEGER")
                         .HasColumnName("profile_id");
 
-                    b.Property<bool>("IsRestricted")
-                        .HasColumnType("INTEGER")
-                        .HasColumnName("is_restricted");
-
                     b.Property<string>("RoleId")
                         .HasColumnType("TEXT")
                         .HasColumnName("role_id");
+
+                    b.Property<bool>("IsRestricted")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("is_restricted");
 
                     b.HasKey("ProfileId", "RoleId")
                         .HasName("PK_character_whitelists");
@@ -1127,6 +1127,10 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("INTEGER")
                         .HasColumnName("profile_id");
 
+                    b.Property<string>("AdditionalSpecialization")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("additional_specialization");
+
                     b.Property<int>("Age")
                         .HasColumnType("INTEGER")
                         .HasColumnName("age");
@@ -1228,6 +1232,10 @@ namespace Content.Server.Database.Migrations.Sqlite
                     b.Property<float?>("HeightScale")
                         .HasColumnType("REAL")
                         .HasColumnName("height_scale");
+
+                    b.Property<string>("MainSpecialization")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("main_specialization");
 
                     b.Property<byte[]>("Markings")
                         .HasColumnType("jsonb")

@@ -4,19 +4,15 @@
   description: job-description-senior-physician
   playTimeTracker: JobSeniorPhysician
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobChemist
-      time: 6h
-    - !type:RoleTimeRequirement
-      role: JobMedicalDoctor
-      time: 6h
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 60h # 60 hrs
+    - !type:OverallPlaytimeRequirement
+      time: 3h
       # WL-Changes-start
     - !type:AgeRequirement
       age: 8 # WL-Changes-AgeRequirement
       # WL-Changes-end
+    - !type:SpecializationRequirement # Wormix
+      specialization: Medical
+      mainOnly: true
   startingGear: SeniorPhysicianGear
   icon: "JobIconSeniorPhysician"
   supervisors: job-supervisors-cmo

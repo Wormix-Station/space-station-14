@@ -798,13 +798,13 @@ namespace Content.Server.Database.Migrations.Postgres
                         .HasColumnType("integer")
                         .HasColumnName("profile_id");
 
-                    b.Property<bool>("IsRestricted")
-                        .HasColumnType("boolean")
-                        .HasColumnName("is_restricted");
-
                     b.Property<string>("RoleId")
                         .HasColumnType("text")
                         .HasColumnName("role_id");
+
+                    b.Property<bool>("IsRestricted")
+                        .HasColumnType("boolean")
+                        .HasColumnName("is_restricted");
 
                     b.HasKey("ProfileId", "RoleId")
                         .HasName("PK_character_whitelists");
@@ -1196,6 +1196,10 @@ namespace Content.Server.Database.Migrations.Postgres
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
 
+                    b.Property<string>("AdditionalSpecialization")
+                        .HasColumnType("text")
+                        .HasColumnName("additional_specialization");
+
                     b.Property<int>("Age")
                         .HasColumnType("integer")
                         .HasColumnName("age");
@@ -1297,6 +1301,10 @@ namespace Content.Server.Database.Migrations.Postgres
                     b.Property<float?>("HeightScale")
                         .HasColumnType("real")
                         .HasColumnName("height_scale");
+
+                    b.Property<string>("MainSpecialization")
+                        .HasColumnType("text")
+                        .HasColumnName("main_specialization");
 
                     b.Property<JsonDocument>("Markings")
                         .HasColumnType("jsonb")

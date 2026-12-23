@@ -13,6 +13,7 @@ using Robust.Client.ResourceManagement;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.XAML;
+using Robust.Shared.Input;
 
 namespace Content.Client._Wormix.Administration.CharacterWhitelist.UI;
 
@@ -38,7 +39,45 @@ public sealed partial class PlayerCharacterLine : BoxContainer
 
         BadgesBox.AddChild(MakeBadge(denied, DenyColor));
         BadgesBox.AddChild(MakeBadge(allowed, AllowColor));
+
+        // Wormix-Edit-Start
+        // Ignore (default) skips this control during keybind bubbling, so the
+        // right-click handler would never run; Pass makes the row a target.
+        MouseFilter = MouseFilterMode.Pass;
+        OnKeyBindDown += OnLineKeyBindDown;
+        // Wormix-Edit-End
     }
+
+    // Wormix-Edit-Start
+    public event Action? SpecializationsReset;
+
+    private void OnLineKeyBindDown(GUIBoundKeyEventArgs args)
+    {
+        if (args.Function != EngineKeyFunctions.UIRightClick)
+            return;
+
+        args.Handle();
+
+        var button = new Button { Text = Loc.GetString("character-whitelist-reset-specs") };
+        var popup = new Popup
+        {
+            Children =
+            {
+                new PanelContainer
+                {
+                    StyleClasses = { StyleClass.TooltipPanel },
+                    Children = { button },
+                },
+            },
+        };
+        button.OnPressed += _ =>
+        {
+            SpecializationsReset?.Invoke();
+            popup.Close();
+        };
+        popup.OpenAtMouse();
+    }
+    // Wormix-Edit-End
 
     private PanelContainer MakeBadge(int count, Color color)
     {

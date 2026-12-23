@@ -20,8 +20,12 @@
   - Salvage
   #WL-changes-start
   requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 3h
     - !type:AgeRequirement
       age: 0 # WL-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: Logistics
   #WL-changes-end
   special:
   - !type:GiveItemOnHolidaySpecial

@@ -7,12 +7,12 @@
   - Male: лаборант
   - Male: младший научный сотрудник
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Science
-      time: 10h
-      inverted: true # stop playing intern if you're good at science!
+    - !type:OverallPlaytimeRequirement
+      time: 3h
     - !type:AgeRequirement # WL-Changes-AgeRequirement
       age: 0 # Wormix-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: Science
   startingGear: ResearchAssistantGear
   icon: "JobIconResearchAssistant"
   supervisors: job-supervisors-science

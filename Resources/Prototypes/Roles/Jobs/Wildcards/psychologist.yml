@@ -6,6 +6,8 @@
   requirements:
     - !type:AgeRequirement
       age: 7 # Wormix-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: Medical
   subnames:
   - Male: психиатр
   startingGear: PsychologistGear

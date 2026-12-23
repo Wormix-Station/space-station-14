@@ -137,6 +137,15 @@ namespace Content.Shared.Preferences
 
         [DataField]
         public int Age { get; set; } = 18;
+        // Wormix-Edit-Start
+        public const int AdditionalSpecializationMinAge = 30;
+
+        [DataField]
+        public ProtoId<SpecializationPrototype>? MainSpecialization { get; set; }
+
+        [DataField]
+        public ProtoId<SpecializationPrototype>? AdditionalSpecialization { get; set; }
+        // Wormix-Edit-End
 
         [DataField]
         public Sex Sex { get; private set; } = Sex.Male;
@@ -321,6 +330,11 @@ namespace Content.Shared.Preferences
             // EE edit - height-Start
             Width = other.Width;
             // EE edit - height-End
+
+            // Wormix-Edit-Start
+            MainSpecialization = other.MainSpecialization;
+            AdditionalSpecialization = other.AdditionalSpecialization;
+            // Wormix-Edit-End
         }
 
         /// <summary>
@@ -708,6 +722,18 @@ namespace Content.Shared.Preferences
             return new(this) { Age = age };
         }
 
+        // Wormix-Edit-Start
+        public HumanoidCharacterProfile WithMainSpecialization(ProtoId<SpecializationPrototype>? spec)
+        {
+            return new(this) { MainSpecialization = spec };
+        }
+
+        public HumanoidCharacterProfile WithAdditionalSpecialization(ProtoId<SpecializationPrototype>? spec)
+        {
+            return new(this) { AdditionalSpecialization = spec };
+        }
+        // Wormix-Edit-End
+
         // EE edit - height-Start
         public HumanoidCharacterProfile WithHeight(float height)
         {
@@ -1033,6 +1059,10 @@ namespace Content.Shared.Preferences
         {
             if (Name != other.Name) return false;
             if (Age != other.Age) return false;
+            // Wormix-Edit-Start
+            if (MainSpecialization != other.MainSpecialization) return false;
+            if (AdditionalSpecialization != other.AdditionalSpecialization) return false;
+            // Wormix-Edit-End
             if (Sex != other.Sex) return false;
 
             // WL-Changes-start

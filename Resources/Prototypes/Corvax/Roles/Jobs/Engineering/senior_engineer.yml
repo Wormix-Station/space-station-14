@@ -4,19 +4,15 @@
   description: job-description-senior-engineer
   playTimeTracker: JobSeniorEngineer
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobAtmosphericTechnician
-      time: 6h
-    - !type:RoleTimeRequirement
-      role: JobStationEngineer
-      time: 6h
-    - !type:DepartmentTimeRequirement
-      department: Engineering
-      time: 60h # 60 hrs
+    - !type:OverallPlaytimeRequirement
+      time: 3h
       # WL-Changes-start
     - !type:AgeRequirement
       age: 8 # WL-Changes-AgeRequirement
       # WL-Changes-end
+    - !type:SpecializationRequirement # Wormix
+      specialization: Engineering
+      mainOnly: true
   startingGear: SeniorEngineerGear
   icon: "JobIconSeniorEngineer"
   supervisors: job-supervisors-ce

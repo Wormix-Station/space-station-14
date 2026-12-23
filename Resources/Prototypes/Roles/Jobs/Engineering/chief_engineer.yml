@@ -6,23 +6,17 @@
   subnames:
   - Male: технический директор
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobAtmosphericTechnician
-      time: 10h # Corvax-RoleTime 2.5h
-#    - !type:RoleTimeRequirement
-#      role: JobStationEngineer
-#      time: 21600 #6 hrs
-    - !type:DepartmentTimeRequirement
-      department: Engineering
-      time: 15h # Corvax-RoleTime 5h
-#    - !type:OverallPlaytimeRequirement
-#      time: 144000 #40 hrs
+    - !type:OverallPlaytimeRequirement
+      time: 6h
     - !type:AgeRequirement
       age: 10 # Wormix-Changes-AgeRequirement
     - !type:TraitsRequirement #Corvax-TraitsRequirement
       inverted: true
       traits:
       - Muted
+    - !type:SpecializationRequirement # Wormix
+      specialization: Engineering
+      mainOnly: true
   startingGear: ChiefEngineerGear
   icon: "JobIconChiefEngineer"
   supervisors: job-supervisors-captain

@@ -4,18 +4,17 @@
   description: job-description-iaa
   playTimeTracker: JobIAA
   requirements:
-  - !type:DepartmentTimeRequirement
-    department: Command
-    time: 20h
-  - !type:DepartmentTimeRequirement
-    department: Security
-    time: 10h
+  - !type:OverallPlaytimeRequirement
+    time: 6h
   - !type:AgeRequirement
     age: 9 # WL-Changes-AgeRequirement
   - !type:TraitsRequirement
     inverted: true
     traits:
     - Muted
+  - !type:SpecializationRequirement # Wormix
+    specialization: Bureaucratic
+    mainOnly: true
   startingGear: IAAGear
   icon: "JobIconIAA"
   supervisors: job-supervisors-centcom

@@ -23,6 +23,8 @@ public partial interface IServerDbManager
 
     public Task<List<Profile>> GetPlayerCharacters(Guid player, CancellationToken cancel = default);
 
+    public Task<bool> ResetCharacterSpecializations(int characterId, CancellationToken cancel = default);
+
     // Wormix end
 }
 
@@ -58,6 +60,12 @@ public sealed partial class ServerDbManager
     {
         DbReadOpsMetric.Inc();
         return RunDbCommand(() => _db.GetPlayerCharacters(player));
+    }
+
+    public Task<bool> ResetCharacterSpecializations(int characterId, CancellationToken cancel = default)
+    {
+        DbWriteOpsMetric.Inc();
+        return RunDbCommand(() => _db.ResetCharacterSpecializations(characterId, cancel));
     }
 
     //Wormix end

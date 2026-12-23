@@ -6,29 +6,17 @@
   subnames:
   - Male: директор НИК
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Engineering
-      time: 20h # Corvax-RoleTime 4
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 20h # Corvax-RoleTime 4
-    - !type:DepartmentTimeRequirement
-      department: Science
-      time: 4h
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 20h # Corvax-RoleTime 4
-#    - !type:DepartmentTimeRequirement
-#      department: Command
-#      time: 4h
     - !type:OverallPlaytimeRequirement
-      time: 140h #140 hrs # Corvax-RoleTime
+      time: 10h
     - !type:AgeRequirement
       age: 22 # Wormix-Changes-AgeRequirement
     - !type:TraitsRequirement #Corvax-TraitsRequirement
       inverted: true
       traits:
       - Muted
+    - !type:SpecializationRequirement # Wormix
+      specialization: Bureaucratic
+      mainOnly: true
   startingGear: CaptainGear
   icon: "JobIconCaptain"
   joinNotifyCrew: true

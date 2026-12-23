@@ -267,6 +267,16 @@ namespace Content.Server.Database
             profile.EyeColor = appearance.EyeColor.ToHex();
             profile.SkinColor = appearance.SkinColor.ToHex();
             profile.SpawnPriority = (int) humanoid.SpawnPriority;
+            // Wormix-Edit-Start
+            // Specializations are locked after first save: an existing DB value always wins over the client's.
+            profile.MainSpecialization ??= humanoid.MainSpecialization?.Id;
+
+            if (profile.AdditionalSpecialization == null
+                && humanoid.Age >= HumanoidCharacterProfile.AdditionalSpecializationMinAge)
+            {
+                profile.AdditionalSpecialization = humanoid.AdditionalSpecialization?.Id;
+            }
+            // Wormix-Edit-End
             profile.OrganMarkings = JsonSerializer.SerializeToDocument(dataNode.ToJsonNode());
 
             // support for downgrades - at some point this should be removed

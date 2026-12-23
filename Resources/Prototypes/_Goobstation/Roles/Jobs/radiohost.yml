@@ -9,6 +9,11 @@
   requirements:
     - !type:AgeRequirement
       age: 4 # WL-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: CentralCommand
+      inverted: true
+    - !type:SpecializationRequirement # Wormix
+      specialization: Service
   startingGear: RadioHostGear
   icon: "JobIconRadioHost"
   supervisors: job-supervisors-hop

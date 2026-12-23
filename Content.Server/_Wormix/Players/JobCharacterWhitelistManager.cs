@@ -16,7 +16,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Wormix.Players;
 
-public sealed class JobCharacterWhitelistManager: IPostInjectInit
+public sealed partial class JobCharacterWhitelistManager: IPostInjectInit
 {
     [Dependency] private IServerDbManager _db = default!;
     [Dependency] private INetManager _net = default!;

@@ -141,8 +141,9 @@ public static class RecordViewBuilder
     private static RecordViewSection IdentitySection(RecordIdentityData identity, Func<string, string> loc, bool inGame)
     {
         var noData = loc("records-value-no-data");
-        return new RecordViewSection(loc(inGame ? "records-view-basic-details-employee" : "records-view-basic-details"),
-        [
+        // Wormix-Edit-Start
+        var fields = new List<RecordViewField>
+        {
             Automatic("records-full-name-edit", identity.FullName, noData, loc),
             new(identity.DateLabel, Value(identity.Date, noData), RecordValueSource.Automatic),
             Automatic("records-sex", identity.Sex, noData, loc),
@@ -151,7 +152,11 @@ public static class RecordViewBuilder
             Automatic("records-language", identity.Languages, noData, loc, true),
             Automatic("records-confederation-edit", identity.Confederation, noData, loc),
             Automatic("records-country-edit", identity.Country, noData, loc),
-        ]);
+        };
+        if (!string.IsNullOrWhiteSpace(identity.Specializations))
+            fields.Add(Automatic("records-specialization", identity.Specializations, noData, loc, true));
+        return new RecordViewSection(loc(inGame ? "records-view-basic-details-employee" : "records-view-basic-details"), fields);
+        // Wormix-Edit-End
     }
 
     private static RecordViewSection ServiceSection(string lastUpdated, Func<string, string> loc) =>

@@ -6,13 +6,15 @@
   subnames:
   - Male: старший научный сотрудник
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Science
-      time: 60h
+    - !type:OverallPlaytimeRequirement
+      time: 3h
       # WL-Changes-start
     - !type:AgeRequirement
       age: 8
       # WL-Changes-end
+    - !type:SpecializationRequirement # Wormix
+      specialization: Science
+      mainOnly: true
   startingGear: SeniorResearcherGear
   icon: "JobIconSeniorResearcher"
   supervisors: job-supervisors-rd

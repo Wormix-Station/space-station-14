@@ -5,6 +5,14 @@
   playTimeTracker: JobVisitor
   icon: JobIconVisitor
   setPreference: false
+  requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 3h
+    - !type:SpecializationRequirement # Wormix
+      specialization: CentralCommand
+      inverted: true
+    - !type:SpecializationRequirement # Wormix
+      specialization: Service
   overrideConsoleVisibility: true
   guides: [ Civilian ] # Doesn't need a unique guidebook page because Civilian is a catch-all for zero-responsibility jobs
   # Corvax-MRP-Start

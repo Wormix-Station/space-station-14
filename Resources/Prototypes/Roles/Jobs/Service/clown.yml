@@ -10,7 +10,13 @@
   - Male: театральный режиссёр
   requirements:
   - !type:OverallPlaytimeRequirement
-      time: 3600 #1 hrs # Corvax-RoleTime
+    time: 3h
+  - !type:SpecializationRequirement # Wormix
+    specialization: CentralCommand
+    inverted: true
+  - !type:SpecializationRequirement # Wormix
+    specialization: Service
+    mainOnly: true
   startingGear: ClownGear
   icon: "JobIconClown"
   supervisors: job-supervisors-hop

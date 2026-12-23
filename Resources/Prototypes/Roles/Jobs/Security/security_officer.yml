@@ -9,15 +9,16 @@
   - Male: патрульный офицер
   - Male: специалист по безопасности
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 10h # Corvax-RoleTime
+    - !type:OverallPlaytimeRequirement
+      time: 3h
     - !type:AgeRequirement
       age: 3 # Wormix-Changes-AgeRequirement
     - !type:TraitsRequirement #Corvax-TraitsRequirement
       inverted: true
       traits:
       - Muted
+    - !type:SpecializationRequirement # Wormix
+      specialization: Security
   startingGear: SecurityOfficerGear
   icon: "JobIconSecurityOfficer"
   supervisors: job-supervisors-hos

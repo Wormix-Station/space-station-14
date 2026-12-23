@@ -7,17 +7,18 @@
   - Male: криминалист
   - Male: офицер-следователь
   requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 3h
     # WL-Changes: Age start
     - !type:AgeRequirement
       age: 3 # Wormix-Changes-AgeRequirement
     # WL-Changes: Age end
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 20h # Corvax-RoleTime
     - !type:TraitsRequirement #Corvax-TraitsRequirement
       inverted: true
       traits:
       - Muted
+    - !type:SpecializationRequirement # Wormix
+      specialization: Security
   startingGear: DetectiveGear
   icon: "JobIconDetective"
   supervisors: job-supervisors-hos

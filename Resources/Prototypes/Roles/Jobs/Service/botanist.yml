@@ -1,5 +1,13 @@
 - type: job
   id: Botanist
+  requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 3h
+    - !type:SpecializationRequirement # Wormix
+      specialization: CentralCommand
+      inverted: true
+    - !type:SpecializationRequirement # Wormix
+      specialization: Service
   name: job-name-botanist
   description: job-description-botanist
   playTimeTracker: JobBotanist

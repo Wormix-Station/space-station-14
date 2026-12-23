@@ -62,3 +62,4 @@ character-whitelist-search = Поиск роли...
 character-whitelist-group = Групповое
 character-whitelist-apply = Применить
 character-whitelist-group-important = Особо важные
+character-whitelist-reset-specs = Сбросить специализации

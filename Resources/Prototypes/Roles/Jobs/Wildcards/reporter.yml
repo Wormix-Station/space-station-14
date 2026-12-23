@@ -4,8 +4,12 @@
   description: job-description-reporter
   playTimeTracker: JobReporter
   requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 3h # Wormix
     - !type:AgeRequirement
       age: 3 # Wormix-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: Service
   subnames:
   - Male: журналист
   - Male: корреспондент

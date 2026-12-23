@@ -1,6 +1,7 @@
 using System.IO;
 using System.Linq;
 using System.Numerics;
+using Content.Client._Wormix.Lobby.UI; // Wormix
 using Content.Client._WL.Records; // WL-Records
 using Content.Client._WL.Skills.Ui; // WL-Skills
 using Content.Client.Electrocution;
@@ -422,6 +423,43 @@ namespace Content.Client.Lobby.UI
                 SetDirty();
             };
 
+            // Wormix-Edit-Start
+            MainSpecializationButton.AddItem(Loc.GetString("humanoid-profile-editor-specialization-none"), 0);
+            AdditionalSpecializationButton.AddItem(Loc.GetString("humanoid-profile-editor-specialization-none"), 0);
+            foreach (var spec in _prototypeManager.EnumeratePrototypes<SpecializationPrototype>())
+            {
+                _specializationMenu.Add(spec.ID);
+                MainSpecializationButton.AddItem(Loc.GetString(spec.Name), _specializationMenu.Count);
+                AdditionalSpecializationButton.AddItem(Loc.GetString(spec.Name), _specializationMenu.Count);
+            }
+
+            MainSpecializationButton.OnItemSelected += args => TrySelectSpecialization(true, args);
+            AdditionalSpecializationButton.OnItemSelected += args => TrySelectSpecialization(false, args);
+
+            // Wormix: TTS/languages tabs are inserted at runtime, so a hard index 2 points to the wrong tab
+            GoToSpecializationsButton.OnPressed += _ =>
+            {
+                for (var i = 0; i < TabContainer.ChildCount; i++)
+                {
+                    if (TabContainer.GetChild(i) == SpecializationsTab)
+                    {
+                        TabContainer.CurrentTab = i;
+                        break;
+                    }
+                }
+            };
+
+            SpecializationHelpButton.OnPressed += _ =>
+            {
+                _specHelpWindow ??= new SpecializationHelpWindow();
+                _specHelpWindow.OpenCentered();
+            };
+
+            TabContainer.SetTabTitle(2, Loc.GetString("humanoid-profile-editor-specializations-tab"));
+
+            PopulateSpecializationInfo();
+            // Wormix-Edit-End
+
             _jobCategories = new Dictionary<string, BoxContainer>();
 
             RefreshAntags();
@@ -429,15 +467,15 @@ namespace Content.Client.Lobby.UI
 
             #endregion Jobs
 
-            TabContainer.SetTabTitle(2, Loc.GetString("humanoid-profile-editor-antags-tab"));
+            TabContainer.SetTabTitle(3, Loc.GetString("humanoid-profile-editor-antags-tab")); // Wormix
 
             RefreshTraits();
 
-            TabContainer.SetTabTitle(3, Loc.GetString("humanoid-profile-editor-traits-tab")); // Corvax-TTS-Edit
+            TabContainer.SetTabTitle(4, Loc.GetString("humanoid-profile-editor-traits-tab")); // Corvax-TTS-Edit // Wormix
 
             #region Markings
 
-            TabContainer.SetTabTitle(4, Loc.GetString("humanoid-profile-editor-markings-tab"));
+            TabContainer.SetTabTitle(5, Loc.GetString("humanoid-profile-editor-markings-tab")); // Wormix
 
             _markingsModel.MarkingsChanged += (_, _) => OnMarkingChange();
             _markingsModel.MarkingsReset += OnMarkingChange;
@@ -567,6 +605,7 @@ namespace Content.Client.Lobby.UI
             {
                 PreferenceUnavailableButton.SelectId((int)Profile.PreferenceUnavailable);
                 ErpStatusButton.SelectId((int) Profile.ERPStatus); // Wormix-ERPStatus
+                UpdateSpecializations(); // Wormix
             }
         }
 
@@ -595,6 +634,11 @@ namespace Content.Client.Lobby.UI
             _loadoutWindow = null;
             _skillsWindow?.Dispose(); // WL-Skills
             _skillsWindow = null; // WL-Skills
+
+            // Wormix-Edit-Start
+            _specConfirmWindow?.Close();
+            _specHelpWindow?.Close();
+            // Wormix-Edit-End
         }
 
         protected override void EnteredTree()

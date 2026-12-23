@@ -19,6 +19,10 @@ public sealed class PlayerCharacterListEui : BaseEui
         CharactersWindow = new UI.PlayersCharactersListWindow();
         CharactersWindow.CharacterSelected += characterId =>
             SendMessage(new OpenCharacterWhitelistMessage(characterId));
+        // Wormix-Edit-Start
+        CharactersWindow.SpecializationsReset += characterId =>
+            SendMessage(new ResetCharacterSpecializationsMessage(characterId));
+        // Wormix-Edit-End
         CharactersWindow.OnClose += OnClosed;
     }
 

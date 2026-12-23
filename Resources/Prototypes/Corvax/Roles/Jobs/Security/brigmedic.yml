@@ -6,18 +6,20 @@
   subnames:
   - Male: фельдшер безопасности
   requirements:
-  - !type:DepartmentTimeRequirement
-    department: Medical
-    time: 15h
-  - !type:DepartmentTimeRequirement
-    department: Security
-    time: 5h
+  - !type:OverallPlaytimeRequirement
+    time: 3h
   - !type:AgeRequirement
     age: 6 # WL-Changes-AgeRequirement
   - !type:TraitsRequirement
     inverted: true
     traits:
     - Muted
+  - !type:SpecializationRequirement # Wormix
+    specialization: Medical
+    mainOnly: true
+  - !type:SpecializationRequirement # Wormix
+    specialization: Security
+    additionalOnly: true
   startingGear: BrigmedicGear
   icon: "JobIconBrigmedic"
   supervisors: job-supervisors-cmo

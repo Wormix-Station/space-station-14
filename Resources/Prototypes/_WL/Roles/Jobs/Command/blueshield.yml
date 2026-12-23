@@ -4,6 +4,10 @@
   description: job-description-blueshield
   playTimeTracker: JobBlueShield
   setPreference: false
+  requirements:
+    - !type:SpecializationRequirement # Wormix
+      specialization: CentralCommand
+      mainOnly: true
   startingGear: BlueShieldGearEVA
   icon: "JobIconERTSecurity"
   supervisors: job-supervisors-centcom

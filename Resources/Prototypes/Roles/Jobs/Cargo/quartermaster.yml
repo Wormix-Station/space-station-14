@@ -6,23 +6,17 @@
   subnames:
   - Male: директор логистики
   requirements:
-#    - !type:RoleTimeRequirement
-#      role: JobCargoTechnician
-#      time: 21600 #6 hrs
-    - !type:RoleTimeRequirement
-      role: JobSalvageSpecialist
-      time: 10h # Corvax-RoleTime 2.5
-    - !type:DepartmentTimeRequirement
-      department: Cargo
-      time: 10h
     - !type:OverallPlaytimeRequirement
-      time: 40h
+      time: 6h
     - !type:AgeRequirement
       age: 7 # Wormix-Changes-AgeRequirement
     - !type:TraitsRequirement #Corvax-TraitsRequirement
       inverted: true
       traits:
       - Muted
+    - !type:SpecializationRequirement # Wormix
+      specialization: Logistics
+      mainOnly: true
   startingGear: QuartermasterGear
   icon: "JobIconQuarterMaster"
   supervisors: job-supervisors-captain

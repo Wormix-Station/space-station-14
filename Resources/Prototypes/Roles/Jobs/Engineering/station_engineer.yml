@@ -10,11 +10,12 @@
   - Male: системный администратор
   - Male: инженер-структурщик
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Engineering
-      time: 5h # Corvax-RoleTime
+    - !type:OverallPlaytimeRequirement
+      time: 3h
     - !type:AgeRequirement
       age: 3 # Wormix-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: Engineering
   startingGear: StationEngineerGear
   icon: "JobIconStationEngineer"
   supervisors: job-supervisors-ce

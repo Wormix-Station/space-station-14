@@ -436,6 +436,10 @@ namespace Content.Server.Database
         public string EyeColor { get; set; } = null!;
         public string SkinColor { get; set; } = null!;
         public int SpawnPriority { get; set; } = 0;
+        // Wormix-Edit-Start
+        public string? MainSpecialization { get; set; }
+        public string? AdditionalSpecialization { get; set; }
+        // Wormix-Edit-End
         public List<Job> Jobs { get; } = new();
         public List<Antag> Antags { get; } = new();
         public List<Trait> Traits { get; } = new();

@@ -113,6 +113,7 @@ public sealed partial class HumanoidProfileEditor
     /// </summary>
     public void RefreshJobs()
     {
+        UpdateJobsLock(); // Wormix
         JobList.RemoveAllChildren();
         _jobCategories.Clear();
         _jobPriorities.Clear();

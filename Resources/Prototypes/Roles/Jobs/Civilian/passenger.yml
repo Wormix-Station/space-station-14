@@ -1,5 +1,9 @@
 - type: job
   id: Passenger
+  requirements:
+    - !type:SpecializationRequirement # Wormix
+      specialization: CentralCommand
+      inverted: true
   name: job-name-passenger
   description: job-description-passenger
   subnames:

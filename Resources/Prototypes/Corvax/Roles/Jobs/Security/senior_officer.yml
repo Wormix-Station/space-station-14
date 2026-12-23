@@ -6,22 +6,15 @@
   subnames:
   - Male: старший офицер СБ
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobWarden
-      time: 6h
-    - !type:RoleTimeRequirement
-      role: JobDetective
-      time: 2h
-    - !type:RoleTimeRequirement
-      role: JobSecurityOfficer
-      time: 6h
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 60h
+    - !type:OverallPlaytimeRequirement
+      time: 10h
       # WL-Changes-start
     - !type:AgeRequirement
       age: 6
       # WL-Changes-end
+    - !type:SpecializationRequirement # Wormix
+      specialization: Security
+      mainOnly: true
   startingGear: SeniorOfficerGear
   icon: "JobIconSeniorOfficer"
   supervisors: job-supervisors-hos

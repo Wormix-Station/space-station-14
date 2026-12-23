@@ -8,15 +8,13 @@
   - Male: младший офицер СБ
   requirements:
     - !type:OverallPlaytimeRequirement
-      time: 10h # Corvax-RoleTime
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 20h # Corvax-RoleTime 5
-      inverted: true # stop playing intern if you're good at security!
+      time: 3h
     - !type:TraitsRequirement #Corvax-TraitsRequirement
       inverted: true
       traits:
       - Muted
+    - !type:SpecializationRequirement # Wormix
+      specialization: Security
   startingGear: SecurityCadetGear
   icon: "JobIconSecurityCadet"
   supervisors: job-supervisors-security

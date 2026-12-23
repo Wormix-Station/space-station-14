@@ -216,6 +216,8 @@ public sealed partial class StationRecordsSystem : EntitySystem
             Height = (int) MathF.Round(_proto.Index<SpeciesPrototype>(species).AverageHeight * profile.Height),
             // EE edit - height-End
             Sex = profile.Sex, // WL-Changes-Records
+            MainSpecialization = profile.MainSpecialization?.ToString(), // Wormix
+            AdditionalSpecialization = profile.AdditionalSpecialization?.ToString(), // Wormix
             Fullname = profile.FullName,
             Languages = languages
             // WL-Changes-end

@@ -22,3 +22,9 @@ public sealed class OpenCharacterWhitelistMessage(int characterId) : EuiMessageB
 {
     public int CharacterId { get; } = characterId;
 }
+
+[Serializable, NetSerializable]
+public sealed class ResetCharacterSpecializationsMessage(int characterId) : EuiMessageBase
+{
+    public int CharacterId { get; } = characterId;
+}

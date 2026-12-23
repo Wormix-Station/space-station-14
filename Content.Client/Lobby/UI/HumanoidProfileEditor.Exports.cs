@@ -1,5 +1,7 @@
 using System.IO;
+using Content.Client.Administration.Systems; // Wormix
 using Content.Client.Sprite;
+using Content.Client.UserInterface.Systems.Bwoink; // Wormix
 using Content.Shared.Preferences;
 using Robust.Client.UserInterface;
 
@@ -44,6 +46,7 @@ public sealed partial class HumanoidProfileEditor
             SetProfile(profile, CharacterSlot);
 
             IsDirty = !profile.MemberwiseEquals(oldProfile);
+            CheckImportedDuplicate(profile); // Wormix
         }
         catch (Exception exc)
         {
@@ -98,5 +101,22 @@ public sealed partial class HumanoidProfileEditor
         _exporting = false;
         ImportButton.Disabled = false;
         ExportButton.Disabled = false;
+    }
+
+    // Wormix: auto-ahelp when the imported character name duplicates an existing one
+    private void CheckImportedDuplicate(HumanoidCharacterProfile imported)
+    {
+        var prefs = _preferencesManager.Preferences;
+        var session = _playerManager.LocalSession;
+        if (prefs == null || session == null) return;
+        foreach (var (slot, character) in prefs.Characters)
+        {
+            if (slot == CharacterSlot) continue;
+            if (!character.Name.Equals(imported.Name, StringComparison.OrdinalIgnoreCase)) continue;
+            _entManager.System<BwoinkSystem>().Send(session.UserId,
+                Loc.GetString("humanoid-profile-editor-import-duplicate-ahelp"), true, false);
+            UserInterfaceManager.GetUIController<AHelpUIController>().Open();
+            break;
+        }
     }
 }

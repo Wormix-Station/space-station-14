@@ -7,29 +7,17 @@
   - Male: директор по персоналу
   - Male: старший администратор
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Engineering
-      time: 5h # Corvax-RoleTime 2.5h
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 5h # Corvax-RoleTime 2.5h
-    - !type:DepartmentTimeRequirement
-      department: Science
-      time: 2.5h
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 5h # Corvax-RoleTime 2.5h
-#    - !type:DepartmentTimeRequirement
-#      department: Command
-#      time: 2.5h
     - !type:OverallPlaytimeRequirement
-      time: 50h #50 hrs # Corvax-RoleTime
+      time: 6h
     - !type:AgeRequirement
       age: 10 # Wormix-Changes-AgeRequirement
     - !type:TraitsRequirement #Corvax-TraitsRequirement
       inverted: true
       traits:
       - Muted
+    - !type:SpecializationRequirement # Wormix
+      specialization: Bureaucratic
+      mainOnly: true
   startingGear: HoPGear
   icon: "JobIconHeadOfPersonnel"
   supervisors: job-supervisors-captain

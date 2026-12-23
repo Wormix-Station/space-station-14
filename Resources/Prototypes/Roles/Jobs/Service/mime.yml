@@ -7,7 +7,13 @@
   - Male: пантомимист
   requirements:
     - !type:OverallPlaytimeRequirement
-      time: 1h # Corvax-RoleTime 4
+      time: 3h
+    - !type:SpecializationRequirement # Wormix
+      specialization: CentralCommand
+      inverted: true
+    - !type:SpecializationRequirement # Wormix
+      specialization: Service
+      mainOnly: true
   startingGear: MimeGear
   icon: "JobIconMime"
   supervisors: job-supervisors-hop

@@ -10,13 +10,12 @@
   - Male: полевой санитар
   - Male: пилот экспедиции
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Cargo
+    - !type:OverallPlaytimeRequirement
       time: 3h
-#    - !type:OverallPlaytimeRequirement
-#      time: 36000 #10 hrs
     - !type:AgeRequirement
       age: 3 # Wormix-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: Logistics
   icon: "JobIconShaftMiner"
   startingGear: SalvageSpecialistGear
   supervisors: job-supervisors-qm

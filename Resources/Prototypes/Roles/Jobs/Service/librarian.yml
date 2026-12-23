@@ -4,8 +4,15 @@
   description: job-description-librarian
   playTimeTracker: JobLibrarian
   requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 3h
     - !type:AgeRequirement
       age: 4 # WL-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: CentralCommand
+      inverted: true
+    - !type:SpecializationRequirement # Wormix
+      specialization: Service
   subnames:
   - Male: социологист
   startingGear: LibrarianGear

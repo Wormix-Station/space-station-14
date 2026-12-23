@@ -1,0 +1,21 @@
+<!-- SPDX-FileCopyrightText: 2026 sablerti <work.feliks@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<DefaultWindow xmlns="https://spacestation14.io"
+               xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+               xmlns:ui="clr-namespace:Content.Client._Wormix.Lobby.UI"
+               Title="{Loc 'humanoid-profile-editor-specialization-confirm-title'}"
+               MinSize="440 240"
+               SetSize="500 300">
+    <BoxContainer Orientation="Vertical" VerticalExpand="True" SeparationOverride="4">
+        <PanelContainer VerticalExpand="True">
+            <PanelContainer.PanelOverride>
+                <gfx:StyleBoxFlat BackgroundColor="#2b0f0f" BorderColor="#a33b3b" BorderThickness="2" />
+            </PanelContainer.PanelOverride>
+            <RichTextLabel Name="TextLabel" Margin="8 8 8 8" VerticalExpand="True" />
+        </PanelContainer>
+        <BoxContainer Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Name="ConfirmButton" StyleClasses="negative" Text="{Loc 'humanoid-profile-editor-specialization-confirm-accept'}" />
+            <Button Name="CancelButton" Text="{Loc 'humanoid-profile-editor-specialization-confirm-cancel'}" />
+        </BoxContainer>
+    </BoxContainer>
+</DefaultWindow>

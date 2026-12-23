@@ -8,23 +8,17 @@
   subnames:
   - Male: медицинский директор
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobChemist
-      time: 5h # Corvax-RoleTime 2.5h
-#    - !type:RoleTimeRequirement
-#      role: JobMedicalDoctor
-#      time: 5h
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 15h # Corvax-RoleTime 10h
-#    - !type:OverallPlaytimeRequirement
-#      time: 144000 #40 hrs
+    - !type:OverallPlaytimeRequirement
+      time: 6h
     - !type:AgeRequirement
       age: 10 # Wormix-Changes-AgeRequirement
     - !type:TraitsRequirement #Corvax-TraitsRequirement
       inverted: true
       traits:
       - Muted
+    - !type:SpecializationRequirement # Wormix
+      specialization: Medical
+      mainOnly: true
   startingGear: CMOGear
   icon: "JobIconChiefMedicalOfficer"
   supervisors: job-supervisors-captain

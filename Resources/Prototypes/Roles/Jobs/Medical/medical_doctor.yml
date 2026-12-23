@@ -10,11 +10,12 @@
   - Male: патологоанатом
   - Male: терапевт
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 2h #2 hrs # Corvax-RoleTime
+    - !type:OverallPlaytimeRequirement
+      time: 3h
     - !type:AgeRequirement
       age: 3 # Wormix-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: Medical
   startingGear: DoctorGear
   icon: "JobIconMedicalDoctor"
   supervisors: job-supervisors-cmo

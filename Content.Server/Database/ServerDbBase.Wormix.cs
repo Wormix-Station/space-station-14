@@ -106,6 +106,28 @@ public abstract partial class ServerDbBase
         return characters.ToList();
     }
 
+    /// <summary>
+    /// Clears both specialization columns of a character. Returns false if the
+    /// character does not exist.
+    /// </summary>
+    public async Task<bool> ResetCharacterSpecializations(int characterId, CancellationToken cancel)
+    {
+        await using var db = await GetDb(cancel);
+
+        var profile = await db.DbContext.Profile.SingleOrDefaultAsync(p => p.Id == characterId, cancel);
+        if (profile == null)
+            return false;
+
+        if (profile.MainSpecialization == null && profile.AdditionalSpecialization == null)
+            return true;
+
+        profile.MainSpecialization = null;
+        profile.AdditionalSpecialization = null;
+        await db.DbContext.SaveChangesAsync(cancel);
+        return true;
+    }
+    // shortcut: не трогает кэш настроек онлайн-игрока; пока он не перезайдёт, сохранение из редактора вернёт старые значения
+
     #endregion
 
     //Wormix end

@@ -10,12 +10,12 @@
   - Male: ординатор
   - Male: фармацевт-стажёр
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 10h
-      inverted: true # stop playing intern if you're good at med!
+    - !type:OverallPlaytimeRequirement
+      time: 3h
     - !type:AgeRequirement # WL-Changes-AgeRequirement
       age: 0 # Wormix-Changes-AgeRequirement
+    - !type:SpecializationRequirement # Wormix
+      specialization: Medical
   startingGear: MedicalInternGear
   icon: "JobIconMedicalIntern"
   supervisors: job-supervisors-medicine

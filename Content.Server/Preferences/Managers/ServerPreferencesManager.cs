@@ -247,6 +247,10 @@ namespace Content.Server.Preferences.Managers
                 BarkMinDelay = profile.BarkMinDelay,
                 BarkMaxDelay = profile.BarkMaxDelay,
                 // WL-Changes-End
+                // Wormix-Edit-Start
+                MainSpecialization = profile.MainSpecialization,
+                AdditionalSpecialization = profile.AdditionalSpecialization,
+                // Wormix-Edit-End
             };
         }
 

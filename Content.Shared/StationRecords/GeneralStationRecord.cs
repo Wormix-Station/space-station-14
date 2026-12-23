@@ -117,6 +117,14 @@ public sealed partial record GeneralStationRecord : StationRecord
     [DataField]
     public string? DNA;
 
+    // Wormix-Edit-Start
+    [DataField]
+    public string? MainSpecialization;
+
+    [DataField]
+    public string? AdditionalSpecialization;
+    // Wormix-Edit-End
+
     /// <summary>
     ///     Статус игрока.
     ///     "Активен" - если игрок не находится в криокапсуле и не уничтожен в ней.

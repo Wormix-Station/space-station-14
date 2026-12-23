@@ -22,6 +22,10 @@ public sealed partial class PlayersCharactersListWindow : FancyWindow
 
     public event Action<int>? CharacterSelected;
 
+    // Wormix-Edit-Start
+    public event Action<int>? SpecializationsReset;
+    // Wormix-Edit-End
+
     public PlayersCharactersListWindow()
     {
         RobustXamlLoader.Load(this);
@@ -57,6 +61,10 @@ public sealed partial class PlayersCharactersListWindow : FancyWindow
             {
                 CharacterSelected?.Invoke(characterId);
             };
+
+            // Wormix-Edit-Start
+            line.SpecializationsReset += () => SpecializationsReset?.Invoke(characterId);
+            // Wormix-Edit-End
 
             // Alternating stripes, same as in the "Character roles" window.
             var stripe = new PanelContainer

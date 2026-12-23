@@ -2,7 +2,9 @@ using System.Linq;
 using Content.Shared._WL.Languages;
 using Content.Shared._WL.Records;
 using Content.Shared.Humanoid.Prototypes;
+using Content.Shared.Roles;
 using Content.Shared.StationRecords;
+using Robust.Shared.Localization;
 using Robust.Shared.Prototypes;
 
 namespace Content.Client._WL.Records;
@@ -33,6 +35,27 @@ public static class RecordIdentityBuilder
             .Select(id => prototypes.TryIndex(id, out var language) ? loc(language.Name) : id.Id)
             .ToList();
 
+        // Wormix-Edit-Start
+        var specializations = string.Empty;
+        if (record.MainSpecialization != null || record.AdditionalSpecialization != null)
+        {
+            string SpecName(string? id)
+            {
+                if (id == null) return string.Empty;
+                return prototypes.TryIndex<SpecializationPrototype>(id, out var spec)
+                    ? Loc.GetString(spec.Name)
+                    : id;
+            }
+
+            var parts = new List<string>();
+            if (record.MainSpecialization != null)
+                parts.Add(Loc.GetString("records-spec-main", ("spec", SpecName(record.MainSpecialization))));
+            if (record.AdditionalSpecialization != null)
+                parts.Add(Loc.GetString("records-spec-additional", ("spec", SpecName(record.AdditionalSpecialization))));
+            specializations = string.Join(", ", parts);
+        }
+        // Wormix-Edit-End
+
         return new RecordIdentityData(
             record.Name,
             record.JobTitle,
@@ -49,6 +72,7 @@ public static class RecordIdentityBuilder
             languages.Count == 0 ? noData : string.Join(", ", languages),
             confederation,
             brainSource,
-            string.IsNullOrWhiteSpace(record.Country) ? noData : record.Country);
+            string.IsNullOrWhiteSpace(record.Country) ? noData : record.Country,
+            specializations); // Wormix
     }
 }

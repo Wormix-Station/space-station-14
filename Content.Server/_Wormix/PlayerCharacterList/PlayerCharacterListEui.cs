@@ -17,7 +17,7 @@ using Robust.Shared.Network;
 
 namespace Content.Server._Wormix.PlayerCharacterList;
 
-public sealed class PlayerCharacterListEui : BaseEui
+public sealed partial class PlayerCharacterListEui : BaseEui
 {
     [Dependency] private ILogManager _log = default!;
     [Dependency] private IAdminManager _admins = default!;
@@ -111,6 +111,20 @@ public sealed class PlayerCharacterListEui : BaseEui
     public override void HandleMessage(EuiMessageBase msg)
     {
         base.HandleMessage(msg);
+
+        // Wormix-Edit-Start
+        if (msg is ResetCharacterSpecializationsMessage reset)
+        {
+            if (!_admins.HasAdminFlag(Player, AdminFlags.Ban))
+                return;
+
+            if (playerCharacters.All(x => x.Id != reset.CharacterId))
+                return;
+
+            _ = _db.ResetCharacterSpecializations(reset.CharacterId);
+            return;
+        }
+        // Wormix-Edit-End
 
         if (msg is not OpenCharacterWhitelistMessage message)
         {
