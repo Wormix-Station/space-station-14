@@ -106,6 +106,48 @@ public sealed class HumanoidProfileTests : GameTest
         });
     }
 
+    // Wormix-start
+    [Test]
+    [TestOf(typeof(HumanoidCharacterAppearance))]
+    [TestCaseSource(nameof(_species))]
+    [Description("Tests that random appearances only contain random hair and the default markings of the species.")]
+    public async Task RandomAppearanceOnlyRandomizesHair(string species)
+    {
+        await Server.WaitAssertion(() =>
+        {
+            var organData = _markingManager.GetMarkingData(species);
+
+            using (Assert.EnterMultipleScope())
+            {
+                for (var i = 0; i < 20; i++)
+                {
+                    var profile = HumanoidCharacterProfile.RandomWithSpecies(species);
+
+                    foreach (var (organ, layers) in profile.Appearance.Markings)
+                    {
+                        var limits = SProtoMan.Index(organData[organ].Group).Limits;
+
+                        foreach (var (layer, markings) in layers)
+                        {
+                            foreach (var marking in markings)
+                            {
+                                if (layer is HumanoidVisualLayers.Hair or HumanoidVisualLayers.FacialHair)
+                                {
+                                    Assert.That(SProtoMan.Index<MarkingPrototype>(marking.MarkingId).RandomWeight, Is.GreaterThan(0f), $"{marking.MarkingId} should never be picked randomly");
+                                    Assert.That(layer == HumanoidVisualLayers.FacialHair && profile.Sex == Sex.Female, Is.False, "Random female has facial hair");
+                                    continue;
+                                }
+
+                                Assert.That(limits.GetValueOrDefault(layer)?.Default.Any(x => x.Id == marking.MarkingId), Is.True, $"{marking.MarkingId} is not a default marking of {layer} for {species}");
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    }
+    // Wormix-end
+
     private void LoadDependencies(out EntityUid body, out HumanoidProfileComponent humanoidComponent)
     {
         body = SSpawn(BaseSpecies);

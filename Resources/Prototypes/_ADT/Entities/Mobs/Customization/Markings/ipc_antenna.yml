@@ -3,6 +3,7 @@
 - type: marking
   id: ADTIPCAntennaTv
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_tv
@@ -10,6 +11,7 @@
 - type: marking
   id: ADTIPCAntennaTesla
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_tesla
@@ -35,6 +37,7 @@
 - type: marking
   id: ADTIPCAntennaCyberhead
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_cyberhead
@@ -51,6 +54,7 @@
 - type: marking
   id: ADTIPCAntennaAntlers
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_antlers
@@ -58,6 +62,7 @@
 - type: marking
   id: ADTIPCAntennaDroneeyes
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_droneeyes
@@ -65,6 +70,7 @@
 - type: marking
   id: ADTIPCAntennaCrowned
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_crowned
@@ -72,6 +78,7 @@
 - type: marking
   id: ADTIPCAntennaTowers
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_towers
@@ -81,6 +88,7 @@
 - type: marking
   id: ADTIPCAntennaDuality
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_duality
@@ -88,6 +96,7 @@
 - type: marking
   id: ADTIPCAntennaHoloaura
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_holo_aura
@@ -95,6 +104,7 @@
 - type: marking
   id: ADTIPCAntennaWireless
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_wireless_connection
@@ -102,6 +112,7 @@
 - type: marking
   id: ADTIPCAntennaSmallEye
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_eye
@@ -109,6 +120,7 @@
 - type: marking
   id: ADTIPCAntennaModule
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_module
@@ -116,6 +128,7 @@
 - type: marking
   id: ADTIPCAntennaFox
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_fox
@@ -125,6 +138,7 @@
 - type: marking
   id: ADTIPCAntennaCat
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_cat
@@ -132,6 +146,7 @@
 - type: marking
   id: ADTIPCAntennaTvAlt
   bodyPart: Hair
+  randomWeight: 0 # Wormix-edit
   sprites:
     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
       state: ipc_antenna_tvalt
