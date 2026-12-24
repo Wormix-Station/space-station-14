@@ -5,6 +5,11 @@
   id: WhaleMigration
   parent: BaseStationEventShortDelay
   components:
+  # Wormix-start
+  - type: StationEventMapFilter
+    whitelist:
+    - TP14GameMapTrieste
+  # Wormix-end
   - type: StationEvent
     startAnnouncement: whale-migration
     startAudio:
@@ -26,6 +31,11 @@
   id: DeathWhaleMigration
   parent: BaseStationEventShortDelay
   components:
+  # Wormix-start
+  - type: StationEventMapFilter
+    whitelist:
+    - TP14GameMapTrieste
+  # Wormix-end
   - type: StationEvent
     earliestStart: 0
     minimumPlayers: 5
