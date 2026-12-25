@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from GoobStation: Radio Host job and Station Radio shared strings.
 
 job-name-radiohost = радиоведущий
 JobRadioHost = радиоведущий

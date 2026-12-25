@@ -1,4 +1,3 @@
-# Ported from Obelisk
 # Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
 
 - type: marking
@@ -446,3 +445,13 @@
     state: hydra_seer_tail_feathers
   - sprite: _Obelisk/Mobs/Customization/hydrakin_hydraseer.rsi
     state: hydra_seer_tail_feathers_overlay
+
+- type: marking
+  id: HydrakinEarsFinPainted
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin]
+  sprites:
+  - sprite: _Obelisk/Mobs/Customization/hydrakin_parts.rsi
+    state: ears_fin
+  - sprite: _Obelisk/Mobs/Customization/hydrakin_parts.rsi
+    state: ears_fin_overlay

@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goob-station-Master: Prototypes\_CorvaxGoob\Entities\Clothing\Hands\gloves.yml
 
 - type: entity
   parent: ClothingHandsGlovesCaptain

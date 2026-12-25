@@ -1,0 +1,24 @@
+
+- type: marking
+  id: CoyoteWingsDragon
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin, Reptilian]
+  sprites:
+  - sprite: _CS/wingbatcha.rsi
+    state: m_insect_wings_dragon_alt_BEHIND_A
+  - sprite: _CS/wingbatcha.rsi
+    state: m_insect_wings_dragon_alt_BEHIND_B
+  - sprite: _CS/wingbatcha.rsi
+    state: m_insect_wings_dragon_alt_FRONT_A
+  - sprite: _CS/wingbatcha.rsi
+    state: m_insect_wings_dragon_alt_FRONT_B
+
+- type: marking
+  id: CoyoteWingsSepulchre
+  bodyPart: Tail
+#  speciesRestriction: [Chitinid, Moth]
+  sprites:
+  - sprite: _CS/wingbatcha.rsi
+    state: m_insect_wings_sepulchre_BEHIND_B
+  - sprite: _CS/wingbatcha.rsi
+    state: m_insect_wings_sepulchre_FRONT_B

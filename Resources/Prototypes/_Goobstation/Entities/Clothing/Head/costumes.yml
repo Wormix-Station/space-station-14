@@ -1,6 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-# Ported from Goob-station-Master: Prototypes\_Goobstation\Entities\Clothing\Head\costumes.yml
 
 - type: entity
   parent: ClothingHeadBase

@@ -1,0 +1,16 @@
+
+- type: marking
+  id: VulpTailDalmation
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _RMC14/Mobs/Vulpkanin/tail_markings.rsi
+    state: dalmatian
+
+- type: marking
+  id: VulpTailDalmationWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _RMC14/Mobs/Vulpkanin/tail_markings.rsi
+    state: dalmatian_wag

@@ -1,0 +1,24 @@
+
+- type: marking
+  id: RodentiaTailJerboa
+  bodyPart: Tail
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Rodentia/long_tails.rsi
+    state: tail_jerboa
+
+- type: marking
+  id: RodentiaTailMouse2
+  bodyPart: Tail
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Rodentia/tail.rsi
+    state: mouse_tail
+
+- type: marking
+  id: TajaranTailMWag
+  bodyPart: Tail
+#  speciesRestriction: [Tajaran]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Tajaran/tajaran_tail.rsi
+    state: tail_m_wagging

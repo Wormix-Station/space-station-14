@@ -1,0 +1,18 @@
+
+- type: marking
+  id: ResomiLArmFade
+  bodyPart: LHand
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_arm_markings.rsi
+    state: l_arm_fade
+
+- type: marking
+  id: ResomiLArmFeathersComplex
+  bodyPart: LHand
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_arm_markings.rsi
+    state: l_hand_feathers_primary
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_arm_markings.rsi
+    state: l_hand_feathers_secondary

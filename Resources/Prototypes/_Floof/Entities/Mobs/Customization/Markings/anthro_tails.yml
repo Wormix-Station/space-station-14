@@ -1,0 +1,510 @@
+
+- type: marking
+  id: Tail9sune
+  bodyPart: Tail
+#  speciesRestriction: [Shadowkin, Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_9sune_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_9sune_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_9sune_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_9sune_BEHIND_secondary
+
+- type: marking
+  id: TailAvian1
+  bodyPart: Tail
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_avian1_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_avian1_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_avian1_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_avian1_BEHIND_secondary
+
+- type: marking
+  id: TailAvian2
+  bodyPart: Tail
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_avian2_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_avian2_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_avian2_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_avian2_BEHIND_secondary
+
+- type: marking
+  id: TailBee
+  bodyPart: Tail
+#  speciesRestriction: [Chitinid]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_bee_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_bee_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_bee_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_bee_BEHIND_secondary
+
+- type: marking
+  id: TailCable
+  bodyPart: Tail
+#  speciesRestriction: [Ipc, Synth]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_cable_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_cable_BEHIND_primary
+
+- type: marking
+  id: TailCatBig
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Shadowkin, Tajaran]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_catbig_FRONT
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_catbig_BEHIND
+
+- type: marking
+  id: TailCrow
+  bodyPart: Tail
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_crow_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_crow_BEHIND_primary
+
+- type: marking
+  id: TailEvolox
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_evolox_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_evolox_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_evolox_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_evolox_BEHIND_secondary
+
+- type: marking
+  id: TailFennec
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_fennec_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_fennec_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_fennec_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_fennec_BEHIND_secondary
+
+- type: marking
+  id: TailFox2
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_fox2_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_fox2_BEHIND_primary
+
+- type: marking
+  id: TailFox3
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_fox3_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_fox3_BEHIND_primary
+
+- type: marking
+  id: TailHusky
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_husky_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_husky_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_husky_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_husky_BEHIND_secondary
+
+- type: marking
+  id: TailLab
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_lab_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_lab_BEHIND_primary
+
+- type: marking
+  id: TailLunasune
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_lunasune_FRONT
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_lunasune_BEHIND
+
+- type: marking
+  id: TailMurid
+  bodyPart: Tail
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_murid_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_murid_BEHIND_primary
+
+- type: marking
+  id: TailMuridTwo
+  bodyPart: Tail
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_murid_two_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_murid_two_BEHIND_primary
+
+- type: marking
+  id: TailOrca
+  bodyPart: Tail
+#  speciesRestriction: [Feroxi]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_orca_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_orca_BEHIND_primary
+
+- type: marking
+  id: TailPede
+  bodyPart: Tail
+#  speciesRestriction: [Arachnid, Chitinid]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_pede_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_pede_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_pede_FRONT_tertiary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_pede_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_pede_BEHIND_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_pede_BEHIND_tertiary
+
+- type: marking
+  id: TailPlugTail
+  bodyPart: Tail
+#  speciesRestriction: [Arachnid, Ipc, Synth]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_plugtail_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_plugtail_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_plugtail_FRONT_tertiary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_plugtail_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_plugtail_BEHIND_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_plugtail_BEHIND_tertiary
+
+- type: marking
+  id: TailQueenBee
+  bodyPart: Tail
+#  speciesRestriction: [Chitinid]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_queenbee_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_queenbee_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_queenbee_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_queenbee_BEHIND_secondary
+
+- type: marking
+  id: TailRabbit
+  bodyPart: Tail
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_rabbit_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_rabbit_BEHIND_primary
+
+- type: marking
+  id: TailRabbitAlt
+  bodyPart: Tail
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_rabbit_alt_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_rabbit_alt_FRONT_secondary
+
+- type: marking
+  id: TailRaccoon
+  bodyPart: Tail
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_raccoon_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_raccoon_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_raccoon_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_raccoon_BEHIND_secondary
+
+- type: marking
+  id: TailRaptor
+  bodyPart: Tail
+#  speciesRestriction: [Reptilian]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_raptor_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_raptor_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_raptor_FRONT_tertiary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_raptor_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_raptor_BEHIND_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_raptor_BEHIND_tertiary
+
+- type: marking
+  id: TailReptileSlim
+  bodyPart: Tail
+#  speciesRestriction: [Reptilian]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_reptileslim_FRONT
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_reptileslim_BEHIND
+
+- type: marking
+  id: TailSabresune
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_sabresune_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_sabresune_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_sabresune_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_sabresune_BEHIND_secondary
+
+- type: marking
+  id: TailSegmentedTail
+  bodyPart: Tail
+#  speciesRestriction: [Reptilian, Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_segmentedtail_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_segmentedtail_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_segmentedtail_FRONT_tertiary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_segmentedtail_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_segmentedtail_BEHIND_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_segmentedtail_BEHIND_tertiary
+
+- type: marking
+  id: TailSharkNoFin
+  bodyPart: Tail
+#  speciesRestriction: [Feroxi]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_sharknofin_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_sharknofin_BEHIND_primary
+
+- type: marking
+  id: TailShepherd
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_shepherd_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_shepherd_FRONT_tertiary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_shepherd_BEHIND_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_shepherd_BEHIND_tertiary
+
+- type: marking
+  id: TailSkunk
+  bodyPart: Tail
+#  speciesRestriction: [Rodentia, Shadowkin, Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_skunk_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_skunk_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_skunk_FRONT_tertiary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_skunk_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_skunk_BEHIND_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_skunk_BEHIND_tertiary
+
+- type: marking
+  id: TailSnakeTail
+  bodyPart: Tail
+#  speciesRestriction: [Reptilian]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_snaketail_FRONT
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_snaketail_BEHIND
+
+- type: marking
+  id: TailSpade
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin, Reptilian]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_spade_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_spade_BEHIND_primary
+
+- type: marking
+  id: TailSpikes
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin, Reptilian]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_spikes_FRONT
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_spikes_BEHIND
+
+- type: marking
+  id: TailSquirrel
+  bodyPart: Tail
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_squirrel_FRONT
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_squirrel_BEHIND
+
+- type: marking
+  id: TailStraightTail
+  bodyPart: Tail
+#  speciesRestriction: [Reptilian, Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_straighttail_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_straighttail_BEHIND_primary
+
+- type: marking
+  id: TailStripe
+  bodyPart: Tail
+#  speciesRestriction: [Rodentia, Shadowkin, Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_stripe_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_stripe_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_stripe_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_stripe_BEHIND_secondary
+
+- type: marking
+  id: TailThreeCat
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Shadowkin, Tajaran]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_threecat_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_threecat_BEHIND_primary
+
+- type: marking
+  id: TailTwoCat
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Shadowkin, Tajaran]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_twocat_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_twocat_BEHIND_primary
+
+- type: marking
+  id: TailWah
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_wah_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_wah_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_wah_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_wah_BEHIND_secondary
+
+- type: marking
+  id: TailWolf
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_wolf_FRONT
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_wolf_BEHIND
+
+- type: marking
+  id: TailZorgoia
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin, Reptilian]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_zorgoia_FRONT_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_zorgoia_FRONT_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_zorgoia_FRONT_tertiary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_zorgoia_BEHIND_primary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_zorgoia_BEHIND_secondary
+  - sprite: _Floof/Mobs/Customization/skyrattails.rsi
+    state: m_tail_zorgoia_BEHIND_tertiary

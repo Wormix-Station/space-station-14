@@ -1,0 +1,12 @@
+
+- type: marking
+  id: EarsLovelox
+  bodyPart: HeadTop
+#  speciesRestriction: [Reptilian]
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Reptilian/reptilian_ears.rsi
+    state: lovelox_primary
+  - sprite: _ADT/Mobs/Customization/Reptilian/reptilian_ears.rsi
+    state: lovelox_secondary
+  - sprite: _ADT/Mobs/Customization/Reptilian/reptilian_ears.rsi
+    state: lovelox_tertiary

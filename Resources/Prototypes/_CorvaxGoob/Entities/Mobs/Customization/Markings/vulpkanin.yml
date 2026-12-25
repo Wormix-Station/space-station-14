@@ -1,0 +1,8 @@
+- type: marking
+  id: PawSocks
+  bodyPart: RFoot #highest possible layer
+#  speciesRestriction: [Vulpkanin]
+  #sponsorOnly: true # Wormix edit # Corvax-Sponsors
+  sprites:
+    - sprite: _CorvaxGoob/Mobs/Customization/vulpkanin.rsi
+      state: pawsocks

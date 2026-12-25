@@ -122,6 +122,14 @@
         {
             "name": "slick_s",
             "directions": 4
+        },
+        {
+            "name": "vox_cropped_s",
+            "directions": 4
+        },
+        {
+            "name": "vox_ruff_hawk_s",
+            "directions": 4
         }
     ]
 }

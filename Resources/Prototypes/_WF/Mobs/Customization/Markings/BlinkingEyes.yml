@@ -1,0 +1,36 @@
+
+- type: marking
+  id: BlinkingEyeBoth
+  bodyPart: Eyes
+#  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+  sprites:
+  - sprite: _WF/Mobs/Customization/Eyes/blinking.rsi
+    state: blinking_eye_both
+
+- type: marking
+  id: BlinkingEyeLeft
+  bodyPart: Eyes
+#  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+  sprites:
+  - sprite: _WF/Mobs/Customization/Eyes/blinking.rsi
+    state: blinking_eye_l
+
+- type: marking
+  id: BlinkingEyeRight
+  bodyPart: Eyes
+#  speciesRestriction: [Arachnid, Chitinid, Diona, Dwarf, Felinid, Feroxi, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, SlimePerson, Tajaran, Vox, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+  sprites:
+  - sprite: _WF/Mobs/Customization/Eyes/blinking.rsi
+    state: blinking_eye_r

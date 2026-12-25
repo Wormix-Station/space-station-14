@@ -1,0 +1,28 @@
+
+- type: marking
+  id: RodentiaHeadTopMouseEars2
+  bodyPart: HeadTop
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Rodentia/ears.rsi
+    state: mouse_ears
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: TajaranInears
+#  bodyPart: HeadTop
+#  markingCategory: HeadTop
+#  speciesRestriction: [Tajaran]
+#  sprites:
+#  - sprite: _Orion/Mobs/Customization/Tajaran/tajaran_head.rsi
+#    state: inears
+
+#- type: marking
+#  id: TajaranOutears
+#  bodyPart: HeadTop
+#  markingCategory: HeadTop
+#  speciesRestriction: [Tajaran]
+#  sprites:
+#  - sprite: _Orion/Mobs/Customization/Tajaran/tajaran_head.rsi
+#    state: outears
+# CorvaxGoob-end

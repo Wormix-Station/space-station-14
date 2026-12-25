@@ -1,5 +1,3 @@
-# Ported from OldWiz. Upstream deleted its clockwork airlocks in the respriting (#44857),
-# so the sprites, assemblies and construction graph now live in _TP under TP14 names.
 - type: entity
   parent: Airlock
   id: WizPinionAirlock

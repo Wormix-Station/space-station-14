@@ -1436,3 +1436,24 @@
       coloring:
         type: !type:SimpleColoring
           color: "#C3C3C3"
+
+- type: marking
+  id: HumanHairClassicLong1
+  bodyPart: Hair
+  sprites:
+  - sprite: Mobs/Customization/human_hair.rsi
+    state: classiclong1
+
+- type: marking
+  id: HumanHairModernFlipped
+  bodyPart: Hair
+  sprites:
+  - sprite: Mobs/Customization/human_hair.rsi
+    state: modern_flipped
+
+- type: marking
+  id: HumanHairShoulderLengthOverEye
+  bodyPart: Hair
+  sprites:
+  - sprite: Mobs/Customization/human_hair.rsi
+    state: shoulderlengthovereye

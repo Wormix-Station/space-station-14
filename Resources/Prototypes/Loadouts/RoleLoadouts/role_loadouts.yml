@@ -2,9 +2,9 @@
 - type: roleLoadout
   id: JobCaptain
   groups:
-  - CaptainGloves # Wormix: ported from Goobstation
-  - CaptainMask # Wormix: ported from Goobstation
-  - CaptainShoes # Wormix: ported from Goobstation
+  - CaptainGloves # Wormix
+  - CaptainMask # Wormix
+  - CaptainShoes # Wormix
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - CaptainHead
@@ -23,13 +23,13 @@
   - WLNeck # WL-Changes: Neck add
   - Wrists
   - GroupSpeciesBreathTool
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobHeadOfPersonnel
   groups:
-  - HoPGloves # Wormix: ported from Goobstation
+  - HoPGloves # Wormix
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - GroupTankHarness
@@ -49,8 +49,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 # Silicons
 - type: roleLoadout
@@ -88,8 +88,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobBartender
@@ -113,8 +113,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobServiceWorker
@@ -135,8 +135,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobChef
@@ -160,8 +160,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobLibrarian
@@ -183,8 +183,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobLawyer
@@ -207,8 +207,8 @@
   - WLLawyerGlasses # WL-Changes: Glasses add
   - Wrists
   - GroupSpeciesBreathTool
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobChaplain
@@ -236,8 +236,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobJanitor
@@ -261,8 +261,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobBotanist
@@ -285,8 +285,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobClown
@@ -309,9 +309,9 @@
   - Underwear
   - ClownJobTrinkets
   - Socks
-  - WormixSponsorGroup # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
   - Wrists
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobMime
@@ -335,9 +335,9 @@
   - Underwear
   - WLNeck # WL-Changes: Neck add
   - Socks
-  - WormixSponsorGroup # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
   - Wrists
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobMusician
@@ -362,8 +362,8 @@
   #WL-Changes: remove duplicate loadout group - Instruments
   - Wrists
   - GroupSpeciesBreathTool
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 # Cargo
 - type: roleLoadout
@@ -390,8 +390,8 @@
   - WLQMGlasses # WL-Changes: Glasses add
   - Wrists
   - GroupSpeciesBreathTool
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobCargoTechnician
@@ -416,14 +416,14 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobSalvageSpecialist
   groups:
-  - SalvageSpecialistJumpsuit # Wormix: ported from Goobstation
-  - SalvageSpecialistNeck # Wormix: ported from Goobstation
+  - SalvageSpecialistJumpsuit # Wormix
+  - SalvageSpecialistNeck # Wormix
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - GroupTankHarness
@@ -441,8 +441,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 # Engineering
 - type: roleLoadout
@@ -469,8 +469,8 @@
   - Wrists
   - Glasses # WL-Changes: Eyes add
   - GroupSpeciesBreathTool
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobTechnicalAssistant
@@ -491,8 +491,8 @@
   - Glasses # WL-Changes: Eyes add
   - Wrists
   - GroupSpeciesBreathTool
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobStationEngineer
@@ -517,8 +517,8 @@
   - Glasses # WL-Changes: Eyes add
   - Wrists
   - GroupSpeciesBreathTool
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobAtmosphericTechnician
@@ -542,8 +542,8 @@
   - WLNeck # WL-Changes: Neck add
   - Wrists
   - GroupSpeciesBreathTool
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 # Science
 - type: roleLoadout
@@ -571,8 +571,8 @@
   - WLRDGlasses # WL-Changes: Glasses add
   - Wrists
   - GroupSpeciesBreathTool
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobScientist
@@ -599,8 +599,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobResearchAssistant
@@ -621,14 +621,14 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 # Security
 - type: roleLoadout
   id: JobHeadOfSecurity
   groups:
-  - HeadofSecurityShoes # Wormix: ported from Goobstation
+  - HeadofSecurityShoes # Wormix
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - HeadofSecurityHead
@@ -651,8 +651,8 @@
   - Glasses # WL-Changes: Eyes add
   - HeadofSecurityJobTrinkets
   - GroupSpeciesBreathToolSecurity
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobWarden
@@ -677,13 +677,13 @@
   - Wrists
   - GroupSpeciesBreathToolSecurity
   - Glasses # WL-Changes: Eyes add
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobSecurityOfficer
   groups:
-  - SecurityNeck # Wormix: ported from Goobstation
+  - SecurityNeck # Wormix
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - SecurityHead
@@ -705,13 +705,13 @@
   - Wrists
   - GroupSpeciesBreathToolSecurity
   - Glasses # WL-Changes: Eyes add
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobDetective
   groups:
-  - DetectiveGloves # Wormix: ported from Goobstation
+  - DetectiveGloves # Wormix
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - DetectiveHead
@@ -732,8 +732,8 @@
   - GroupSpeciesBreathToolSecurity
   - PhotoGroup # WL-Changes: Photo to lodauts
   - Glasses # WL-Changes: Eyes add
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobSecurityCadet
@@ -754,8 +754,8 @@
   - Wrists
   - GroupSpeciesBreathToolSecurity
   - Glasses # WL-Changes: Eyes add
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 # Wildcards
 - type: roleLoadout
@@ -780,8 +780,8 @@
   - GroupSpeciesBreathTool
   - Wrists
   - PhotoGroup # WL-Changes: Photo to lodauts
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobPsychologist
@@ -802,8 +802,8 @@
   - Socks
   - GroupSpeciesBreathTool
   - Wrists
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: JobTramDriver
@@ -823,9 +823,9 @@
   - Underwear
   - GroupSpeciesBreathTool
   - Socks
-  - WormixSponsorGroup # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
   - Wrists
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixAnimals # Wormix
 
 # These loadouts are used for non-crew spawns, like off-station antags and event mobs
 # They will be used without player configuration, thus they will only ever apply what is forced by MinLimit
@@ -837,8 +837,8 @@
   groups:
   - GroupSpeciesBreathTool
   - GroupTankHarness
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 # gives vox a nitrogen breathing tank
 # other species get nothing
@@ -846,8 +846,8 @@
   id: RoleSurvivalVoxTank
   groups:
   - GroupEVATankVox
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalStandard
@@ -855,16 +855,16 @@
   - Survival
   - GroupSpeciesBreathTool
   - GroupTankHarness
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalClown
   groups:
   - SurvivalClown
   - GroupTankHarness
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalExtended
@@ -872,8 +872,8 @@
   - SurvivalExtended
   - GroupSpeciesBreathTool
   - GroupTankHarness
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalExtendedAntag # Used by antagonists that spawn off-station (e.g wizards)
@@ -881,8 +881,8 @@
   - SurvivalExtendedAntag
   - GroupSpeciesBreathTool
   - GroupTankHarness
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalMedical
@@ -890,8 +890,8 @@
   - SurvivalMedical
   - GroupSpeciesBreathToolMedical
   - GroupTankHarness
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalSecurity
@@ -899,8 +899,8 @@
   - SurvivalSecurity
   - GroupSpeciesBreathToolSecurity
   - GroupTankHarness
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalSyndicate
@@ -908,15 +908,15 @@
   - SurvivalSyndicate
   - GroupSpeciesBreathTool
   - GroupTankHarness
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalMilitaryDouble
   groups:
   - SurvivalMilitaryDouble
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalNukie
@@ -924,28 +924,28 @@
   - SurvivalSyndicate
   - GroupSpeciesBreathTool
   - GroupPocketTankDouble
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalEVA
   groups:
   - GroupEVATank
   - SurvivalExtended
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalEVAAntag # Used by antagonists that spawn off-station AND in space (e.g ninjas)
   groups:
   - GroupEVATank
   - SurvivalExtendedAntag
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix
 
 - type: roleLoadout
   id: RoleSurvivalSpaceNinja
   groups:
   - GroupEVATank
-  - WormixSponsorGroup # Wormix: ported from Goobstation
-  - WormixAnimals # Wormix: ported from Goobstation
+  - WormixSponsorGroup # Wormix
+  - WormixAnimals # Wormix

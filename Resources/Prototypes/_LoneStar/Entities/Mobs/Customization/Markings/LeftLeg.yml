@@ -1,0 +1,24 @@
+
+- type: marking
+  id: ResomiLLegCoat
+  bodyPart: LLeg
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_leg_markings.rsi
+    state: l_leg_coat
+
+- type: marking
+  id: ResomiLLegFade
+  bodyPart: LLeg
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_leg_markings.rsi
+    state: l_leg_fade
+
+- type: marking
+  id: ResomiLLegStripes
+  bodyPart: LLeg
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_leg_markings.rsi
+    state: l_leg_stripes

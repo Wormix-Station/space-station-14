@@ -1,0 +1,26 @@
+
+- type: marking
+  id: ResomiLFootFade
+  bodyPart: RFoot
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_leg_markings.rsi
+    state: l_foot_fade
+
+- type: marking
+  id: ResomiRFootFade
+  bodyPart: RFoot
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_leg_markings.rsi
+    state: r_foot_fade
+
+- type: marking
+  id: ResomiRLegFeathersComplex
+  bodyPart: RFoot
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_leg_markings.rsi
+    state: r_foot_feathers_primary
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_leg_markings.rsi
+    state: r_foot_feathers_secondary

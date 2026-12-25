@@ -1,0 +1,40 @@
+
+- type: marking
+  id: MothEmoTuft
+  bodyPart: HeadSide
+#  speciesRestriction: [Moth]
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Moth/head.rsi
+    state: emotuft
+
+- type: marking
+  id: MothHeadTuft
+  bodyPart: HeadSide
+#  speciesRestriction: [Moth]
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Moth/head.rsi
+    state: headtuft
+
+- type: marking
+  id: MothTinyTuft
+  bodyPart: HeadSide
+#  speciesRestriction: [Moth]
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Moth/head.rsi
+    state: tinytuft
+
+- type: marking
+  id: MothTuftBangs
+  bodyPart: HeadSide
+#  speciesRestriction: [Moth]
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Moth/head.rsi
+    state: tuftbangs
+
+- type: marking
+  id: MothVerticalTuft
+  bodyPart: HeadSide
+#  speciesRestriction: [Moth]
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Moth/head.rsi
+    state: verticaltuft

@@ -1,4 +1,3 @@
-# Ported from Goob-station-Master
 clothing-uniform-mail-carrier = форма почтальона
 clothing-uniform-mail-carrier-desc = Враг собак повсюду.
 

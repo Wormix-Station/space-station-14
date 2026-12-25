@@ -18,3 +18,8 @@ marking-SnoutEasternDNW-easterndnw_secondary = Snout Eastern DNW
 marking-SnoutEasternDW = Snout Eastern DW
 marking-SnoutEasternDW-easterndw_primary = Snout Eastern DW
 marking-SnoutEasternDW-easterndnw_secondary = Snout Eastern DW
+
+marking-EarsLovelox = Lovelox Ears
+marking-EarsLovelox-lovelox_primary = lovelox primary
+marking-EarsLovelox-lovelox_secondary = lovelox secondary
+marking-EarsLovelox-lovelox_tertiary = lovelox tertiary

@@ -86,6 +86,10 @@
         {
             "name": "tail_nub_overlay",
             "directions": 4
+        },
+        {
+            "name": "ears_fin_overlay",
+            "directions": 4
         }
     ]
 }

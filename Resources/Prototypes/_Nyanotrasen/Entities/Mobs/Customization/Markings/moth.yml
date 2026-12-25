@@ -1,0 +1,126 @@
+
+- type: marking
+  id: MothWingsAspen
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: aspen
+
+- type: marking
+  id: MothWingsAtlas
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: atlas
+
+- type: marking
+  id: MothWingsBrown
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: brown
+
+- type: marking
+  id: MothWingsDeathshead
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: deathshead
+
+- type: marking
+  id: MothWingsLovers
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: lovers
+
+- type: marking
+  id: MothWingsLuna
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: luna
+
+- type: marking
+  id: MothWingsMonarch
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: monarch
+
+- type: marking
+  id: MothWingsPlain
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: plain
+
+- type: marking
+  id: MothWingsPoison
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: poison
+
+- type: marking
+  id: MothWingsRagged
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: ragged
+
+- type: marking
+  id: MothWingsReddish
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: reddish
+
+- type: marking
+  id: MothWingsRosy
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: rosy
+
+- type: marking
+  id: MothWingsSnow
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: snow
+
+- type: marking
+  id: MothWingsWitchking
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  sprites:
+  - sprite: _Nyanotrasen/Mobs/Customization/moth_wings.rsi
+    state: witchking

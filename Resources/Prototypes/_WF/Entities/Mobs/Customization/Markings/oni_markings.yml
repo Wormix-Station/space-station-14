@@ -1,0 +1,67 @@
+
+- type: marking
+  id: OniWarpaintDome
+  bodyPart: Head
+#  speciesRestriction: [Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/Mobs/Customization/oni_markings.rsi
+    state: skulldome
+
+- type: marking
+  id: OniWarpaintJaw
+  bodyPart: Head
+#  speciesRestriction: [Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#000000"
+  sprites:
+  - sprite: _WF/Mobs/Customization/oni_markings.rsi
+    state: warpaint-jaw
+
+- type: marking
+  id: OniWarpaintSkull
+  bodyPart: Head
+#  speciesRestriction: [Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/Mobs/Customization/oni_markings.rsi
+    state: warpaint-skull
+
+- type: marking
+  id: OniOverlayAshenDust
+  bodyPart: LLeg
+#  speciesRestriction: [Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#000000"
+  sprites:
+  - sprite: _WF/Mobs/Customization/oni_markings.rsi
+    state: ashendust
+  - sprite: _WF/Mobs/Customization/oni_markings.rsi
+    state: ashendust-HANDS
+
+- type: marking
+  id: OniOverlayImpBinds
+  bodyPart: LLeg
+#  speciesRestriction: [Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#000000"
+  sprites:
+  - sprite: _WF/Mobs/Customization/oni_markings.rsi
+    state: impbinds

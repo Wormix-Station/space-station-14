@@ -1,0 +1,24 @@
+
+- type: marking
+  id: DwarfChestHair
+  bodyPart: Chest
+#  speciesRestriction: [Dwarf]
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/markingsbundle1.rsi
+    state: dwarfchesthair
+
+- type: marking
+  id: DwarfArmHair
+  bodyPart: LArm
+#  speciesRestriction: [Dwarf]
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/markingsbundle1.rsi
+    state: dwarfarmhair
+
+- type: marking
+  id: DwarfLegHair
+  bodyPart: LLeg
+#  speciesRestriction: [Dwarf]
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/markingsbundle1.rsi
+    state: dwarfleghair

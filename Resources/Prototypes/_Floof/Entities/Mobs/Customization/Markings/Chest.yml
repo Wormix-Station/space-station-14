@@ -1,0 +1,8 @@
+
+- type: marking
+  id: NeckChestfluff
+  bodyPart: Chest
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _DEN/Mobs/Customization/Vulpkanin/vulpkanin.rsi
+    state: chestfloof

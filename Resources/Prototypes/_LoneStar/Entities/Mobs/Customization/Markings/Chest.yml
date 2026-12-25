@@ -1,0 +1,72 @@
+
+- type: marking
+  id: ResomiBackPatch
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_markings.rsi
+    state: back_patch
+
+- type: marking
+  id: ResomiBackPatchFull
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_markings.rsi
+    state: back_patch_full
+
+- type: marking
+  id: ResomiBelly
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_markings.rsi
+    state: belly
+
+- type: marking
+  id: ResomiBodyCoat
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_markings.rsi
+    state: body_coat
+
+- type: marking
+  id: ResomiBodyLines
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_markings.rsi
+    state: body_lines
+
+- type: marking
+  id: ResomiBodyRings
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_markings.rsi
+    state: body_rings
+
+- type: marking
+  id: ResomiBodyStripes
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_markings.rsi
+    state: body_stripes
+
+- type: marking
+  id: ResomiFluffGroin
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_markings.rsi
+    state: fluff_groin
+
+- type: marking
+  id: ResomiGroinStripes
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_markings.rsi
+    state: groin_stripes

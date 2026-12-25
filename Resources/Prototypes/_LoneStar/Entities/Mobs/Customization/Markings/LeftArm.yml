@@ -1,0 +1,16 @@
+
+- type: marking
+  id: ResomiLArmCoat
+  bodyPart: LArm
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_arm_markings.rsi
+    state: l_arm_coat
+
+- type: marking
+  id: ResomiLShoulderFade
+  bodyPart: LArm
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_arm_markings.rsi
+    state: l_shoulder_fade

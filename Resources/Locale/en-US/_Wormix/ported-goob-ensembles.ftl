@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork: ensemble & veteran cloak names/descriptions
 
 ent-ClothingNeckEnsembleCaptain = captain's ensemble
     .desc = You're a hardened veteran, and you rule this station with an iron fist. That chess match? Never happened.

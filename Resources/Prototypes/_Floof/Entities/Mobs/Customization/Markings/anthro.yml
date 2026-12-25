@@ -1,0 +1,254 @@
+
+- type: marking
+  id: SnoutBigBeak
+  bodyPart: Snout
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_bigbeak_primary
+
+- type: marking
+  id: SnoutBigBeakShort
+  bodyPart: Snout
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_bigbeakshort_primary
+
+- type: marking
+  id: SnoutBird
+  bodyPart: Snout
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_bird_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_bird_secondary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_bird_tertiary
+
+- type: marking
+  id: SnoutBirdSmall
+  bodyPart: Snout
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_birdsmall_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_birdsmall_secondary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_birdsmall_tertiary
+
+- type: marking
+  id: SnoutBug
+  bodyPart: Snout
+#  speciesRestriction: [Chitinid]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_bug_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_bug_secondary
+
+- type: marking
+  id: SnoutCanidAlt2
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_canid_alt2
+
+- type: marking
+  id: SnoutFLCanid
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_flcanid_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_flcanid_secondary
+
+- type: marking
+  id: SnoutFSCanid
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_fscanid_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_fscanid_secondary
+
+- type: marking
+  id: SnoutHAnubus
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_hanubus_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_hanubus_secondary
+
+- type: marking
+  id: SnoutHShark
+  bodyPart: Snout
+#  speciesRestriction: [Feroxi]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_hshark_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_hshark_secondary
+
+- type: marking
+  id: SnoutHSpots
+  bodyPart: Snout
+#  speciesRestriction: [Tajaran]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_hspots_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_hspots_secondary
+
+- type: marking
+  id: SnoutHookBeak
+  bodyPart: Snout
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_hookbeak_primary
+
+- type: marking
+  id: SnoutHusky
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_husky_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_husky_secondary
+
+- type: marking
+  id: SnoutLeporid
+  bodyPart: Snout
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_leporid_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_leporid_secondary
+
+- type: marking
+  id: SnoutNTajaran
+  bodyPart: Snout
+#  speciesRestriction: [Tajaran]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_ntajaran
+
+- type: marking
+  id: SnoutOtie
+  bodyPart: Snout
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_otie_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_otie_secondary
+
+- type: marking
+  id: SnoutPede
+  bodyPart: Snout
+#  speciesRestriction: [Chitinid]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_pede_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_pede_secondary
+
+- type: marking
+  id: SnoutRat
+  bodyPart: Snout
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_rat_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_rat_tertiary
+
+- type: marking
+  id: SnoutRodent
+  bodyPart: Snout
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_rodent_primary
+
+- type: marking
+  id: SnoutRound
+  bodyPart: Snout
+#  speciesRestriction: [Rodentia, Tajaran, Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_round
+
+- type: marking
+  id: SnoutShark
+  bodyPart: Snout
+#  speciesRestriction: [Feroxi]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_shark_primary
+
+- type: marking
+  id: SnoutSharkBlubber
+  bodyPart: Snout
+#  speciesRestriction: [Feroxi]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_sharkblubber_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_sharkblubber_secondary
+
+- type: marking
+  id: SnoutSharp
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian, Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_sharp
+
+- type: marking
+  id: SnoutSlimBeak
+  bodyPart: Snout
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_slimbeak_primary
+
+- type: marking
+  id: SnoutSlimBeakShort
+  bodyPart: Snout
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_slimbeakshort_primary
+
+- type: marking
+  id: SnoutToucan
+  bodyPart: Snout
+#  speciesRestriction: [Harpy, Vox]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_toucan_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_toucan_tertiary
+
+- type: marking
+  id: SnoutWah
+  bodyPart: Snout
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_wah_primary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_wah_secondary
+  - sprite: _Floof/Mobs/Customization/skyratsnouts.rsi
+    state: snout_wah_tertiary

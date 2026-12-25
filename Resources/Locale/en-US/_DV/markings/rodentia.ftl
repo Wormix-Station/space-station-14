@@ -133,3 +133,9 @@ marking-RodentiaTailSquirrelBicolor-squirrel_overlay = Secondary
 marking-RodentiaHeadTopEarDefault-mouse = Rodentia Head Top Ear Default
 marking-RodentiaHeadTopEarDefault-mouse_overlay = Rodentia Head Top Ear Default
 marking-RodentiaTailDefault-mouse = Rodentia Tail Default
+
+marking-RodentiaHeadTopMouseEars2 = Mouse (alt)
+marking-RodentiaHeadTopMouseEars2-mouse_ears = mouse ears
+
+marking-RodentiaTailMouse2 = Mouse (alt)
+marking-RodentiaTailMouse2-mouse_tail = mouse tail

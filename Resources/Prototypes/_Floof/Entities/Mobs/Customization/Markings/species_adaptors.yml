@@ -1,0 +1,24 @@
+
+- type: marking
+  id: SpeciesAdaptorFeroxiTorsoFemale
+  bodyPart: Chest
+#  speciesRestriction: [Feroxi, Reptilian]
+  sprites:
+  - sprite: _DV/Mobs/Species/Feroxi/parts.rsi
+    state: torso_f
+
+- type: marking
+  id: SpeciesAdaptorRodentiaTorsoFemale
+  bodyPart: Chest
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _DV/Mobs/Species/Rodentia/parts.rsi
+    state: torso_f
+
+- type: marking
+  id: SpeciesAdaptorVulpkaninTorsoMale
+  bodyPart: Chest
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _DV/Mobs/Species/Vulpkanin/parts.rsi
+    state: torso_m

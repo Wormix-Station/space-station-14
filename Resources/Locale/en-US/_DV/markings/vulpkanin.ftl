@@ -77,3 +77,66 @@ marking-VulpTailDalmatianAnimated = Vulp Tail Dalmatian Animated
 marking-VulpTailDalmatianAnimated-dalmatian_wag = Vulp Tail Dalmatian Animated
 marking-VulpTailBushyAnimated = Vulp Tail Bushy Animated
 marking-VulpTailBushyAnimated-bushfluff_wag = Vulp Tail Bushy Animated
+
+marking-VulpTailCorgi-corgi = Corgi tail
+marking-VulpTailCorgi = Vulpkanin Corgi
+marking-VulpTailCorgiWag-corgi_wag = Crogi tail
+marking-VulpTailCorgiWag = Vulpkanin Corgi (wag)
+
+
+marking-VulpTailWag-vulp_wag = Vulpkanin tail (base)
+marking-VulpTailWag-vulp_wag-fade = Vulpkanin tail (fade)
+marking-VulpTailWag = Vulpkanin (wag)
+
+
+marking-VulpTailFoxWag-fox_wag = Fox tail (base)
+marking-VulpTailFoxWag-fox_wag-fade = Fox tail (fade)
+marking-VulpTailFoxWag = Vulpkanin Fox (wag)
+
+
+marking-VulpTailBushyWag-bushfluff_wag = Bush tail
+marking-VulpTailBushyWag = Vulpkanin Bush (wag)
+
+
+marking-VulpTailCoyoteWag-coyote_wag = Coyote tail
+marking-VulpTailCoyoteWag = Vulpkanin Coyote (wag)
+
+
+marking-VulpTailWagTip-vulp_wag = Vulpkanin tail (base)
+marking-VulpTailWagTip-vulp_wag-tip = Vulpkanin tail (tip)
+marking-VulpTailWagTip = Vulpkanin (wag, tip)
+
+
+marking-VulpTailFoxWagTip-fox_wag = Fox tail (base)
+marking-VulpTailFoxWagTip-fox_wag-tip = Fox tail (tip)
+marking-VulpTailFoxWagTip = Vulpkanin Fox (wag, tip)
+
+marking-VulpTailLongWag-long-wagging = Long tail (base)
+marking-VulpTailLongWag-long-wagging-tip = Long tail (tip)
+marking-VulpTailLongWag = Vulpkanin Long (wag)
+
+
+marking-VulpTailHuskyWag-husky-wagging = Husky tail (base)
+marking-VulpTailHuskyWag-husky-wagging-inner = Husky tail (inner)
+marking-VulpTailHuskyWag-husky-wagging-outer = Husky tail (outer)
+marking-VulpTailHuskyWag = Vulpkanin Husky (wag)
+
+
+marking-VulpTailHuskyAltWag-husky-wagging = Husky tail
+marking-VulpTailHuskyAltWag = Vulpkanin Husky (alt) (wag)
+
+
+marking-VulpTailFennecWag-fennec-wagging = Fennec tail (base)
+marking-VulpTailFennecWag-fennec-wagging-tip = Fennec tail (tip)
+marking-VulpTailFennecWag = Vulpkanin Fennec (wag)
+
+
+marking-VulpTailFluffyWag-fluffy-wagging = Fluffy tail (base)
+marking-VulpTailFluffyWag-fluffy-wagging-tip = Fluffy tail (tip)
+marking-VulpTailFluffyWag = Vulpkanin Fluffy (wag)
+
+
+marking-VulpTailDalmatian-dalmatian = Dalmatian tail
+marking-VulpTailDalmatian = Vulpkanin Dalmatian
+marking-VulpTailDalmatianWag-dalmatian_wag = Dalmatian tail
+marking-VulpTailDalmatianWag = Vulpkanin Dalmatian (wag)

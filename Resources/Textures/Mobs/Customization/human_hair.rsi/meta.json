@@ -834,6 +834,18 @@
       {
         "name": "overeyepigtail",
         "directions": 4
+      },
+      {
+        "name": "modern_flipped",
+        "directions": 4
+      },
+      {
+        "name": "shoulderlengthovereye",
+        "directions": 4
+      },
+      {
+        "name": "classiclong1",
+        "directions": 4
       }
     ]
   }

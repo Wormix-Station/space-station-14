@@ -1,0 +1,24 @@
+
+- type: marking
+  id: wfbangslong
+  bodyPart: HeadTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  sprites:
+  - sprite: _WF/Mobs/Customization/misc_markings.rsi
+    state: bangs_long
+
+- type: marking
+  id: wfbangsshort
+  bodyPart: HeadTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  sprites:
+  - sprite: _WF/Mobs/Customization/misc_markings.rsi
+    state: bangs_short
+
+- type: marking
+  id: wgbangsmed
+  bodyPart: HeadTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  sprites:
+  - sprite: _WF/Mobs/Customization/misc_markings.rsi
+    state: bangs_medium

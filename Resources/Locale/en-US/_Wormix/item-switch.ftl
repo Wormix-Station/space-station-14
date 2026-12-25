@@ -1,5 +1,4 @@
-﻿# SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation/_Shitmed fork: ItemSwitch (cloak/mantle/both switchable ensembles)
+# SPDX-License-Identifier: AGPL-3.0-or-later
 
 verb-categories-switch = Switch Mode
 

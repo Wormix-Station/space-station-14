@@ -1,0 +1,14 @@
+
+- type: marking
+  id: MothWingsClassicSelene
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _DV/Mobs/Customization/Moth/moth_wings.rsi
+    state: selene

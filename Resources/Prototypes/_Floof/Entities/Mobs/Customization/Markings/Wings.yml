@@ -1,0 +1,26 @@
+
+- type: marking
+  id: WingsDragon
+  bodyPart: Tail
+#  speciesRestriction: [Reptilian]
+  sprites:
+  - sprite: _SimpleStation/Mobs/Customization/wings64x34.rsi
+    state: dragon
+
+- type: marking
+  id: WingsHarpyBionic
+  bodyPart: Tail
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/wings64-32.rsi
+    state: bionic_wings_tone_1
+  - sprite: _Floof/Mobs/Customization/wings64-32.rsi
+    state: bionic_wings_tone_2
+
+- type: marking
+  id: WingsSkeleton
+  bodyPart: Tail
+#  speciesRestriction: [Plasmaman]
+  sprites:
+  - sprite: SimpleStation14/Mobs/Customization/wings96x34.rsi
+    state: skeleton

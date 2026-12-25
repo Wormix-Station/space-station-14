@@ -1,4 +1,3 @@
-﻿# Ported from Goob-station-Master (en-US\_Goobstation\markings\makeup.ftl)
 marking-MakeupMothBlush-moth_blush = Moth Blush
 
 marking-MakeupMothBlush = Moth Blush

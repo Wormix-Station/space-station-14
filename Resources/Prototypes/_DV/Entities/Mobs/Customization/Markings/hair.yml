@@ -1,0 +1,35 @@
+
+- type: marking
+  id: HumanHairBobClassic
+  bodyPart: Hair
+  sprites:
+  - sprite: _DV/Mobs/Customization/hair.rsi
+    state: classic_bob
+
+- type: marking
+  id: HumanHairClassicGentle
+  bodyPart: Hair
+  sprites:
+  - sprite: _DV/Mobs/Customization/hair.rsi
+    state: classic_gentle
+
+- type: marking
+  id: HumanHairClassicOmbre
+  bodyPart: Hair
+  sprites:
+  - sprite: _DV/Mobs/Customization/hair.rsi
+    state: classic_ombre
+
+- type: marking
+  id: HumanHairMessyClassic
+  bodyPart: Hair
+  sprites:
+  - sprite: _DV/Mobs/Customization/hair.rsi
+    state: classic_messy
+
+- type: marking
+  id: HumanHairShortBedhead
+  bodyPart: Hair
+  sprites:
+  - sprite: _DV/Mobs/Customization/hair.rsi
+    state: short_bedhead

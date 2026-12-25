@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork: ensemble & veteran cloak names/descriptions
 
 ent-ClothingNeckEnsembleCaptain = ветеранская накидка капитана
     .desc = Вы опытный ветеран и держите эту станцию в кулаке. Что-что? Какая такая шахматная партия? Не было такого!

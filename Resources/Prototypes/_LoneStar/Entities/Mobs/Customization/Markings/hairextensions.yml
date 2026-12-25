@@ -1,0 +1,24 @@
+
+- type: marking
+  id: DrillsBigFront
+  bodyPart: HeadTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  sprites:
+  - sprite: _LoneStar/Entities/Mobs/Markings/hairextensions.rsi
+    state: drills-big-front
+
+- type: marking
+  id: DrillsFront
+  bodyPart: HeadTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  sprites:
+  - sprite: _LoneStar/Entities/Mobs/Markings/hairextensions.rsi
+    state: drills-front
+
+- type: marking
+  id: Hairbangs
+  bodyPart: Eyes
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  sprites:
+  - sprite: _LoneStar/Entities/Mobs/Markings/hairextensions.rsi
+    state: hairbangs

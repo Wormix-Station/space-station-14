@@ -1,0 +1,13 @@
+
+- type: marking
+  id: UnderwearTangaR
+  bodyPart: UndergarmentBottom
+#  speciesRestriction: [Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/undergarmentbottom.rsi
+    state: tanga

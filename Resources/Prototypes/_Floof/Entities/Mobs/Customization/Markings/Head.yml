@@ -1,0 +1,19 @@
+
+- type: marking
+  id: DionaPollenDust
+  bodyPart: Head
+#  speciesRestriction: [Diona]
+  forcedColoring: false
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/animatedmarkings.rsi
+    state: dionapollendust
+
+- type: marking
+  id: SingleAntenna
+  bodyPart: HeadTop
+#  speciesRestriction: [Chitinid, Ipc, Moth, Synth]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/unique.rsi
+    state: singleantennaprimary
+  - sprite: _Floof/Mobs/Customization/unique.rsi
+    state: singleantennasecondary

@@ -1,0 +1,26 @@
+
+- type: marking
+  id: FoxlikeTailFennec
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/tail_markings.rsi
+    state: fennec
+
+- type: marking
+  id: FoxlikeTailFluffy
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/tail_markings.rsi
+    state: fluffy
+
+- type: marking
+  id: FoxlikeTailLong
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/tail_markings.rsi
+    state: long
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/tail_markings.rsi
+    state: long-tip

@@ -54,6 +54,18 @@
         {
             "name": "sylveon_tertiary",
             "directions": 4
+        },
+        {
+            "name": "lovelox_primary",
+            "directions": 4
+        },
+        {
+            "name": "lovelox_secondary",
+            "directions": 4
+        },
+        {
+            "name": "lovelox_tertiary",
+            "directions": 4
         }
     ]
 }

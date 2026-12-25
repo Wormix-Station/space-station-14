@@ -1,4 +1,3 @@
-# Ported from ADT
 
 trash-lv-cable = сломанный НВ кабель
 trash-mv-cable = сломанный СВ кабель

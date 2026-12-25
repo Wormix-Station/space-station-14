@@ -1,5 +1,4 @@
-﻿# SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork, source path: _Goobstation/Entities/Objects/base_contraband.yml
+# SPDX-License-Identifier: AGPL-3.0-or-later
 
 - type: entity
   parent: BaseRestrictedContraband

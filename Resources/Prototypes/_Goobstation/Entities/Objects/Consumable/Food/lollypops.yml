@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork, source path: _Goobstation/Entities/Objects/Consumable/Food/lollypops.yml
 # Wormix: PassiveConsumable component omitted (missing in this fork),
 #         SolutionContainerManager omitted (FoodBase parent already provides the "food" solution)
 

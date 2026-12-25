@@ -66,3 +66,28 @@ marking-HarpyWingUndertoneClassic = Classic Wings with Undertone
 marking-HarpyWingUndertoneClassic-harpy_undertone_1 = Front
 marking-HarpyWingUndertoneClassic-harpy_undertone_2 = Back
 marking-HarpyTailSwallow-swallow_tail = Harpy Tail Swallow
+
+marking-HarpyColorableAsymagicalZetawing = Asymagical Wings (Colorable)
+marking-HarpyColorableAsymagicalZetawing-asymagical_c_zetawing_layer1 = Right Wing
+marking-HarpyColorableAsymagicalZetawing-asymagical_c_zetawing_layer2 = Left Wing
+
+marking-HarpyColorableDragobatZetawing = Dragobat Wings (Colorable)
+marking-HarpyColorableDragobatZetawing-dragobat_c_zetawing_layer1 = Limbs
+marking-HarpyColorableDragobatZetawing-dragobat_c_zetawing_layer2 = Membrane
+
+marking-HarpyColorlessZetawing = Colorable Zetawings
+marking-HarpyColorlessZetawing-colorless_zetawing = Wings
+
+marking-HarpyDownwardZetawing = Downward Wings
+marking-HarpyDownwardZetawing-downward_zetawing = Wings
+
+marking-HarpyQuintetZetawing = Quintet Wings
+marking-HarpyQuintetZetawing-quintet_zetawing = Wings
+
+marking-HarpySmallZetawing = Small Wings
+marking-HarpySmallZetawing-small_zetawing = Wings
+
+marking-HarpyTricolorParrotZetawing = Parrot Wings (Tricolor)
+marking-HarpyTricolorParrotZetawing-tricolor_parrot_zetawing_layer1 = Upper Wing
+marking-HarpyTricolorParrotZetawing-tricolor_parrot_zetawing_layer2 = Middle Wing
+marking-HarpyTricolorParrotZetawing-tricolor_parrot_zetawing_layer3 = Lower Wing

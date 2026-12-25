@@ -1,0 +1,96 @@
+
+- type: marking
+  id: VulpPointsCrestArmL
+  bodyPart: LArm
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_crest-armsL
+
+- type: marking
+  id: VulpPointsFadeArmL
+  bodyPart: LArm
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_fade-armsL
+
+- type: marking
+  id: VulpPointsSharpArmL
+  bodyPart: LArm
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_sharp-armsL
+
+- type: marking
+  id: VulpPointsCrestLegL
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_crest-legsL
+
+- type: marking
+  id: VulpPointsFadeLegL
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_fade-legsL
+
+- type: marking
+  id: VulpPointsSharpLegL
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_sharp-legsL
+
+- type: marking
+  id: VulpPointsCrestArmR
+  bodyPart: RArm
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_crest-armsR
+
+- type: marking
+  id: VulpPointsFadeArmR
+  bodyPart: RArm
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_fade-armsR
+
+- type: marking
+  id: VulpPointsSharpArmR
+  bodyPart: RArm
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_sharp-armsR
+
+- type: marking
+  id: VulpPointsCrestLegR
+  bodyPart: RLeg
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_crest-legsR
+
+- type: marking
+  id: VulpPointsFadeLegR
+  bodyPart: RLeg
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_fade-legsR
+
+- type: marking
+  id: VulpPointsSharpLegR
+  bodyPart: RLeg
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Vulpkanin/body_markings.rsi
+    state: points_sharp-legsR

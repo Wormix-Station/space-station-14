@@ -1,0 +1,241 @@
+
+- type: marking
+  id: AurelianVoxRoboticChest
+  bodyPart: Chest
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: robotic_chest
+
+- type: marking
+  id: AurelianVoxBeak
+  bodyPart: Snout
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#bc7d3e"
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: beak
+
+- type: marking
+  id: AurelianVoxCrest
+  bodyPart: Snout
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#bc7d3e"
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: crest
+
+- type: marking
+  id: AurelianVoxNeckMarkings
+  bodyPart: Head
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: neck_markings
+
+- type: marking
+  id: AurelianVoxRoboticHead
+  bodyPart: Head
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: robotic_head
+
+- type: marking
+  id: AurelianVoxArmMarkingsLeft
+  bodyPart: LArm
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: arm_markings_left
+
+- type: marking
+  id: AurelianVoxRoboticArmLeft
+  bodyPart: LArm
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: robotic_arm_left
+
+- type: marking
+  id: AurelianVoxClawsFeetLeft
+  bodyPart: LFoot
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#a0a654"
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: claws_feet_left
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: claws_feet_left_behind
+
+- type: marking
+  id: AurelianVoxRoboticFootLeft
+  bodyPart: LFoot
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: robotic_foot_left
+
+- type: marking
+  id: AurelianVoxScutesLegsLeft
+  bodyPart: LFoot
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#bc7d3e"
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: scutes_legs_left
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: scutes_foot_left
+  - sprite: _WF/Mobs/Species/Vox/parts.rsi
+    state: r_foot_behind
+
+- type: marking
+  id: AurelianVoxRoboticHandLeft
+  bodyPart: LHand
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: robotic_hand_left
+
+- type: marking
+  id: AurelianVoxScutesArmsLeft
+  bodyPart: LHand
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#bc7d3e"
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: scutes_arms_left
+
+- type: marking
+  id: AurelianVoxRoboticLegLeft
+  bodyPart: LLeg
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: robotic_leg_left
+
+- type: marking
+  id: AurelianVoxArmMarkingsRight
+  bodyPart: RArm
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: arm_markings_right
+
+- type: marking
+  id: AurelianVoxRoboticArmRight
+  bodyPart: RArm
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: robotic_arm_right
+
+- type: marking
+  id: AurelianVoxClawsFeetRight
+  bodyPart: RFoot
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#a0a654"
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: claws_feet_right
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: claws_feet_right_behind
+
+- type: marking
+  id: AurelianVoxRoboticFootRight
+  bodyPart: RFoot
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: robotic_foot_right
+
+- type: marking
+  id: AurelianVoxScutesLegsRight
+  bodyPart: RFoot
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#bc7d3e"
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: scutes_legs_right
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: scutes_foot_right
+  - sprite: _WF/Mobs/Species/Vox/parts.rsi
+    state: l_foot_behind
+
+- type: marking
+  id: AurelianVoxRoboticHandRight
+  bodyPart: RHand
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: robotic_hand_right
+
+- type: marking
+  id: AurelianVoxScutesArmsRight
+  bodyPart: RHand
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#bc7d3e"
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: scutes_arms_right
+
+- type: marking
+  id: AurelianVoxRoboticLegRight
+  bodyPart: RLeg
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_markings.rsi
+    state: robotic_leg_right

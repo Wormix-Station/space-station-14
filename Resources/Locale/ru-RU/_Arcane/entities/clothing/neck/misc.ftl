@@ -1,2 +1,1 @@
-# Ported from ADT
 

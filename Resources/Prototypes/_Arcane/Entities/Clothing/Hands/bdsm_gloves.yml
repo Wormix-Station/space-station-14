@@ -1,4 +1,3 @@
-# Ported from Orion Station 14 / Arcane (_Arcane/Entities/Clothing/Hands/gloves.yml)
 
 - type: entity
   parent: ClothingHandsButcherable

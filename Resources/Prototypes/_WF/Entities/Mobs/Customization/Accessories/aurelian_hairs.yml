@@ -1,0 +1,36 @@
+
+- type: marking
+  id: AurelianVoxHairLongQuills
+  bodyPart: Hair
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_hairs.rsi
+    state: vox_longquills
+
+- type: marking
+  id: AurelianVoxHairMohawk
+  bodyPart: Hair
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_hairs.rsi
+    state: vox_mohawk
+
+- type: marking
+  id: AurelianVoxHairQuills
+  bodyPart: Hair
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_hairs.rsi
+    state: vox_quills
+
+- type: marking
+  id: AurelianVoxHairshortQuills
+  bodyPart: Hair
+#  speciesRestriction: [Vox]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _WF/Mobs/Customization/aurelian_hairs.rsi
+    state: vox_shortquills

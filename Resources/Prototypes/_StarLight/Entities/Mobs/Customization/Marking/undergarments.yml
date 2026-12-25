@@ -1,0 +1,91 @@
+
+- type: marking
+  id: UndergarmentBottomBoxersRodentia
+  bodyPart: UndergarmentBottom
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/undergarments.rsi
+    state: boxers_rodentia
+
+- type: marking
+  id: UndergarmentBottomBriefsRodentia
+  bodyPart: UndergarmentBottom
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/undergarments.rsi
+    state: briefs_rodentia
+
+- type: marking
+  id: UndergarmentBottomSatinRodentia
+  bodyPart: UndergarmentBottom
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/undergarments.rsi
+    state: satin_rodentia
+
+- type: marking
+  id: UndergarmentTopBinderRodentia
+  bodyPart: UndergarmentTop
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/undergarments.rsi
+    state: binder_rodentia
+
+- type: marking
+  id: UndergarmentTopBraRodentia
+  bodyPart: UndergarmentTop
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/undergarments.rsi
+    state: classic_rodentia
+
+- type: marking
+  id: UndergarmentTopSportsbraRodentia
+  bodyPart: UndergarmentTop
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/undergarments.rsi
+    state: sports_rodentia
+
+- type: marking
+  id: UndergarmentTopTanktopRodentia
+  bodyPart: UndergarmentTop
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/undergarments.rsi
+    state: tanktop_rodentia

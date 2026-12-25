@@ -1,0 +1,9 @@
+
+- type: marking
+  id: PrettyFly
+  bodyPart: HeadTop
+#  speciesRestriction: [Human]
+  forcedColoring: true
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Human/headtop.rsi
+    state: fly

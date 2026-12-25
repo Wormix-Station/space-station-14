@@ -1,0 +1,241 @@
+
+- type: marking
+  id: WFMeridianMarkingBovineLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Tajaran, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: bovine_l_foot
+
+- type: marking
+  id: WFMeridianMarkingBovineSpotLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Tajaran, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: bovine_spot_l_foot
+
+- type: marking
+  id: WFMeridianMarkingClawTipsLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Reptilian, Rodentia, Tajaran, Vulpkanin]
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: claw_tips_l_foot
+
+- type: marking
+  id: WFMeridianMarkingDalmatianLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: dalmatian_l_foot
+
+- type: marking
+  id: WFMeridianMarkingDatasharkLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Feroxi]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: datashark_l_foot
+
+- type: marking
+  id: WFMeridianMarkingDogSpotLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: dog_spot_l_foot
+
+- type: marking
+  id: WFMeridianMarkingHarpyClawsLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: harpy_claws_l_foot
+
+- type: marking
+  id: WFMeridianMarkingHarpyLowerLegsLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Harpy]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: harpy_lower_legs_l_foot
+
+- type: marking
+  id: WFMeridianMarkingHyenaLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: hyena_l_foot
+
+- type: marking
+  id: WFMeridianMarkingLoversGrayscaleLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Rodentia, Tajaran, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: lovers_grayscale_l_foot
+
+- type: marking
+  id: WFMeridianMarkingOtieLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: otie_l_foot
+
+- type: marking
+  id: WFMeridianMarkingPantherLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Felinid, Tajaran]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: panther_l_foot
+
+- type: marking
+  id: WFMeridianMarkingPossumSockLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: possum_sock_l_foot
+
+- type: marking
+  id: WFMeridianMarkingRaggedGrayscaleLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Rodentia, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: ragged_grayscale_l_foot
+
+- type: marking
+  id: WFMeridianMarkingReddishGrayscaleLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Rodentia, Tajaran, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: reddish_grayscale_l_foot
+
+- type: marking
+  id: WFMeridianMarkingSabresuneLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: sabresune_l_foot
+
+- type: marking
+  id: WFMeridianMarkingSplotchesLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Rodentia, Tajaran, Vulpkanin]
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: splotches_l_foot
+
+- type: marking
+  id: WFMeridianMarkingTigerStripeLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Shadowkin, Tajaran]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: tiger_stripe_l_foot
