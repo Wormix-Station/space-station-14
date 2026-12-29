@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+- type: entity
+  parent: IDCardStandard
+  id: ExecutiveIDCard
+  name: executive access card
+  description: Nanotrasen employees are legally obligated to listen to someone with one of these. It's also capable of overriding access locks on most devices.
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Objects/Misc/executive.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Goobstation/Objects/Misc/executive.rsi
+    quickEquip: true
+    slots:
+    - neck
+    - idcard
+  - type: Item
+    heldPrefix:
+    sprite: _Goobstation/Objects/Misc/executive.rsi
+  - type: IdCard
+    jobTitle: job-name-exec
+    jobIcon: JobIconNanotrasen
+  - type: Emag
+    emagType: Access
+    emagSound: /Audio/_Goobstation/Items/card_swipe.ogg
+  - type: Access
+    groups:
+    - AllAccess
+    tags:
+    - CentralCommand
