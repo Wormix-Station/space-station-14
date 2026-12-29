@@ -1,0 +1,35 @@
+
+- type: marking
+  id: HumanHairCoolSpikes
+  bodyPart: Hair
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/human_hair.rsi
+    state: coolspikes
+
+- type: marking
+  id: HumanHairHimecutWithTails
+  bodyPart: Hair
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/human_hair.rsi
+    state: himecutwithtails
+
+- type: marking
+  id: HumanHairLongBangs
+  bodyPart: Hair
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/human_hair.rsi
+    state: longbangs
+
+- type: marking
+  id: HumanHairReiHair
+  bodyPart: Hair
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/human_hair.rsi
+    state: reihair
+
+- type: marking
+  id: HumanHairShortFluffy
+  bodyPart: Hair
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/human_hair.rsi
+    state: shortfluffy

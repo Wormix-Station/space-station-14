@@ -395,3 +395,45 @@ marking-MothLArmWitchwing = Moth Left Arm (Witch Wing)
 
 marking-MothRArmWitchwing-witchwing_r_arm = Right Arm
 marking-MothRArmWitchwing = Moth Right Arm (Witch Wing)
+
+marking-MothWingsAspen = Aspen Wings
+marking-MothWingsAspen-aspen = Aspen Wings
+
+marking-MothWingsAtlas = Atlas Wings
+marking-MothWingsAtlas-atlas = Atlas Wings
+
+marking-MothWingsBrown = Brown Wings
+marking-MothWingsBrown-brown = Brown Wings
+
+marking-MothWingsDeathshead = Deathshead Wings
+marking-MothWingsDeathshead-deathshead = Deathshead Wings
+
+marking-MothWingsLovers = Lovers Wings
+marking-MothWingsLovers-lovers = Lovers Wings
+
+marking-MothWingsLuna = Luna Wings
+marking-MothWingsLuna-luna = Luna Wings
+
+marking-MothWingsMonarch = Monarch Wings
+marking-MothWingsMonarch-monarch = Monarch Wings
+
+marking-MothWingsPlain = Plain Wings
+marking-MothWingsPlain-plain = Plain Wings
+
+marking-MothWingsPoison = Poison Wings
+marking-MothWingsPoison-poison = Poison Wings
+
+marking-MothWingsRagged = Ragged Wings
+marking-MothWingsRagged-ragged = Ragged Wings
+
+marking-MothWingsReddish = Reddish Wings
+marking-MothWingsReddish-reddish = Reddish Wings
+
+marking-MothWingsRosy = Rosy Wings
+marking-MothWingsRosy-rosy = Rosy Wings
+
+marking-MothWingsSnow = Snow Wings
+marking-MothWingsSnow-snow = Snow Wings
+
+marking-MothWingsWitchking = Witch King Wings
+marking-MothWingsWitchking-witchking = Witch King Wings

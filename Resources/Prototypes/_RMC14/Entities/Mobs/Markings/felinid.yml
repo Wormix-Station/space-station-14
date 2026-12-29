@@ -1,0 +1,96 @@
+
+- type: marking
+  id: FelinidEarsFlat
+  bodyPart: HeadTop
+#  speciesRestriction: [Felinid]
+  sprites:
+  - sprite: _RMC14/Mobs/Felinids/felinid_ears.rsi
+    state: flat
+  - sprite: _RMC14/Mobs/Felinids/felinid_ears.rsi
+    state: flat_inner
+
+- type: marking
+  id: FelinidCatSnout
+  bodyPart: Snout
+#  speciesRestriction: [Felinid]
+  sprites:
+  - sprite: _RMC14/Mobs/Felinids/felinid_snouts.rsi
+    state: snout_cat
+  - sprite: _RMC14/Mobs/Felinids/felinid_snouts.rsi
+    state: snout_cat_nose
+
+- type: marking
+  id: FelinidLeopard
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Tajaran, Human]
+  sprites:
+    - sprite: _RMC14/Mobs/Felinids/leopard_tail.rsi
+      state: m_tail_leopard_primary
+    - sprite: _RMC14/Mobs/Felinids/leopard_tail.rsi
+      state: m_tail_leopard_tertiary
+
+- type: marking
+  id: FelinidLeopardAnimated
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Tajaran, Human]
+  sprites:
+    - sprite: _RMC14/Mobs/Felinids/leopard_tail.rsi
+      state: m_tail_leopard_primary_wag
+    - sprite: _RMC14/Mobs/Felinids/leopard_tail.rsi
+      state: m_tail_leopard_tertiary_wag
+
+- type: marking
+  id: FelinidCatBig
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Tajaran, Human]
+  sprites:
+    - sprite: _RMC14/Mobs/Felinids/catbig_tail.rsi
+      state: m_tail_catbig_primary
+
+- type: marking
+  id: FelinidCatBigAnimated
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Tajaran, Human]
+  sprites:
+    - sprite: _RMC14/Mobs/Felinids/catbig_tail.rsi
+      state: m_tail_catbig_primary_wag
+
+- type: marking
+  id: FelinidTigerDouble
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Tajaran, Human]
+  sprites:
+    - sprite: _RMC14/Mobs/Felinids/tigerdouble_tail.rsi
+      state: m_tail_tiger2_
+    - sprite: _RMC14/Mobs/Felinids/tigerdouble_tail.rsi
+      state: m_tail_tiger2_secondary
+    - sprite: _RMC14/Mobs/Felinids/tigerdouble_tail.rsi
+      state: m_tail_tiger2_tertiary
+
+- type: marking
+  id: FelinidTigerDoubleAnimated
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Tajaran, Human]
+  sprites:
+    - sprite: _RMC14/Mobs/Felinids/tigerdouble_tail.rsi
+      state: m_waggingtail_tiger2_primary
+    - sprite: _RMC14/Mobs/Felinids/tigerdouble_tail.rsi
+      state: m_waggingtail_tiger2_secondary
+    - sprite: _RMC14/Mobs/Felinids/tigerdouble_tail.rsi
+      state: m_waggingtail_tiger2_tertiary
+
+- type: marking
+  id: FelinidDouble
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Tajaran, Human]
+  sprites:
+    - sprite: _RMC14/Mobs/Felinids/double_tail.rsi
+      state: m_tail_twocat
+
+- type: marking
+  id: FelinidDoubleAnimated
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Tajaran, Human]
+  sprites:
+    - sprite: _RMC14/Mobs/Felinids/double_tail.rsi
+      state: m_waggingtail_twocat

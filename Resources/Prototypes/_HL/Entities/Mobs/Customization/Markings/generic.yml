@@ -1,0 +1,32 @@
+
+- type: marking
+  id: BonemaskSockets
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  sprites:
+  - sprite: _HL/Mobs/Customization/Generic/bonemask.rsi
+    state: SocketsBonemask-marking-head
+
+- type: marking
+  id: Neckfur
+  bodyPart: Head
+#  speciesRestriction: [Rodentia, Shadowkin, Tajaran, Vulpkanin]
+  sprites:
+  - sprite: _HL/Mobs/Customization/Generic/neckfur.rsi
+    state: Neckfur
+
+- type: marking
+  id: BonemaskBeak
+  bodyPart: Head
+#  speciesRestriction: [Harpy, Resomi, Vox]
+  sprites:
+  - sprite: _HL/Mobs/Customization/Generic/bonemask.rsi
+    state: beakBonemask-marking-head
+
+- type: marking
+  id: BonemaskFlat
+  bodyPart: Head
+#  speciesRestriction: [Hydrakin, Reptilian]
+  sprites:
+  - sprite: _HL/Mobs/Customization/Generic/bonemask.rsi
+    state: FlatBonemask-marking-head

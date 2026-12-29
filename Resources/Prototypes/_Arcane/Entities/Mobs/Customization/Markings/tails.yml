@@ -1,0 +1,39 @@
+
+- type: marking
+  id: TajaranFluffyTailAnim
+  bodyPart: Tail
+#  speciesRestriction: [Tajaran]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Tajaran/tails.rsi
+    state: tail_fluffy_anim
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: TajaranTailFluffy
+#  wagging: TajaranTailFluffyAnimated
+#  bodyPart: Tail
+#  markingCategory: Tail
+#  speciesRestriction: [Tajaran]
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Tajaran/tajaran_tail.rsi
+#    state: tail_fluffy
+
+#- type: marking
+#  id: TajaranTailFluffyAnimated
+#  bodyPart: Tail
+#  markingCategory: Tail
+#  speciesRestriction: [Tajaran]
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Tajaran/tajaran_tail.rsi
+#    state: tail_fluffy_wagging
+
+#- type: marking
+#  id: TajaranTailM
+#  wagging: TajaranTailMWag
+#  bodyPart: Tail
+#  markingCategory: Tail
+#  speciesRestriction: [Tajaran]
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Tajaran/tajaran_tail.rsi
+#    state: tail_m
+# CorvaxGoob-end

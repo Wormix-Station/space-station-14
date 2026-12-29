@@ -379,6 +379,8 @@
         tableId: CalmPestEventsTable
       - !type:NestedSelector
         tableId: SpicyPestEventsTable
+      - !type:NestedSelector
+        tableId: TP14EventsTable # TRIESTE
 
 - type: entityTable
   id: DynamicGameRulesTable
@@ -388,6 +390,8 @@
       tableId: CargoGiftsTable
     - !type:NestedSelector
       tableId: CalmPestEventsTable
+    - !type:NestedSelector
+      tableId: TP14EventsTable # TRIESTE
 
 - type: entityTable
   id: SpaceTrafficControlTable

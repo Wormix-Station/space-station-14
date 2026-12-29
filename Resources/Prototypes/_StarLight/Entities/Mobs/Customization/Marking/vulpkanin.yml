@@ -1,0 +1,76 @@
+
+- type: marking
+  id: VulpBellySkunk
+  bodyPart: Chest
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/body_markings.rsi
+    state: skunk
+
+- type: marking
+  id: VulpHeadSkunk
+  bodyPart: Head
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/head_markings.rsi
+    state: skunk
+
+- type: marking
+  id: VulpEarPossum
+  bodyPart: HeadTop
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/ear_markings.rsi
+    state: possum
+
+- type: marking
+  id: ExtraFluffyTail
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/tail_markings.rsi
+    state: fluffy_tail_ex
+
+- type: marking
+  id: VulpTailPossum
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/tail_markings.rsi
+    state: possum
+
+- type: marking
+  id: VulpTailRaccoon
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/tail_markings.rsi
+    state: raccoon
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/tail_markings.rsi
+    state: raccoon-stripes
+
+- type: marking
+  id: VulpTailSkunk
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/tail_markings.rsi
+    state: skunk
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/tail_markings.rsi
+    state: skunk-top
+
+- type: marking
+  id: PawSocksArms
+  bodyPart: LArm
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/vulpkanin.rsi
+    state: pawsocks_arms
+
+- type: marking
+  id: PawSocksFeet
+  bodyPart: RFoot
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vulpkanin/vulpkanin.rsi
+    state: pawsocks_feet

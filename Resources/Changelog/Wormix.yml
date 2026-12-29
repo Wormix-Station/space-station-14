@@ -68,3 +68,25 @@
   id: 4
   time: '2026-12-23T17:47:35.0000000+00:00'
   url: https://github.com/Wormix-Station/space-station-14/pull/36
+- author: GleckBruh
+  changes:
+  - message: Черные и белые списки для ивентов.
+    type: Add
+  - message: Миграция китов теперь случайно выпадает только на Trieste.
+    type: Fix
+  - message: На карте waste-water снаружи больше не космос.
+    type: Fix
+  - message: У случайных персонажей теперь рандомятся только волосы и борода а остальные
+      черты внешности дефолтные для расы.
+    type: Fix
+  id: 5
+  time: '2026-12-26T00:03:58.0000000+00:00'
+  url: https://github.com/Wormix-Station/space-station-14/pull/37
+- author: sablerti
+  changes:
+  - message: 'Новые антропоморфные маркировки: reptilian, synth, slime, human_hair,
+      human_facial_hair, ipc, moth, tails, vulpkanin, kemonomimi (уши/хвосты)'
+    type: Add
+  id: 6
+  time: '2026-12-26T00:00:42.0000000+00:00'
+  url: https://github.com/Wormix-Station/space-station-14/pull/38

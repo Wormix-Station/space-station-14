@@ -1,6 +1,7 @@
 using Content.IntegrationTests.Fixtures;
 using Content.IntegrationTests.Fixtures.Attributes;
 using Content.IntegrationTests.Utility;
+using Content.Server._Wormix.StationEvents; // Wormix
 using Content.Server.StationEvents;
 using Content.Server.StationEvents.Components;
 using Content.Shared.GameTicking;
@@ -22,6 +23,7 @@ public sealed partial class EventSchedulerTest : GameTest
 
     [SidedDependency(Side.Server)] private EventManagerSystem _eventMan = default!;
     [SidedDependency(Side.Server)] private GameTicker _gameTicker = default!;
+    [SidedDependency(Side.Server)] private StationEventMapFilterSystem _mapFilter = default!; // Wormix
 
     private static readonly string[] AntagGameRules = GameDataScrounger.EntitiesWithComponent("StationEvent");
 
@@ -48,6 +50,15 @@ public sealed partial class EventSchedulerTest : GameTest
             Assert.That(!_eventMan.TryBuildLimitedEvents(ruleEv, out _),
                 $"Rule: {ruleId} was able to be added despite not meeting player and time requirements!");
         }
+
+        // Wormix-start: events for other maps must not be picked here
+        if (!_mapFilter.CanRun(rule))
+        {
+            Assert.That(!_eventMan.TryBuildLimitedEvents(ruleEv, out _, time, players),
+                $"Rule: {ruleId} was able to be added on a map it doesn't allow!");
+            return;
+        }
+        // Wormix-end
 
         Assert.That(_eventMan.TryBuildLimitedEvents(ruleEv, out var events, time, players),
             $"Rule: {ruleId} was not able to be added despite meeting player and time requirements!");

@@ -46,6 +46,26 @@
         {
             "name": "twisting",
             "directions": 4
+        },
+        {
+            "name": "headtuft",
+            "directions": 4
+        },
+        {
+            "name": "tuftbangs",
+            "directions": 4
+        },
+        {
+            "name": "verticaltuft",
+            "directions": 4
+        },
+        {
+            "name": "emotuft",
+            "directions": 4
+        },
+        {
+            "name": "tinytuft",
+            "directions": 4
         }
     ]
 }

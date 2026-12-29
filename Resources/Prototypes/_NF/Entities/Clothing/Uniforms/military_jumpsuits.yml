@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork, source path: _NF/Entities/Clothing/Uniforms/military_jumpsuits.yml
 
 - type: entity
   parent: ClothingUniformJumpsuitAtmos

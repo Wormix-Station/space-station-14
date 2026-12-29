@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork (Wormix): special & sponsor loadout groups
 
 - type: loadoutGroup
   id: WormixSponsorGroup
@@ -18,7 +17,6 @@
   - BeePack
 
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork: loadout groups
 
 - type: loadoutGroup
   id: CaptainGloves

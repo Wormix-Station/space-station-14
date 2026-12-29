@@ -34,6 +34,10 @@
     {
       "name": "tuft_s",
       "directions": 4
+    },
+    {
+      "name": "vox_ruff_beard_s",
+      "directions": 4
     }
   ]
 }

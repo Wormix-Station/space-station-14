@@ -1,0 +1,12 @@
+
+- type: marking
+  id: FelinidTiger
+  bodyPart: Tail
+#  speciesRestriction: [Felinid, Shadowkin, Tajaran]
+  sprites:
+  - sprite: _Floof/Mobs/Customization/Felinid/tiger_tail.rsi
+    state: m_tail_tiger_primary
+  - sprite: _Floof/Mobs/Customization/Felinid/tiger_tail.rsi
+    state: m_tail_tiger_secondary
+  - sprite: _Floof/Mobs/Customization/Felinid/tiger_tail.rsi
+    state: m_tail_tiger_tertiary

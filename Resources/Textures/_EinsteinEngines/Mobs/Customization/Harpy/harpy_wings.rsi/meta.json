@@ -94,6 +94,50 @@
         {
             "name": "bionic_wings_tone_2",
             "directions": 4
+        },
+        {
+            "name": "colorless_zetawing",
+            "directions": 4
+        },
+        {
+            "name": "tricolor_parrot_zetawing_layer1",
+            "directions": 4
+        },
+        {
+            "name": "tricolor_parrot_zetawing_layer2",
+            "directions": 4
+        },
+        {
+            "name": "tricolor_parrot_zetawing_layer3",
+            "directions": 4
+        },
+        {
+            "name": "dragobat_c_zetawing_layer1",
+            "directions": 4
+        },
+        {
+            "name": "dragobat_c_zetawing_layer2",
+            "directions": 4
+        },
+        {
+            "name": "asymagical_c_zetawing_layer1",
+            "directions": 4
+        },
+        {
+            "name": "asymagical_c_zetawing_layer2",
+            "directions": 4
+        },
+        {
+            "name": "small_zetawing",
+            "directions": 4
+        },
+        {
+            "name": "quintet_zetawing",
+            "directions": 4
+        },
+        {
+            "name": "downward_zetawing",
+            "directions": 4
         }
     ]
 }

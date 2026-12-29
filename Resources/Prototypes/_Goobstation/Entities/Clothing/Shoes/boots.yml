@@ -55,7 +55,6 @@
     price: 1
 
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork, source path: _Goobstation/Entities/Clothing/Shoes/boots.yml
 
 - type: entity
   parent: [BaseCommandContraband, ClothingShoesBootsJack]

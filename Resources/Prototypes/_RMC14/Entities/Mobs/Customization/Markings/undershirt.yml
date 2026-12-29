@@ -1,0 +1,36 @@
+
+- type: marking
+  id: RMCUndershirtClassic
+  bodyPart: UndergarmentTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  sprites:
+  - sprite: _RMC14/Mobs/Customization/undershirt.rsi
+    state: c_classic
+
+- type: marking
+  id: RMCUndershirtRolled
+  bodyPart: UndergarmentTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  sprites:
+  - sprite: _RMC14/Mobs/Customization/undershirt.rsi
+    state: t_rolled_undershirt
+
+- type: marking
+  id: RMCUndershirtRolledSleeveless
+  bodyPart: UndergarmentTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  sprites:
+  - sprite: _RMC14/Mobs/Customization/undershirt.rsi
+    state: t_rolled_undershirt_sleeveless
+
+- type: marking
+  id: RMCUndershirtSleeveless
+  bodyPart: UndergarmentTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  sprites:
+  - sprite: _RMC14/Mobs/Customization/undershirt.rsi
+    state: t_undershirt_sleeveless

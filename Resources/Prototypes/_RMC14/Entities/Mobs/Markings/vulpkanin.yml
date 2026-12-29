@@ -1,0 +1,76 @@
+
+- type: marking
+  id: VulpEarFloppy
+  bodyPart: HeadTop
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _RMC14/Mobs/Vulpkanin/ear_markings.rsi
+    state: floppy
+  - sprite: _RMC14/Mobs/Vulpkanin/ear_markings.rsi
+    state: floppy-inner
+
+- type: marking
+  id: VulpSnoutShortAlt1
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _RMC14/Mobs/Vulpkanin/short_snout.rsi
+    state: m_snout_fscanidalt_FRONT_primary
+  - sprite: _RMC14/Mobs/Vulpkanin/short_snout.rsi
+    state: m_snout_fscanidalt_FRONT_secondary
+  - sprite: _RMC14/Mobs/Vulpkanin/short_snout.rsi
+    state: m_snout_fscanidalt_FRONT_tertiary
+
+- type: marking
+  id: VulpSnouted
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _RMC14/Mobs/Vulpkanin/parts.rsi
+    state: snout
+
+- type: marking
+  id: VulpTailAustralianShepherd
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _RMC14/Mobs/Vulpkanin/australianshepherd_tail.rsi
+    state: m_tail_australianshepherd_primary
+  - sprite: _RMC14/Mobs/Vulpkanin/australianshepherd_tail.rsi
+    state: m_tail_australianshepherd_secondary
+
+- type: marking
+  id: VulpTailAustralianShepherdAnimated
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _RMC14/Mobs/Vulpkanin/australianshepherd_tail.rsi
+    state: m_tail_australianshepherd_primary_wag
+  - sprite: _RMC14/Mobs/Vulpkanin/australianshepherd_tail.rsi
+    state: m_tail_australianshepherd_secondary_wag
+
+- type: marking
+  id: VulpTailFox4
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _RMC14/Mobs/Vulpkanin/fox4_tail.rsi
+    state: m_tail_fox4_primary
+  - sprite: _RMC14/Mobs/Vulpkanin/fox4_tail.rsi
+    state: m_tail_fox4_secondary
+
+- type: marking
+  id: VulpTailStraight
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _RMC14/Mobs/Vulpkanin/straight_tail.rsi
+    state: m_tail_straighttail_primary
+
+- type: marking
+  id: VulpTailStraightAnimated
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _RMC14/Mobs/Vulpkanin/straight_tail.rsi
+    state: m_tail_straighttail_primary_wag

@@ -18,3 +18,142 @@
   sprites:
   - sprite: _CD/Mobs/Customization/Synthliz/tails.rsi
     state: tail_synthliz_wagging
+
+- type: marking
+  id: SyntheticBodyLights
+  bodyPart: Chest
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/body_markings.rsi
+    state: body_lights_primary
+  - sprite: _CD/Mobs/Customization/Synthliz/body_markings.rsi
+    state: body_lights_secondary
+
+- type: marking
+  id: SyntheticBodyPecs
+  bodyPart: Chest
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/body_markings.rsi
+    state: body_pecs_primary
+  - sprite: _CD/Mobs/Customization/Synthliz/body_markings.rsi
+    state: body_pecs_secondary
+
+- type: marking
+  id: SyntheticBodyPlate
+  bodyPart: Chest
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/body_markings.rsi
+    state: body_plate
+
+- type: marking
+  id: SyntheticBodyScute
+  bodyPart: Chest
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/body_markings.rsi
+    state: body_scute
+
+- type: marking
+  id: SyntheticScreen
+  bodyPart: Eyes
+#  speciesRestriction: [Human]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _CD/Mobs/Customization/synthetic.rsi
+    state: synthetic_screen
+
+- type: marking
+  id: SyntheticAntennaLeft
+  bodyPart: Head
+#  speciesRestriction: [Human]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _CD/Mobs/Customization/synthetic.rsi
+    state: synthetic_antenna_left
+
+- type: marking
+  id: SyntheticAntennaRight
+  bodyPart: Head
+#  speciesRestriction: [Human]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _CD/Mobs/Customization/synthetic.rsi
+    state: synthetic_antenna_right
+
+- type: marking
+  id: SyntheticHornCurl
+  bodyPart: HeadTop
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/antennas.rsi
+    state: horn_antenna_curl
+
+- type: marking
+  id: SyntheticHornSharp
+  bodyPart: HeadTop
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/antennas.rsi
+    state: horn_antenna_sharp
+
+- type: marking
+  id: SyntheticHornShort
+  bodyPart: HeadTop
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/antennas.rsi
+    state: horn_antenna_short
+
+- type: marking
+  id: SyntheticHornSlash
+  bodyPart: HeadTop
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/antennas.rsi
+    state: horn_antenna_slash
+
+- type: marking
+  id: SyntheticHornThick
+  bodyPart: HeadTop
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/antennas.rsi
+    state: horn_antenna_thick
+
+- type: marking
+  id: SyntheticHornTwin
+  bodyPart: HeadTop
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/antennas.rsi
+    state: horn_antenna_twin
+
+- type: marking
+  id: LizardSnoutSynth
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian]
+  sprites:
+  - sprite: _CD/Mobs/Customization/Synthliz/snouts.rsi
+    state: synthsnout_eyes
+  - sprite: _CD/Mobs/Customization/Synthliz/snouts.rsi
+    state: synthsnout_visor
+  - sprite: _CD/Mobs/Customization/Synthliz/snouts.rsi
+    state: synthsnout_frame
+  - sprite: _CD/Mobs/Customization/Synthliz/snouts.rsi
+    state: synthsnout_snout
+  - sprite: _CD/Mobs/Customization/Synthliz/snouts.rsi
+    state: synthsnout_jaw

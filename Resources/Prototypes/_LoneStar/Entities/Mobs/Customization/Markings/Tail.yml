@@ -1,0 +1,357 @@
+
+- type: marking
+  id: ArfelharpyTopWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_arfelharpy_top_front
+
+- type: marking
+  id: BatWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin, Reptilian]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_bat_behind
+
+- type: marking
+  id: BeeWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Chitinid]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_bee_behind
+
+- type: marking
+  id: BeetleWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Chitinid]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_beetle_behind
+
+- type: marking
+  id: Dragonalt1WingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin, Reptilian]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_dragonalt1_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_dragonalt1_behind_secondary
+
+- type: marking
+  id: Dragonalt2WingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin, Reptilian]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_dragonalt2_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_dragonalt2_behind_secondary
+
+- type: marking
+  id: DragonsynthWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin, Synth]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_dragonsynth_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_dragonsynth_behind_secondary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_dragonsynth_behind_tertiary
+
+- type: marking
+  id: ExtraSuccubusWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_extra_succubus_behind
+
+- type: marking
+  id: FairyWings
+  bodyPart: Tail
+#  speciesRestriction: [Chitinid, Moth]
+  sprites:
+  - sprite: _CS/Mobs/Customization/wings.rsi
+    state: fairy
+
+- type: marking
+  id: FairyWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Chitinid, Moth]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_fairy_behind
+
+- type: marking
+  id: FeatheryWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy, Resomi]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_feathery_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_feathery_behind_secondary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_feathery_behind_tertiary
+
+- type: marking
+  id: Featheryalt1WingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy, Resomi]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_featheryalt1_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_featheryalt1_behind_secondary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_featheryalt1_behind_tertiary
+
+- type: marking
+  id: Featheryalt2WingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy, Resomi]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_featheryalt2_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_featheryalt2_behind_secondary
+
+- type: marking
+  id: HarpyTopWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpy_top_front
+
+- type: marking
+  id: HarpyWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpy_behind
+
+- type: marking
+  id: HarpyaltFlufflessWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpyalt_fluffless_behind
+
+- type: marking
+  id: HarpyaltWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpyalt_behind
+
+- type: marking
+  id: HarpybatFlufflessTopWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_fluffless_top_front_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_fluffless_top_front_secondary
+
+- type: marking
+  id: HarpybatFlufflessWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_fluffless_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_fluffless_behind_secondary
+
+- type: marking
+  id: HarpybatTopWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_top_front
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_top_front_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_top_front_secondary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_top_front_tertiary
+
+- type: marking
+  id: HarpybatWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_behind_secondary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_harpybat_behind_tertiary
+
+- type: marking
+  id: ImpVoxTailSplit
+  bodyPart: Tail
+#  speciesRestriction: [Vox]
+  forcedColoring: true
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/markingsbundle1.rsi
+    state: voxtailsplit
+
+- type: marking
+  id: InsectWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Chitinid, Moth]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_insect_behind
+
+- type: marking
+  id: LowJewelTopWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Chitinid, Moth]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_low_jewel_top_front_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_low_jewel_top_front_secondary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_low_jewel_top_front_tertiary
+
+- type: marking
+  id: LowWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Chitinid, Moth]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_low_behind
+
+- type: marking
+  id: MinifeatherWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy, Resomi]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_minifeather_behind
+
+- type: marking
+  id: PterodactylWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin, Reptilian]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_pterodactyl_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_pterodactyl_behind_secondary
+
+- type: marking
+  id: RenamonWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_renamon_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_renamon_behind_secondary
+
+- type: marking
+  id: ResomiTailComplex
+  bodyPart: Tail
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail_top
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail_middle
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail_bottom
+
+- type: marking
+  id: ResomiTailDamaged
+  bodyPart: Tail
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail_damaged
+
+- type: marking
+  id: ResomiTailDamagedFeathered
+  bodyPart: Tail
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail_damaged
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail_feathers_damaged
+
+- type: marking
+  id: ResomiTailFeathered
+  bodyPart: Tail
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail_feathers
+
+- type: marking
+  id: ResomiTailStubby
+  bodyPart: Tail
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail_stubby
+
+- type: marking
+  id: ResomiTailStubbyFeathered
+  bodyPart: Tail
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail_stubby
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_tail_markings.rsi
+    state: tail_feathers_stubby
+
+- type: marking
+  id: RobowingWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Ipc, Synth]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_robowing_behind_primary
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_robowing_behind_secondary
+
+- type: marking
+  id: SpiderLegsWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Arachnid]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_spider_legs_behind
+
+- type: marking
+  id: SuccubusWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_succubus_behind_primary
+
+- type: marking
+  id: TinyfeatherWingsBubber
+  bodyPart: Tail
+#  speciesRestriction: [Harpy, Resomi]
+  sprites:
+  - sprite: _Bubber/Mobs/Customization/wings.rsi
+    state: m_wings_tinyfeather_behind

@@ -1,4 +1,3 @@
-# Ported from Delta-V
 # Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
 
 - type: marking
@@ -258,3 +257,143 @@
       state: dalmatian
 
 # Head Markings (Snout)
+
+- type: marking # Goob
+  id: VulpTailCorgi
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: corgi
+
+- type: marking
+  id: VulpTailWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: vulp_wag
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: vulp_wag-tip #fade
+
+- type: marking
+  id: VulpTailFoxWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: fox_wag
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: fox_wag-fade
+
+- type: marking
+  id: VulpTailBushyWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: bushfluff_wag
+
+- type: marking
+  id: VulpTailCoyoteWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: coyote_wag
+
+- type: marking
+  id: VulpTailCorgiWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: corgi_wag
+
+- type: marking
+  id: VulpTailDalmatianWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: dalmatian_wag
+
+# Body Markings (Chest)
+
+- type: marking
+  id: VulpTailWagTip
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: vulp_wag
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: vulp_wag-tip
+
+- type: marking
+  id: VulpTailFoxWagTip
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: fox_wag
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: fox_wag-tip
+
+- type: marking # Goob
+  id: VulpTailLongWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: long-wagging
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: long-wagging-tip
+
+- type: marking # Goob
+  id: VulpTailHuskyWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: husky-wagging
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: husky-wagging-inner
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: husky-wagging-outer
+
+- type: marking # Goob
+  id: VulpTailHuskyAltWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: husky-wagging
+
+- type: marking # Goob
+  id: VulpTailFennecWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: fennec-wagging
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: fennec-wagging-tip
+
+- type: marking # Goob
+  id: VulpTailFluffyWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: fluffy-wagging
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: fluffy-wagging-tip
+
+- type: marking # Goob
+  id: VulpTailDalmatian
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
+      state: dalmatian

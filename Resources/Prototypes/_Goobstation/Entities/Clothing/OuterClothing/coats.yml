@@ -14,7 +14,6 @@
     clothingPrototype: ClothingHeadHatHoodZeusHood
 
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork, source path: _Goobstation/Entities/Clothing/OuterClothing/coats.yml
 
 - type: entity
   parent: [ClothingOuterArmorHoS, ClothingOuterStorageBase, BaseSecurityCommandContraband]
@@ -72,7 +71,6 @@
 
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-# Ported from Goob-station-Master: Prototypes\_Goobstation\Entities\Clothing\OuterClothing\coats.yml
 
 - type: entity
   parent: [ ClothingOuterArmorCaptainCarapace, ClothingOuterStorageBase, BaseCentcommContraband ]

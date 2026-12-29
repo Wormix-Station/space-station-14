@@ -1,0 +1,28 @@
+
+- type: marking
+  id: RMCLizardChestDragonwings
+  bodyPart: Tail
+#  speciesRestriction: [Reptilian]
+  sprites:
+  - sprite: _RMC14/Mobs/Customization/reptilian.rsi
+    state: body_dragonwings
+  - sprite: _RMC14/Mobs/Customization/reptilian.rsi
+    state: body_dragonwings_membrane
+
+- type: marking
+  id: RMCLizardSnakeTailAnimated
+  bodyPart: Tail
+#  speciesRestriction: [Reptilian]
+  sprites:
+  - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
+    state: m_waggingtail_snaketail
+
+- type: marking
+  id: RMCLizardSnakeTailStripeAnimated
+  bodyPart: Tail
+#  speciesRestriction: [Reptilian]
+  sprites:
+  - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
+    state: m_waggingtail_snakestripe_primary
+  - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
+    state: m_waggingtail_snakestripe_secondary

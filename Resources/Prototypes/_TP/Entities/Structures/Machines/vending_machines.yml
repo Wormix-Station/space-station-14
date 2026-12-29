@@ -691,7 +691,6 @@
   - type: AccessReader
     access: [["Maintenance"]]
 
-# Ported from Trieste Port-14 (originally _Moffstation).
 - type: entity
   parent: VendingMachine
   id: VendingMachineSwimsuits

@@ -1,0 +1,42 @@
+
+- type: marking
+  id: Shadow
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Human, SlimePerson]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#000000"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/head.rsi
+    state: shadow
+
+- type: marking
+  id: UndershirtDefaultF
+  bodyPart: UndergarmentTop
+#  speciesRestriction: [Dwarf, Felinid, Feroxi, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Resomi, Rodentia, Shadowkin, Tajaran, Vox, Vulpkanin, Yowie]
+  sexRestriction: [Female]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/undergarmenttop.rsi
+    state: undershirtf
+
+- type: marking
+  id: UndershirtRolledF
+  bodyPart: UndergarmentTop
+#  speciesRestriction: [Dwarf, Felinid, Feroxi, Harpy, Human, Hydrakin, Moth, Oni, Reptilian, Rodentia, Shadowkin, Tajaran, Vox, Vulpkanin, Yowie]
+  sexRestriction: [Female]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/undergarmenttop.rsi
+    state: rolledundershirtf

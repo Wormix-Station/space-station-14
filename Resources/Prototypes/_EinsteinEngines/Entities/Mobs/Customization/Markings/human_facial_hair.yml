@@ -1,0 +1,45 @@
+
+- type: marking
+  id: HumanFacialHairBristle
+  bodyPart: FacialHair
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+    state: beard-bristle
+
+- type: marking
+  id: HumanFacialHairChin2
+  bodyPart: FacialHair
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+    state: beard-beardchin
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: HumanFacialHairHandlebar
+#  bodyPart: FacialHair
+#  markingCategory: FacialHair
+#  sprites:
+#  - sprite: _Corvax/Mobs/Customization/human_facial_hair.rsi
+#    state: handlebar
+# CorvaxGoob-end
+
+- type: marking
+  id: HumanFacialHairSuperLong
+  bodyPart: FacialHair
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+    state: beard-beardlong
+
+- type: marking
+  id: HumanFacialHairThick
+  bodyPart: FacialHair
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+    state: beard-beardthick
+
+- type: marking
+  id: HumanFacialHairViking
+  bodyPart: FacialHair
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+    state: beard-beardviking

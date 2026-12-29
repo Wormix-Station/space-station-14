@@ -1,0 +1,76 @@
+
+- type: marking
+  id: VoxFeatheredLegLeft
+  bodyPart: LLeg
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: leftlegfeathered
+
+- type: marking
+  id: VoxAllSeeing
+  bodyPart: Eyes
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: allseeingeyes
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: allseeingface
+
+- type: marking
+  id: VoxThirdEye
+  bodyPart: Eyes
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: thirdeye
+
+- type: marking
+  id: VoxFeatheredLegRight
+  bodyPart: RLeg
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: rightlegfeathered
+
+- type: marking
+  id: VoxBushTail
+  bodyPart: Tail
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: bushtail
+
+- type: marking
+  id: VoxPeafowlTail
+  bodyPart: Tail
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: peafowltailbase
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: peafowltaileyes
+
+- type: marking
+  id: VoxPlumage
+  bodyPart: Tail
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: voxplumage
+
+- type: marking
+  id: VoxSeveredTail
+  bodyPart: Tail
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: severedtail
+
+- type: marking
+  id: VoxShaggyTail
+  bodyPart: Tail
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/vox.rsi
+    state: voxshaggytail

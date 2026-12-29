@@ -1,0 +1,16 @@
+
+- type: marking
+  id: VoxHairCropped
+  bodyPart: Hair
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: Mobs/Customization/vox_hair.rsi
+    state: vox_cropped_s
+
+- type: marking
+  id: VoxHairRuffhawk
+  bodyPart: Hair
+#  speciesRestriction: [Vox]
+  sprites:
+  - sprite: Mobs/Customization/vox_hair.rsi
+    state: vox_ruff_hawk_s

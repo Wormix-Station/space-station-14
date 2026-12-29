@@ -114,7 +114,7 @@ public sealed partial class HumanoidCharacterAppearance
     // TODO refactor how markings work completely so this isnt such a behemoth
 
     /// <summary>
-    ///     Generates random colored markings for a specified character, respecting species and sex.
+    ///     Generates random hair and facial hair for a specified character, respecting species and sex.
     /// </summary>
     /// <param name="species">Species of the character.</param>
     /// <param name="sex">Sex of the character.</param>
@@ -136,6 +136,14 @@ public sealed partial class HumanoidCharacterAppearance
             Dictionary<HumanoidVisualLayers, List<Marking>> layerMarkings = new();
             foreach (var layer in organData.Layers)
             {
+                // Wormix-start: only hair is randomized, everything else is filled with species defaults
+                if (layer != HumanoidVisualLayers.Hair && layer != HumanoidVisualLayers.FacialHair)
+                    continue;
+
+                if (layer == HumanoidVisualLayers.FacialHair && sex == Sex.Female)
+                    continue;
+                // Wormix-end
+
                 var allMarkings = markingManager.MarkingsByLayerAndGroupAndSex(layer, organData.Group, sex);
 
                 if (allMarkings.Count == 0)
@@ -145,83 +153,11 @@ public sealed partial class HumanoidCharacterAppearance
                 if (layerLimits is null || layerLimits.Limit <= 0)
                     continue;
 
-                layerMarkings.Add(layer, PickLayerRandomMarkings(layer, layerLimits, allMarkings, palette, random));
+                layerMarkings.Add(layer, PickHairsRandomMarking(layer, layerLimits, allMarkings, palette.HairColor, random)); // Wormix-edit
             }
             markings.Add(organ, layerMarkings);
         }
         return markings;
-    }
-
-    /// <summary>
-    ///     Generates a list of random coloured markings for a <see cref="HumanoidVisualLayers"/> layer,
-    ///     with respect to the layer and marking weights and marking limits.
-    /// </summary>
-    /// <param name="allMarkings">A list of all markings for the layer.</param>
-    /// <param name="palette">A list of colors to choose from for the markings.</param>
-    /// <returns>A list of markings for the desired layer.</returns>
-    private static List<Marking> PickLayerRandomMarkings(HumanoidVisualLayers layer, MarkingsLimits? layerLimits, IReadOnlyDictionary<string, MarkingPrototype> allMarkings, CharacterPalette palette, IRobustRandom random)
-    {
-        if (layerLimits is null)
-            return new();
-
-        if (layer == HumanoidVisualLayers.Hair ||
-            layer == HumanoidVisualLayers.FacialHair)
-        {
-            /* TODO: we should log an error here if using default, but Humanoid is full of static methods so we cant use sawmill until thats fixed
-            if (!palette.ContainsKey(HairColorKey))
-                sawmill.Error($"Palette for {layer} contains no HairColorKey, using default colour");
-            */
-
-            return PickHairsRandomMarking(layer, layerLimits, allMarkings, palette.HairColor, random);
-        }
-
-        var layerWeight = layerLimits.Weight;
-        var pool = allMarkings.ToDictionary();
-
-        List<Marking> outMarkings = new();
-
-        for (var i = 0; i < layerLimits.Limit; i++)
-        {
-            // just in case there are somehow more points than markings
-            if (pool.Count == 0)
-                break;
-
-            // category roll to see if we add anything
-            if (!random.Prob(layerWeight))
-                continue;
-
-            var randomMarking = PickWeightedMarkingId(pool, random);
-
-            if (randomMarking is null || !pool.Remove(randomMarking, out var protoToAdd))
-                continue;
-
-            List<Color> colors = new();
-            foreach (var sprite in protoToAdd.Sprites)
-            {
-                // code here is from MarkingColoring.GetMarkingLayerColors
-                var name = sprite.GetLayerStateId();
-                var coloringType = (protoToAdd.Coloring.Layers is not { } layers ||
-                    !layers.TryGetValue(name, out var layerColoring))
-                    ? protoToAdd.Coloring.Default
-                    : layerColoring;
-
-                var color = coloringType.Type is not null
-                    ? coloringType.GetColor(
-                    palette.SkinColor,
-                    palette.EyeColor,
-                    outMarkings)
-                    : random.Pick(new List<Color>
-                    {
-                        palette.HairColor,
-                        palette.EyeColor
-                    });
-
-                colors.Add(color);
-            }
-
-            outMarkings.Add(new Marking(protoToAdd, colors));
-        }
-        return outMarkings;
     }
 
     /// <summary>
@@ -258,10 +194,14 @@ public sealed partial class HumanoidCharacterAppearance
     /// <returns>The string ID of the chosen <see cref="MarkingPrototype"/>.</returns>
     private static string? PickWeightedMarkingId(IReadOnlyDictionary<string, MarkingPrototype> markings, IRobustRandom random)
     {
-        if (markings.Count == 0)
-            return null;
+        // Wormix-start: markings with zero weight are never picked
+        var weights = markings
+            .Where(m => m.Value.RandomWeight > 0f)
+            .ToDictionary(m => m.Key, m => m.Value.RandomWeight);
 
-        var weights = markings.ToDictionary(m => m.Key, m => m.Value.RandomWeight);
+        if (weights.Count == 0)
+            return null;
+        // Wormix-end
 
         return random.Pick(weights).Key;
     }

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Wormix-Edit-Start (ported from Goobstation for WinterDrobe)
+# Wormix-Edit-Start
 
 - type: entity
   parent: ClothingOuterStorageBase

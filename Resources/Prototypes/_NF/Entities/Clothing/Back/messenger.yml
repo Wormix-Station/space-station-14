@@ -1,6 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # BASE
-# Ported from Goob-station-Master: Prototypes\_NF\Entities\Clothing\Back\messenger.yml
 
 - type: entity
   parent: ClothingBackpackMessengerBase

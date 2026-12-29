@@ -1,0 +1,8 @@
+
+- type: marking
+  id: IPCsnoutysmile
+  bodyPart: Snout
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _WF/Mobs/Customization/wayfarer_ipc_screen.rsi
+    state: ipc_screen_snoutysmile

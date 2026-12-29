@@ -1,0 +1,10 @@
+
+- type: marking
+  id: ResomiLLegFeathersComplex
+  bodyPart: LFoot
+#  speciesRestriction: [Resomi]
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_leg_markings.rsi
+    state: l_foot_feathers_primary
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_leg_markings.rsi
+    state: l_foot_feathers_secondary

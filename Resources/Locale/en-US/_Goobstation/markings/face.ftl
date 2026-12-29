@@ -1,4 +1,3 @@
-﻿# Ported from Goob-station-Master (en-US\_Goobstation\markings\face.ftl)
 marking-FaceBindi = Bindi
 
 marking-FaceBindi-bindi = Bindi

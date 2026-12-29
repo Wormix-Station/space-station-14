@@ -1,0 +1,8 @@
+
+- type: marking
+  id: MarkingStandardChest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _FarHorizons/Mobs/Customization/ipc/standard/standard_main.rsi
+    state: torso_m

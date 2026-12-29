@@ -1,0 +1,96 @@
+
+- type: marking
+  id: SlimeEarsBunks
+  bodyPart: HeadTop
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/ears.rsi
+    state: bunks
+
+- type: marking
+  id: SlimeEarsCarblunkle
+  bodyPart: HeadTop
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/ears.rsi
+    state: carblunkle
+
+- type: marking
+  id: SlimeEarsHoppers
+  bodyPart: HeadTop
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/ears.rsi
+    state: hoppers
+
+- type: marking
+  id: SlimeEarsStalks
+  bodyPart: HeadTop
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/ears.rsi
+    state: stalks
+
+- type: marking
+  id: SlimeEarsStalksSmall
+  bodyPart: HeadTop
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/ears.rsi
+    state: stalks_small
+
+- type: marking
+  id: SlimeEarsThorns
+  bodyPart: HeadTop
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/ears.rsi
+    state: thorns
+
+- type: marking
+  id: SlimeTailGlassleaf
+  bodyPart: Tail
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/tail.rsi
+    state: glassleaf
+
+- type: marking
+  id: SlimeTailGummyCat
+  bodyPart: Tail
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/tail.rsi
+    state: gummy_cat
+
+- type: marking
+  id: SlimeTailHoppingSlime
+  bodyPart: Tail
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/tail.rsi
+    state: hopping_slime
+
+- type: marking
+  id: SlimeTailNudibranchi
+  bodyPart: Tail
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/tail.rsi
+    state: nudibranchi
+
+- type: marking
+  id: SlimeTailVulpish
+  bodyPart: Tail
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/tail.rsi
+    state: vulpish
+
+- type: marking
+  id: SlimeTailWaggableMassWag
+  bodyPart: Tail
+#  speciesRestriction: [SlimePerson]
+  sprites:
+  - sprite: _Afterlight/Mobs/Customization/SlimePerson/tail.rsi
+    state: waggable_mass_wagging

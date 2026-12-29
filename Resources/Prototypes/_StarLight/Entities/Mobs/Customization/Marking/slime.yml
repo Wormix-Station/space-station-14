@@ -1,0 +1,9 @@
+
+- type: marking
+  id: SlimeSnout
+  bodyPart: Snout
+#  speciesRestriction: [SlimePerson]
+  forcedColoring: true
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/SlimePerson/snout.rsi
+    state: snout

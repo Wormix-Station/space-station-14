@@ -1,0 +1,422 @@
+
+- type: marking
+  id: WFMeridianMarkingAnkletLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: anklet_l_leg
+
+- type: marking
+  id: WFMeridianMarkingBandsAndStripesAltLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: bands_and_stripes_alt_l_leg
+
+- type: marking
+  id: WFMeridianMarkingBandsAndStripesLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: bands_and_stripes_l_leg
+
+- type: marking
+  id: WFMeridianMarkingBeeLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Chitinid]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: bee_l_leg
+
+- type: marking
+  id: WFMeridianMarkingBovineLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Tajaran, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: bovine_l_leg
+
+- type: marking
+  id: WFMeridianMarkingBurntOffGrayscaleLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Dwarf, Human, Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: burnt_off_grayscale_l_leg
+
+- type: marking
+  id: WFMeridianMarkingChitinLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Arachnid, Chitinid]
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: chitin_l_leg
+
+- type: marking
+  id: WFMeridianMarkingColorBandsLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Reptilian, Tajaran]
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: color_bands_l_leg
+
+- type: marking
+  id: WFMeridianMarkingDalmatianLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: dalmatian_l_leg
+
+- type: marking
+  id: WFMeridianMarkingFennecLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: fennec_l_leg
+
+- type: marking
+  id: WFMeridianMarkingFoxLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: fox_l_leg
+
+- type: marking
+  id: WFMeridianMarkingGothicGrayscaleLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Dwarf, Human, Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: gothic_grayscale_l_leg
+
+- type: marking
+  id: WFMeridianMarkingGuilmonMarkLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Hydrakin, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: guilmon_mark_l_leg
+
+- type: marking
+  id: WFMeridianMarkingHuskyLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: husky_l_leg
+
+- type: marking
+  id: WFMeridianMarkingHyenaLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: hyena_l_leg
+
+- type: marking
+  id: WFMeridianMarkingLegBandLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Rodentia, Tajaran, Vulpkanin]
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: leg_band_l_leg
+
+- type: marking
+  id: WFMeridianMarkingLoversGrayscaleLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Rodentia, Tajaran, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: lovers_grayscale_l_leg
+
+- type: marking
+  id: WFMeridianMarkingPantherLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Felinid, Tajaran]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: panther_l_leg
+
+- type: marking
+  id: WFMeridianMarkingRaccoonLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: raccoon_l_leg
+
+- type: marking
+  id: WFMeridianMarkingRaggedGrayscaleLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Rodentia, Vulpkanin, Yowie]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: ragged_grayscale_l_leg
+
+- type: marking
+  id: WFMeridianMarkingRatSpotLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: rat_spot_l_leg
+
+- type: marking
+  id: WFMeridianMarkingRedPandaLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Rodentia]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: red_panda_l_leg
+
+- type: marking
+  id: WFMeridianMarkingReddishGrayscaleLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Rodentia, Tajaran, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: reddish_grayscale_l_leg
+
+- type: marking
+  id: WFMeridianMarkingSabresuneLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: sabresune_l_leg
+
+- type: marking
+  id: WFMeridianMarkingShepherdLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: shepherd_l_leg
+
+- type: marking
+  id: WFMeridianMarkingSkunkLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Rodentia, Shadowkin, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: skunk_l_leg
+
+- type: marking
+  id: WFMeridianMarkingSplotchesLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Rodentia, Tajaran, Vulpkanin]
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: splotches_l_leg
+
+- type: marking
+  id: WFMeridianMarkingTattooInfinityLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#112222"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: tattoo_infinity_l_leg
+
+- type: marking
+  id: WFMeridianMarkingTattooTigerLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#112222"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: tattoo_tiger_l_leg
+
+- type: marking
+  id: WFMeridianMarkingUpperLimbLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: upper_limb_l_leg
+
+- type: marking
+  id: WFMeridianMarkingWhiteflyGrayscaleLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Chitinid, Moth]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: whitefly_grayscale_l_leg
+
+- type: marking
+  id: WFMeridianMarkingWolfSpotLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/body_legs.rsi
+    state: wolf_spot_l_leg

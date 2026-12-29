@@ -1,4 +1,3 @@
-﻿# Ported from Goob-station-Master (ru-RU\_EinsteinEngines\markings\goblin_markings.ftl)
 marking-GoblinTusksSmall = РњР°Р»РµРЅСЊРєРёРµ РєР»С‹РєРё
 
 marking-GoblinTusksSmall-goblin_tusks_small = РћСЃРЅРѕРІРЅРѕР№

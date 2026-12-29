@@ -1,0 +1,28 @@
+
+- type: marking
+  id: TailAussieShep
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _WF/Mobs/Customization/tail_australianshepherd.rsi
+    state: m_tail_australianshepherd_BEHIND_primary
+  - sprite: _WF/Mobs/Customization/tail_australianshepherd.rsi
+    state: m_tail_australianshepherd_BEHIND_secondary
+  - sprite: _WF/Mobs/Customization/tail_australianshepherd.rsi
+    state: m_tail_australianshepherd_FRONT_primary
+  - sprite: _WF/Mobs/Customization/tail_australianshepherd.rsi
+    state: m_tail_australianshepherd_FRONT_secondary
+
+- type: marking
+  id: TailAussieShepWag
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _WF/Mobs/Customization/tail_australianshepherd.rsi
+    state: m_waggingtail_australianshepherd_BEHIND_primary
+  - sprite: _WF/Mobs/Customization/tail_australianshepherd.rsi
+    state: m_waggingtail_australianshepherd_BEHIND_secondary
+  - sprite: _WF/Mobs/Customization/tail_australianshepherd.rsi
+    state: m_waggingtail_australianshepherd_FRONT_primary
+  - sprite: _WF/Mobs/Customization/tail_australianshepherd.rsi
+    state: m_waggingtail_australianshepherd_FRONT_secondary

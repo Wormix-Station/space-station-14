@@ -1,0 +1,40 @@
+
+- type: marking
+  id: synthliz_barless_basic
+  bodyPart: Snout
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _WF/Mobs/Customization/synthliz.rsi
+    state: m_snout_synthliz_barless_basic
+
+- type: marking
+  id: synthliz_basic
+  bodyPart: Snout
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _WF/Mobs/Customization/synthliz.rsi
+    state: m_snout_synthliz_basic
+
+- type: marking
+  id: synthliz_long
+  bodyPart: Snout
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _WF/Mobs/Customization/synthliz.rsi
+    state: m_snout_synthliz_long
+
+- type: marking
+  id: synthliz_thick
+  bodyPart: Snout
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _WF/Mobs/Customization/synthliz.rsi
+    state: m_snout_synthliz_thick
+
+- type: marking
+  id: synthliz_thicklong
+  bodyPart: Snout
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _WF/Mobs/Customization/synthliz.rsi
+    state: m_snout_synthliz_thicklong

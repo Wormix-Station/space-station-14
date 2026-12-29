@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: marking
+  id: WingsRobotic
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+    - sprite: _SimpleStation/Mobs/Customization/wings96x34.rsi
+      state: robotic_base # Goobstation: Split coloring options on ipc wings
+    - sprite: _SimpleStation/Mobs/Customization/wings96x34.rsi # Goobstation: Split coloring options on ipc wings
+      state: robotic_light # Goobstation: Split coloring options on ipc wings

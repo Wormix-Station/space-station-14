@@ -1,4 +1,3 @@
-﻿# Ported from Goob-station-Master (ru-RU\_ADT\markings\ipc.ftl)
 marking-ADTIPCScreenPoxui = РџР»РµРІР°С‚СЊ
 
 marking-ADTIPCScreenAbsolutepoxui = РђР±СЃРѕР»СЋС‚РЅРѕ РїР»РµРІР°С‚СЊ

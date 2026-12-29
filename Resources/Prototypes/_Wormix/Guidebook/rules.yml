@@ -1,0 +1,64 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Wormix
+- type: guideEntry
+  id: WormixRuleset
+  name: guide-entry-server-rules
+  ruleEntry: true
+  priority: 10
+  text: "/ServerInfo/Guidebook/_Wormix/ServerRules/Ruleset.xml"
+  children:
+    - WormixOffer
+    - WormixRule0
+    - WormixRule1
+    - WormixRule2
+    - WormixRule3
+    - WormixRule4
+
+- type: guideEntry
+  id: WormixOffer
+  name: guide-entry-server-rules-rule-offer
+  ruleEntry: true
+  priority: 10
+  text: "/ServerInfo/Guidebook/_Wormix/ServerRules/Offer.xml"
+
+- type: guideEntry
+  id: WormixRule0
+  name: guide-entry-server-rules-rule-0
+  ruleEntry: true
+  priority: 10
+  text: "/ServerInfo/Guidebook/_Wormix/ServerRules/Rule0.xml"
+
+- type: guideEntry
+  id: WormixRule1
+  name: guide-entry-server-rules-rule-1
+  ruleEntry: true
+  priority: 10
+  text: "/ServerInfo/Guidebook/_Wormix/ServerRules/Rule1.xml"
+
+- type: guideEntry
+  id: WormixRule2
+  name: guide-entry-server-rules-rule-2
+  ruleEntry: true
+  priority: 10
+  text: "/ServerInfo/Guidebook/_Wormix/ServerRules/Rule2.xml"
+
+- type: guideEntry
+  id: WormixRule3
+  name: guide-entry-server-rules-rule-3
+  ruleEntry: true
+  priority: 10
+  text: "/ServerInfo/Guidebook/_Wormix/ServerRules/Rule3.xml"
+
+- type: guideEntry
+  id: WormixRule4
+  name: guide-entry-server-rules-rule-4
+  ruleEntry: true
+  priority: 10
+  text: "/ServerInfo/Guidebook/_Wormix/ServerRules/Rule4.xml"
+
+- type: guideEntry
+  id: WormixRule5
+  name: guide-entry-server-rules-rule-5
+  ruleEntry: true
+  priority: 10
+  text: "/ServerInfo/Guidebook/_Wormix/ServerRules/Rule5.xml"

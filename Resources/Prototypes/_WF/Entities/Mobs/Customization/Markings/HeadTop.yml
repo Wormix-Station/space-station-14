@@ -1,0 +1,1100 @@
+
+- type: marking
+  id: LizardFinTop
+  bodyPart: HeadTop
+#  speciesRestriction: [Reptilian]
+  sprites:
+  - sprite: Floof/Mobs/Customization/Reptilian/fin.rsi
+    state: primary
+  - sprite: Floof/Mobs/Customization/Reptilian/fin.rsi
+    state: secondary
+
+- type: marking
+  id: WFMeridianAntennaeDipped
+  bodyPart: HeadTop
+#  speciesRestriction: [Chitinid, Moth]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/antennae.rsi
+    state: dipped
+  - sprite: _WF/MeridianMarkings/antennae.rsi
+    state: dipped_BEHIND
+
+- type: marking
+  id: WFMeridianEarsAcradorLongAlt1
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Reptilian]
+  coloring:
+    layers:
+      acrador_long_alt_1_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+      acrador_long_alt_1_tertiary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: acrador_long_alt_1_primary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: acrador_long_alt_1_secondary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: acrador_long_alt_1_tertiary
+
+- type: marking
+  id: WFMeridianEarsAcradorShortAlt1
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Reptilian]
+  coloring:
+    layers:
+      acrador_short_alt_1_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+      acrador_short_alt_1_tertiary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: acrador_short_alt_1_primary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: acrador_short_alt_1_secondary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: acrador_short_alt_1_tertiary
+
+- type: marking
+  id: WFMeridianEarsBasicAntenna
+  bodyPart: HeadTop
+#  speciesRestriction: [Chitinid, Moth]
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: basic_antenna
+
+- type: marking
+  id: WFMeridianEarsBigWolf
+  bodyPart: HeadTop
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    layers:
+      big_wolf_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: big_wolf_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: big_wolf_secondary
+
+- type: marking
+  id: WFMeridianEarsBigWolfALT
+  bodyPart: HeadTop
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: big_wolf_alt_inner
+
+- type: marking
+  id: WFMeridianEarsCatBigColorableInner
+  bodyPart: HeadTop
+#  speciesRestriction: [Felinid, Human, Shadowkin, Tajaran]
+  coloring:
+    layers:
+      cat_big_colorable_inner_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_big_colorable_inner_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_big_colorable_inner_secondary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_big_colorable_inner_primary_BEHIND
+
+- type: marking
+  id: WFMeridianEarsCatFoldColorableInner
+  bodyPart: HeadTop
+#  speciesRestriction: [Felinid, Human, Shadowkin, Tajaran]
+  coloring:
+    layers:
+      cat_fold_colorable_inner_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_fold_colorable_inner_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_fold_colorable_inner_secondary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_fold_colorable_inner_primary_BEHIND
+
+- type: marking
+  id: WFMeridianEarsCatLynxColorableInner
+  bodyPart: HeadTop
+#  speciesRestriction: [Felinid, Human, Shadowkin, Tajaran]
+  coloring:
+    layers:
+      cat_lynx_colorable_inner_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_lynx_colorable_inner_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_lynx_colorable_inner_secondary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_lynx_colorable_inner_primary_BEHIND
+
+- type: marking
+  id: WFMeridianEarsCatMiqoteColorableInner
+  bodyPart: HeadTop
+#  speciesRestriction: [Felinid, Human, Shadowkin, Tajaran]
+  coloring:
+    layers:
+      cat_miqo_te_colorable_inner_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_miqo_te_colorable_inner_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_miqo_te_colorable_inner_secondary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_miqo_te_colorable_inner_primary_BEHIND
+
+- type: marking
+  id: WFMeridianEarsCatRoundColorableInner
+  bodyPart: HeadTop
+#  speciesRestriction: [Felinid, Human, Shadowkin, Tajaran]
+  coloring:
+    layers:
+      cat_round_colorable_inner_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_round_colorable_inner_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_round_colorable_inner_secondary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: cat_round_colorable_inner_primary_BEHIND
+
+- type: marking
+  id: WFMeridianEarsCurvedRabbitEarsLarge
+  bodyPart: HeadTop
+#  speciesRestriction: [Rodentia]
+  coloring:
+    layers:
+      curved_rabbit_ears_large_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+      curved_rabbit_ears_large_tertiary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: curved_rabbit_ears_large_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: curved_rabbit_ears_large_secondary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: curved_rabbit_ears_large_tertiary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: curved_rabbit_ears_large_primary_BEHIND
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: curved_rabbit_ears_large_secondary_BEHIND
+
+- type: marking
+  id: WFMeridianEarsEyeAntenna
+  bodyPart: HeadTop
+#  speciesRestriction: [Chitinid]
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: eye_antenna
+
+- type: marking
+  id: WFMeridianEarsFennecLarge
+  bodyPart: HeadTop
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    layers:
+      fennec_large_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: fennec_large_primary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: fennec_large_secondary
+
+- type: marking
+  id: WFMeridianEarsFennecLargeFlatSharp
+  bodyPart: HeadTop
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    layers:
+      fennec_large_flat_sharp_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: fennec_large_flat_sharp_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: fennec_large_flat_sharp_secondary
+
+- type: marking
+  id: WFMeridianEarsFloppedRabbitEarsLarge
+  bodyPart: HeadTop
+#  speciesRestriction: [Rodentia]
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: flopped_rabbit_ears_large_primary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: flopped_rabbit_ears_large_primary_BEHIND
+
+- type: marking
+  id: WFMeridianEarsFloppy
+  bodyPart: HeadTop
+#  speciesRestriction: [Rodentia, Vulpkanin]
+  coloring:
+    layers:
+      floppy_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+      floppy_tertiary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: floppy_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: floppy_secondary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: floppy_tertiary
+
+- type: marking
+  id: WFMeridianEarsFourEars1
+  bodyPart: HeadTop
+#  speciesRestriction: [Arachnid, Chitinid]
+  coloring:
+    layers:
+      four_ears_1_tertiary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: four_ears_1_primary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: four_ears_1_tertiary
+
+- type: marking
+  id: WFMeridianEarsFourEars3
+  bodyPart: HeadTop
+#  speciesRestriction: [Arachnid, Chitinid]
+  coloring:
+    layers:
+      four_ears_3_tertiary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: four_ears_3_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: four_ears_3_tertiary
+
+- type: marking
+  id: WFMeridianEarsGeniculateAntenna
+  bodyPart: HeadTop
+#  speciesRestriction: [Chitinid]
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: geniculate_antenna
+
+- type: marking
+  id: WFMeridianEarsJackal
+  bodyPart: HeadTop
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    layers:
+      jackal_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: jackal_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: jackal_secondary
+
+- type: marking
+  id: WFMeridianEarsMediumSetaceousAntenna
+  bodyPart: HeadTop
+#  speciesRestriction: [Chitinid, Moth]
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: medium_setaceous_antenna
+
+- type: marking
+  id: WFMeridianEarsRabbitLarge
+  bodyPart: HeadTop
+#  speciesRestriction: [Rodentia]
+  coloring:
+    layers:
+      rabbit_large_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+      rabbit_large_tertiary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: rabbit_large_primary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: rabbit_large_secondary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: rabbit_large_tertiary
+
+- type: marking
+  id: WFMeridianEarsRamatan
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    layers:
+      ramatan_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_secondary
+
+- type: marking
+  id: WFMeridianEarsRamatanDroopy
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    layers:
+      ramatan_droopy_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_droopy_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_droopy_secondary
+
+- type: marking
+  id: WFMeridianEarsRamatanFluffy
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    layers:
+      ramatan_fluffy_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_fluffy_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_fluffy_secondary
+
+- type: marking
+  id: WFMeridianEarsRamatanLongFlop
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    layers:
+      ramatan_long_flop_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_long_flop_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_long_flop_secondary
+
+- type: marking
+  id: WFMeridianEarsRamatanSharp
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    layers:
+      ramatan_sharp_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_sharp_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_sharp_secondary
+
+- type: marking
+  id: WFMeridianEarsRamatanShort
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_short_primary
+
+- type: marking
+  id: WFMeridianEarsRamatanTall
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    layers:
+      ramatan_tall_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_tall_primary
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: ramatan_tall_secondary
+
+- type: marking
+  id: WFMeridianEarsRoyalAntenna
+  bodyPart: HeadTop
+#  speciesRestriction: [Chitinid, Moth]
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: royal_antenna
+
+- type: marking
+  id: WFMeridianEarsSandfoxLarge
+  bodyPart: HeadTop
+#  speciesRestriction: [Vulpkanin]
+  coloring:
+    layers:
+      sandfox_large_secondary:
+        type:
+          !type:SimpleColoring
+            color: "#FFFFFF"
+      sandfox_large_tertiary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: sandfox_large_primary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: sandfox_large_secondary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: sandfox_large_tertiary
+
+- type: marking
+  id: WFMeridianEarsSetaceousAntenna
+  bodyPart: HeadTop
+#  speciesRestriction: [Chitinid, Ipc, Moth, Synth]
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: setaceous_antenna
+
+- type: marking
+  id: WFMeridianEarsStraightAntenna
+  bodyPart: HeadTop
+#  speciesRestriction: [Chitinid, Ipc, Moth, Synth]
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears.rsi
+    state: straight_antenna
+
+- type: marking
+  id: WFMeridianEarsTallTippedEars
+  bodyPart: HeadTop
+#  speciesRestriction: [Rodentia, Tajaran, Vulpkanin]
+  coloring:
+    layers:
+      tall_tipped_ears_secondary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+      tall_tipped_ears_tertiary:
+        type:
+          !type:CategoryColoring
+            category: Hair
+        fallbackTypes:
+          - !type:SkinColoring
+  sprites:
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: tall_tipped_ears_primary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: tall_tipped_ears_secondary
+  - sprite: _WF/MeridianMarkings/ears_32x48.rsi
+    state: tall_tipped_ears_tertiary
+
+- type: marking
+  id: WFMeridianHeadDoubleHalo
+  bodyPart: HeadTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Ipc, Oni]
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories_32x48.rsi
+    state: double_halo
+  - sprite: _WF/MeridianMarkings/accessories_32x48.rsi
+    state: double_halo_BEHIND
+
+- type: marking
+  id: WFMeridianHeadHalo
+  bodyPart: HeadTop
+#  speciesRestriction: [Dwarf, Felinid, Human, Ipc, Oni]
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories_32x48.rsi
+    state: halo
+  - sprite: _WF/MeridianMarkings/accessories_32x48.rsi
+    state: halo_BEHIND
+
+- type: marking
+  id: WFMeridianHornsAntlers
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: antlers
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: antlers_BEHIND
+
+- type: marking
+  id: WFMeridianHornsAntlersPalmated
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: antlers_palmated
+
+- type: marking
+  id: WFMeridianHornsBroadCurls
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: broad_curls
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: broad_curls_BEHIND
+
+- type: marking
+  id: WFMeridianHornsBroken
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: broken
+
+- type: marking
+  id: WFMeridianHornsBrokenLeft
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: broken_left
+
+- type: marking
+  id: WFMeridianHornsBrokenRight
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: broken_right
+
+- type: marking
+  id: WFMeridianHornsCrippledBull
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: crippled_bull
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: crippled_bull_BEHIND
+
+- type: marking
+  id: WFMeridianHornsCurly
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: curly
+
+- type: marking
+  id: WFMeridianHornsDragon
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: dragon
+
+- type: marking
+  id: WFMeridianHornsDrake
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: drake
+
+- type: marking
+  id: WFMeridianHornsHighRiseHorns
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: high_rise_horns
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: high_rise_horns_BEHIND
+
+- type: marking
+  id: WFMeridianHornsHopefulHorns
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: hopeful_horns
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: hopeful_horns_BEHIND
+
+- type: marking
+  id: WFMeridianHornsImpala
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: impala
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: impala_BEHIND
+
+- type: marking
+  id: WFMeridianHornsImpalaBig
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: impala_big
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: impala_big_BEHIND
+
+- type: marking
+  id: WFMeridianHornsKnight
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: knight
+
+- type: marking
+  id: WFMeridianHornsLifted
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: lifted
+
+- type: marking
+  id: WFMeridianHornsOni
+  bodyPart: HeadTop
+#  speciesRestriction: [Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: oni
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: oni_BEHIND
+
+- type: marking
+  id: WFMeridianHornsOniLarge
+  bodyPart: HeadTop
+#  speciesRestriction: [Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: oni_large
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: oni_large_BEHIND
+
+- type: marking
+  id: WFMeridianHornsPaintedPoints
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: painted_points
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: painted_points_BEHIND
+
+- type: marking
+  id: WFMeridianHornsSideSweptBack
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: side_swept_back
+
+- type: marking
+  id: WFMeridianHornsTicketRack
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: ticket_rack
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: ticket_rack_BEHIND
+
+- type: marking
+  id: WFMeridianHornsUni
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: uni
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: uni_BEHIND
+
+- type: marking
+  id: WFMeridianHornsUpwards
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns.rsi
+    state: upwards
+
+- type: marking
+  id: WFMeridianHornsWhosHorns
+  bodyPart: HeadTop
+#  speciesRestriction: [Hydrakin, Oni, Reptilian]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#555555"
+  sprites:
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: who_s_horns
+  - sprite: _WF/MeridianMarkings/horns_32x48.rsi
+    state: who_s_horns_BEHIND
+
+- type: marking
+  id: WFMeridianPodHairCabbage
+  bodyPart: HeadTop
+#  speciesRestriction: [Diona]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories.rsi
+    state: cabbage
+
+- type: marking
+  id: WFMeridianPodHairFig
+  bodyPart: HeadTop
+#  speciesRestriction: [Diona]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories.rsi
+    state: fig
+
+- type: marking
+  id: WFMeridianPodHairHibiscus
+  bodyPart: HeadTop
+#  speciesRestriction: [Diona]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories.rsi
+    state: hibiscus
+
+- type: marking
+  id: WFMeridianPodHairIvy
+  bodyPart: HeadTop
+#  speciesRestriction: [Diona]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories.rsi
+    state: ivy
+
+- type: marking
+  id: WFMeridianPodHairOrchid
+  bodyPart: HeadTop
+#  speciesRestriction: [Diona]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories.rsi
+    state: orchid
+
+- type: marking
+  id: WFMeridianPodHairPrayer
+  bodyPart: HeadTop
+#  speciesRestriction: [Diona]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories.rsi
+    state: prayer
+
+- type: marking
+  id: WFMeridianPodHairRose
+  bodyPart: HeadTop
+#  speciesRestriction: [Diona]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories.rsi
+    state: rose
+
+- type: marking
+  id: WFMeridianPodHairShrub
+  bodyPart: HeadTop
+#  speciesRestriction: [Diona]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories.rsi
+    state: shrub
+
+- type: marking
+  id: WFMeridianPodHairSpinach
+  bodyPart: HeadTop
+#  speciesRestriction: [Diona]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories.rsi
+    state: spinach
+
+- type: marking
+  id: WFMeridianPodHairVine
+  bodyPart: HeadTop
+#  speciesRestriction: [Diona]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _WF/MeridianMarkings/accessories.rsi
+    state: vine

@@ -1,0 +1,204 @@
+
+- type: marking
+  id: ResomiGauzeBlindfold
+  bodyPart: Eyes
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_blindfold_resomi
+
+- type: marking
+  id: ResomiGauzeBoxerwrapLeft
+  bodyPart: LHand
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_boxerwrap_l_resomi
+
+- type: marking
+  id: ResomiGauzeBoxerwrapRight
+  bodyPart: RHand
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_boxerwrap_r_resomi
+
+- type: marking
+  id: ResomiGauzeFootLeft
+  bodyPart: LFoot
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_lowerleg_l_resomi
+
+- type: marking
+  id: ResomiGauzeFootRight
+  bodyPart: RFoot
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_lowerleg_r_resomi
+
+- type: marking
+  id: ResomiGauzeHead
+  bodyPart: Head
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_head_resomi
+
+- type: marking
+  id: ResomiGauzeLeftArm
+  bodyPart: LArm
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_leftarm_resomi
+
+- type: marking
+  id: ResomiGauzeLegLeft
+  bodyPart: LLeg
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_upperleg_l_resomi
+
+- type: marking
+  id: ResomiGauzeLegRight
+  bodyPart: RLeg
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_upperleg_r_resomi
+
+- type: marking
+  id: ResomiGauzeRightArm
+  bodyPart: RArm
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_rightarm_resomi
+
+- type: marking
+  id: ResomiGauzeShoulderLeft
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_shoulder_l_resomi
+
+- type: marking
+  id: ResomiGauzeShoulderRight
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_shoulder_r_resomi
+
+- type: marking
+  id: ResomiGauzeStomach
+  bodyPart: Chest
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_abdomen_resomi
+
+- type: marking
+  id: ResomiLeftEyePad
+  bodyPart: Eyes
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_lefteye_1_resomi
+
+- type: marking
+  id: ResomiLeftEyePatch
+  bodyPart: Eyes
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_lefteye_2_resomi
+
+- type: marking
+  id: ResomiRightEyePad
+  bodyPart: Eyes
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_righteye_1_resomi
+
+- type: marking
+  id: ResomiRightEyePatch
+  bodyPart: Eyes
+#  speciesRestriction: [Resomi]
+  coloring:
+    default:
+      type: null
+      fallbackColor: "#FFFFFF"
+  sprites:
+  - sprite: _StarLight/Mobs/Customization/Resomi/resomi_gauze.rsi
+    state: gauze_righteye_2_resomi

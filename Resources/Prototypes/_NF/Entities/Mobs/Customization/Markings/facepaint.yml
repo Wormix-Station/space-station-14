@@ -1,0 +1,436 @@
+
+- type: marking
+  id: FacepaintClown
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_clown
+
+- type: marking
+  id: FacepaintClownMinimal
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_clown_minimal
+
+- type: marking
+  id: FacepaintClownMinimalReptilian
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/reptilian.rsi
+    state: facepaint_clown_minimal
+
+- type: marking
+  id: FacepaintClownMinimalVulpkanin
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/vulpkanin.rsi
+    state: facepaint_clown_minimal
+
+- type: marking
+  id: FacepaintClownReptilian
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/reptilian.rsi
+    state: facepaint_clown
+
+- type: marking
+  id: FacepaintClownSad
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_clown_sad
+
+- type: marking
+  id: FacepaintClownSadReptilian
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/reptilian.rsi
+    state: facepaint_clown_sad
+
+- type: marking
+  id: FacepaintClownSadVulpkanin
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/vulpkanin.rsi
+    state: facepaint_clown_sad
+
+- type: marking
+  id: FacepaintClownSerious
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_clown_serious
+
+- type: marking
+  id: FacepaintClownSeriousReptilian
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian, Vulpkanin]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/reptilian.rsi
+    state: facepaint_clown_serious
+
+- type: marking
+  id: FacepaintClownSmug
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_clown_smug
+
+- type: marking
+  id: FacepaintClownSmugReptilian
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/reptilian.rsi
+    state: facepaint_clown_smug
+
+- type: marking
+  id: FacepaintClownSmugVulpkanin
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/vulpkanin.rsi
+    state: facepaint_clown_smug
+
+- type: marking
+  id: FacepaintClownVulpkanin
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/vulpkanin.rsi
+    state: facepaint_clown
+
+- type: marking
+  id: FacepaintEyebrowsHead
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/shared.rsi
+    state: facepaint_eyebrows
+
+- type: marking
+  id: FacepaintLipstickSnout
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian, Vulpkanin]
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/shared.rsi
+    state: facepaint_lipstick_snout
+
+- type: marking
+  id: FacepaintMime
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_mime
+
+- type: marking
+  id: FacepaintMimeBlush
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_mime_blush
+
+- type: marking
+  id: FacepaintMimeBlushReptilian
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/reptilian.rsi
+    state: facepaint_mime_blush
+
+- type: marking
+  id: FacepaintMimeOdd
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_mime_odd
+
+- type: marking
+  id: FacepaintMimeOddReptilian
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/reptilian.rsi
+    state: facepaint_mime_odd
+
+- type: marking
+  id: FacepaintMimeOddVulpkanin
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/vulpkanin.rsi
+    state: facepaint_mime_odd
+
+- type: marking
+  id: FacepaintMimeReptilian
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/reptilian.rsi
+    state: facepaint_mime
+
+- type: marking
+  id: FacepaintMimeSad
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_mime_sad
+
+- type: marking
+  id: FacepaintMimeSadReptilian
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/reptilian.rsi
+    state: facepaint_mime_sad
+
+- type: marking
+  id: FacepaintMimeSadVulpkanin
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/vulpkanin.rsi
+    state: facepaint_mime_sad
+
+- type: marking
+  id: FacepaintMimeSerious
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_mime_serious
+
+- type: marking
+  id: FacepaintMimeSeriousVulpkanin
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/vulpkanin.rsi
+    state: facepaint_mime_serious
+
+- type: marking
+  id: FacepaintMimeVulpkanin
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/vulpkanin.rsi
+    state: facepaint_mime
+
+- type: marking
+  id: FacepaintWhite
+  bodyPart: Head
+#  speciesRestriction: [Dwarf, Felinid, Human, Oni]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/human.rsi
+    state: facepaint_white
+
+- type: marking
+  id: FacepaintWhiteReptilian
+  bodyPart: Snout
+#  speciesRestriction: [Reptilian]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/reptilian.rsi
+    state: facepaint_white
+
+- type: marking
+  id: FacepaintWhiteVulpkanin
+  bodyPart: Snout
+#  speciesRestriction: [Vulpkanin]
+  forcedColoring: true
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _NF/Mobs/Customization/facepaints/vulpkanin.rsi
+    state: facepaint_white

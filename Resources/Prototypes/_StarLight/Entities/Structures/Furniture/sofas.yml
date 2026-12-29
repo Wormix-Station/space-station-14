@@ -10,7 +10,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/diner_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/diner_end_left.rsi
     state: base
   - type: Physics
     bodyType: Static
@@ -28,7 +28,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/diner_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/diner_end_right.rsi
     state: base
   - type: Physics
     bodyType: Static
@@ -46,7 +46,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/diner_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/diner_middle.rsi
     state: base
   - type: Physics
     bodyType: Static
@@ -65,7 +65,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/fancy_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/fancy_end_left.rsi
     state: base
   - type: Physics
     bodyType: Static
@@ -83,7 +83,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/fancy_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/fancy_end_right.rsi
     state: base
   - type: Physics
     bodyType: Static
@@ -101,7 +101,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/fancy_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/fancy_middle.rsi
     state: base
   - type: Physics
     bodyType: Static
@@ -120,7 +120,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_corner.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -140,7 +140,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_left.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -160,7 +160,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_right.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -180,7 +180,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_middle.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -201,7 +201,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_corner.rsi
     layers:
     - state: base
       color: "#ebebeb"
@@ -221,7 +221,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_left.rsi
     layers:
     - state: base
       color: "#ebebeb"
@@ -241,7 +241,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_right.rsi
     layers:
     - state: base
       color: "#ebebeb"
@@ -261,7 +261,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_middle.rsi
     layers:
     - state: base
       color: "#ebebeb"
@@ -282,7 +282,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_corner.rsi
     layers:
     - state: base
       color: "#334e6d"
@@ -302,7 +302,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_left.rsi
     layers:
     - state: base
       color: "#334e6d"
@@ -322,7 +322,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_right.rsi
     layers:
     - state: base
       color: "#334e6d"
@@ -342,7 +342,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_middle.rsi
     layers:
     - state: base
       color: "#334e6d"
@@ -363,7 +363,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_corner.rsi
     layers:
     - state: base
       color: "#8c4141"
@@ -383,7 +383,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_left.rsi
     layers:
     - state: base
       color: "#8c4141"
@@ -403,7 +403,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_right.rsi
     layers:
     - state: base
       color: "#8c4141"
@@ -423,7 +423,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_middle.rsi
     layers:
     - state: base
       color: "#8c4141"
@@ -444,7 +444,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_corner.rsi
     layers:
     - state: base
       color: "#3c9950"
@@ -464,7 +464,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_left.rsi
     layers:
     - state: base
       color: "#3c9950"
@@ -484,7 +484,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_right.rsi
     layers:
     - state: base
       color: "#3c9950"
@@ -504,7 +504,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_middle.rsi
     layers:
     - state: base
       color: "#3c9950"
@@ -525,7 +525,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_corner.rsi
     layers:
     - state: base
       color: "#6e594f"
@@ -545,7 +545,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_left.rsi
     layers:
     - state: base
       color: "#6e594f"
@@ -565,7 +565,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_end_right.rsi
     layers:
     - state: base
       color: "#6e594f"
@@ -585,7 +585,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Sofas/sofa_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Sofas/sofa_middle.rsi
     layers:
     - state: base
       color: "#6e594f"

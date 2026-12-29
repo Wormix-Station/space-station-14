@@ -1,0 +1,144 @@
+
+- type: marking
+  id: CoyoteTailDatashark
+  bodyPart: Tail
+#  speciesRestriction: [Feroxi]
+  sprites:
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_datashark_BEHIND_A
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_datashark_BEHIND_C
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_datashark_FRONT_A
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_datashark_FRONT_C
+
+- type: marking
+  id: CoyoteTailDownhusky
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_downhusky_BEHIND_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_downhusky_BEHIND_C
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_downhusky_FRONT_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_downhusky_FRONT_C
+
+- type: marking
+  id: CoyoteTailEasternd
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_easternd_BEHIND_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_easternd_BEHIND_C
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_easternd_FRONT_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_easternd_FRONT_C
+
+- type: marking
+  id: CoyoteTailPorkupine
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_porkupine_BEHIND_A
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_porkupine_BEHIND_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_porkupine_BEHIND_C
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_porkupine_FRONT_A
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_porkupine_FRONT_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_porkupine_FRONT_C
+
+- type: marking
+  id: CoyoteTailSam
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_sam_BEHIND_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_sam_BEHIND_C
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_sam_FRONT_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tail_sam_FRONT_C
+
+- type: marking
+  id: CoyoteTailwagDatashark
+  bodyPart: Tail
+#  speciesRestriction: [Feroxi]
+  sprites:
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_datashark_BEHIND_A
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_datashark_BEHIND_C
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_datashark_FRONT_A
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_datashark_FRONT_C
+
+- type: marking
+  id: CoyoteTailwagDownhusky
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_downhusky_BEHIND_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_downhusky_BEHIND_C
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_downhusky_FRONT_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_downhusky_FRONT_C
+
+- type: marking
+  id: CoyoteTailwagEasternd
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_easternd_BEHIND_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_easternd_BEHIND_C
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_easternd_FRONT_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_easternd_FRONT_C
+
+- type: marking
+  id: CoyoteTailwagSam
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_sam_BEHIND_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_sam_BEHIND_C
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_sam_FRONT_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_sam_FRONT_C
+
+- type: marking
+  id: CoyoteTailwagWah
+  bodyPart: Tail
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_wah_BEHIND_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_wah_BEHIND_C
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_wah_FRONT_B
+  - sprite: _CS/cb_tails_batch_a.rsi
+    state: m_tailwag_wah_FRONT_C

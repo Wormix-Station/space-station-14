@@ -1,0 +1,8 @@
+
+- type: marking
+  id: VulpEarSpaniel
+  bodyPart: HeadTop
+#  speciesRestriction: [Vulpkanin]
+  sprites:
+  - sprite: _HL/Mobs/Customization/Vulpkanin/ear_markings.rsi
+    state: spaniel

@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
+using Content.Server._Wormix.StationEvents; // Wormix
 using Content.Server.GameTicking;
 using Content.Server.RoundEnd;
 using Content.Server.StationEvents.Components;
@@ -23,6 +24,7 @@ public sealed partial class EventManagerSystem : EntitySystem
     [Dependency] private EntityTableSystem _entityTable = default!;
     [Dependency] private ServerGameTicker _gameTicker = default!;
     [Dependency] private RoundEndSystem _roundEnd = default!;
+    [Dependency] private StationEventMapFilterSystem _mapFilter = default!; // Wormix
 
     public bool EventsEnabled { get; private set; }
     private void SetEnabled(bool value) => EventsEnabled = value;
@@ -304,6 +306,11 @@ public sealed partial class EventManagerSystem : EntitySystem
 
         if (_gameTicker.IsIgnored(prototype))
             return false;
+
+        // Wormix-start: map filter
+        if (!_mapFilter.CanRun(prototype))
+            return false;
+        // Wormix-end
 
         // Slightly slower if we don't care about MaxOccurrences, but that's not a huge issue in the context of the event scheduler.
         var count = 0;

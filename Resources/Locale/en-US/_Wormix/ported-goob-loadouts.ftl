@@ -1,5 +1,4 @@
-﻿# SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork: loadout group names
+# SPDX-License-Identifier: AGPL-3.0-or-later
 
 loadout-group-captain-shoes = Captain shoes
 

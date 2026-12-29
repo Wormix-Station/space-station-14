@@ -4,6 +4,11 @@
   id: TP14FlashStorm
   parent: BaseStationEventShortDelay
   components:
+  # Wormix-start
+  - type: StationEventMapFilter
+    whitelist:
+    - TP14GameMapTrieste
+  # Wormix-end
   - type: StationEvent
     startAnnouncement: station-event-flash-storm-start-announcement
     startAudio:
@@ -25,6 +30,11 @@
   id: TP14RainClear
   parent: BaseStationEventShortDelay
   components:
+  # Wormix-start
+  - type: StationEventMapFilter
+    whitelist:
+    - TP14GameMapTrieste
+  # Wormix-end
   - type: StationEvent
     startAnnouncement: station-event-rain-clear-start-announcement
     startAudio:
@@ -46,6 +56,11 @@
   id: TP14CloudStormEvent
   parent: BaseStationEventShortDelay
   components:
+  # Wormix-start
+  - type: StationEventMapFilter
+    whitelist:
+    - TP14GameMapTrieste
+  # Wormix-end
   - type: StationEvent
     startAnnouncement: station-event-cloud-storm-start-announcement
     startAudio:

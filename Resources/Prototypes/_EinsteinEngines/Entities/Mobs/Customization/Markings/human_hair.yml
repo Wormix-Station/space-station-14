@@ -1,0 +1,119 @@
+
+- type: marking
+  id: HumanFembun
+  bodyPart: Hair
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+    state: hair-womenbun
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: HumanHairAfricanPigtails
+#  bodyPart: Hair
+#  markingCategory: Hair
+#  sprites:
+#  - sprite: _Corvax/Mobs/Customization/human_hair.rsi
+#    state: africanpigtails
+# CorvaxGoob-end
+
+- type: marking
+  id: HumanHairAfropuffDouble
+  bodyPart: Hair
+  sprites:
+  - sprite: _Corvax/Mobs/Customization/human_hair.rsi
+    state: afropuffdouble
+
+- type: marking
+  id: HumanHairAfropuffLeft
+  bodyPart: Hair
+  sprites:
+  - sprite: _Corvax/Mobs/Customization/human_hair.rsi
+    state: afropuffleft
+
+- type: marking
+  id: HumanHairAfropuffRight
+  bodyPart: Hair
+  sprites:
+  - sprite: _Corvax/Mobs/Customization/human_hair.rsi
+    state: afropuffright
+
+- type: marking
+  id: HumanHairArabicGathered
+  bodyPart: Hair
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+    state: hair-arabicgatheredhair
+
+- type: marking
+  id: HumanHairBuzzhawk
+  bodyPart: Hair
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/human_hair.rsi
+    state: buzzhawk
+
+- type: marking
+  id: HumanHairFlyboy
+  bodyPart: Hair
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/human_hair.rsi
+    state: flyboy
+
+- type: marking
+  id: HumanHairFullshave
+  bodyPart: Hair
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/human_hair.rsi
+    state: fullshave
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: HumanHairLong4
+#  bodyPart: Hair
+#  markingCategory: Hair
+#  sprites:
+#  - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+#    state: hair-longhair
+# CorvaxGoob-end
+
+- type: marking
+  id: HumanHairOutwardponytail
+  bodyPart: Hair
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/human_hair.rsi
+    state: outwardponytail
+
+- type: marking
+  id: HumanHairOvereyeponytail
+  bodyPart: Hair
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/human_hair.rsi
+    state: overeyeponytail
+
+- type: marking
+  id: HumanHairPigtailTajaran
+  bodyPart: Hair
+#  speciesRestriction: [Tajaran]
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+    state: hair-pigtailtajaran
+
+- type: marking
+  id: HumanHairSergeantcut
+  bodyPart: Hair
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/human_hair.rsi
+    state: sergeantcut
+
+- type: marking
+  id: HumanHairShavedbun
+  bodyPart: Hair
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/human_hair.rsi
+    state: loosebunshaved
+
+- type: marking
+  id: HumanHairSideComb
+  bodyPart: Hair
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+    state: hair-combedfromside

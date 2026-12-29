@@ -1,0 +1,312 @@
+
+- type: marking
+  id: MothStrippedArms
+  bodyPart: LArm
+#  speciesRestriction: [Moth]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/arms.rsi
+    state: stripped-arm-l
+
+- type: marking
+  id: ChestBelly
+  bodyPart: Chest
+#  speciesRestriction: [Moth]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/body.rsi
+    state: belly
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: CyberlimbTorsoBishop
+#  bodyPart: Chest
+#  markingCategory: Chest
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/bishop.rsi
+#    state: torso
+
+#- type: marking
+#  id: CyberlimbTorsoHephaestus
+#  bodyPart: Chest
+#  markingCategory: Chest
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/hephaestus.rsi
+#    state: torso
+
+#- type: marking
+#  id: CyberlimbTorsoHephaestusTitan
+#  bodyPart: Chest
+#  markingCategory: Chest
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/hephaestus_titan.rsi
+#    state: torso
+
+#- type: marking
+#  id: CyberlimbTorsoMorpheus
+#  bodyPart: Chest
+#  markingCategory: Chest
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/morpheus.rsi
+#    state: torso
+
+#- type: marking
+#  id: CyberlimbTorsoNanotrasen
+#  bodyPart: Chest
+#  markingCategory: Chest
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/nanotrasen.rsi
+#    state: torso
+
+#- type: marking
+#  id: CyberlimbTorsoXion
+#  bodyPart: Chest
+#  markingCategory: Chest
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/xion.rsi
+#    state: torso
+
+#- type: marking
+#  id: CyberlimbTorsoZenghu
+#  bodyPart: Chest
+#  markingCategory: Chest
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/zenghu.rsi
+#    state: torso
+# CorvaxGoob-end
+
+- type: marking
+  id: MothBraid
+  bodyPart: Hair
+#  speciesRestriction: [Moth]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/hairs.rsi
+    state: braid
+
+- type: marking
+  id: MothCurly
+  bodyPart: Hair
+#  speciesRestriction: [Moth]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/hairs.rsi
+    state: curly
+
+- type: marking
+  id: MothNeat
+  bodyPart: Hair
+#  speciesRestriction: [Moth]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/hairs.rsi
+    state: neat
+
+- type: marking
+  id: MothWild
+  bodyPart: Hair
+#  speciesRestriction: [Moth]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/hairs.rsi
+    state: wild
+
+- type: marking
+  id: MothWildLong
+  bodyPart: Hair
+#  speciesRestriction: [Moth]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/hairs.rsi
+    state: wild_long
+
+- type: marking
+  id: MothWings
+  bodyPart: Hair
+#  speciesRestriction: [Moth]
+  canBeDisplaced: false
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/hairs.rsi
+    state: wings
+
+- type: marking
+  id: FluffyCheeks
+  bodyPart: HeadSide
+#  speciesRestriction: [Moth]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/face.rsi
+    state: fluffy-cheeks
+
+- type: marking
+  id: AntennaDownFluff
+  bodyPart: HeadTop
+#  speciesRestriction: [Moth]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/antennas.rsi
+    state: down-fluff
+
+- type: marking
+  id: AntennaSadFluff
+  bodyPart: HeadTop
+#  speciesRestriction: [Moth]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/antennas.rsi
+    state: sad-fluff
+
+- type: marking
+  id: AntennaUp
+  bodyPart: HeadTop
+#  speciesRestriction: [Moth]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/antennas_long.rsi
+    state: up-antennas
+
+- type: marking
+  id: DeadheadWings
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: deadhead-wings1
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: deadhead-wings2
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: deadhead-skull
+  - sprite: _Arcane/Mobs/Customization/Moth/body.rsi
+    state: deadhead-collar
+
+- type: marking
+  id: LeopardWings
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: leopard-wings
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: leopard-spots
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: leopard-ass
+  - sprite: _Arcane/Mobs/Customization/Moth/body.rsi
+    state: leopard-collar
+
+- type: marking
+  id: MelancholicWings
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: melancholic-wings
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: melancholic-wings-spots
+  - sprite: _Arcane/Mobs/Customization/Moth/body.rsi
+    state: melancholic-collar
+
+- type: marking
+  id: MoonWings
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: moon_wings
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: moon_spots
+  - sprite: _Arcane/Mobs/Customization/Moth/body.rsi
+    state: moon-collar
+
+- type: marking
+  id: PentadactylaWings
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: pentadactyla-wings
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: pentadactyla-fluff
+  - sprite: _Arcane/Mobs/Customization/Moth/body.rsi
+    state: pentadactyla-collar
+
+- type: marking
+  id: WhiteWings
+  bodyPart: Tail
+#  speciesRestriction: [Moth]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/Moth/wings.rsi
+    state: white-moth-wings
+  - sprite: _Arcane/Mobs/Customization/Moth/body.rsi
+    state: white-moth-collar

@@ -1,0 +1,16 @@
+
+- type: marking
+  id: TailSuccubus
+  bodyPart: Tail
+#  speciesRestriction: [Hydrakin, Reptilian]
+  sprites:
+  - sprite: SimpleStation14/Mobs/Customization/tails32x32.rsi
+    state: succubus
+
+- type: marking
+  id: TailTentacle
+  bodyPart: Tail
+#  speciesRestriction: [Arachnid, Diona, SlimePerson]
+  sprites:
+  - sprite: SimpleStation14/Mobs/Customization/tails32x32.rsi
+    state: tentacle

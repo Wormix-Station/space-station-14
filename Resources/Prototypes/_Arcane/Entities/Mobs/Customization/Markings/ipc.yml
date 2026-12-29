@@ -1,0 +1,1675 @@
+
+- type: marking
+  id: AndroidTorsoFemaleStandart
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: body_f
+
+- type: marking
+  id: AndroidTorsoFemaleSynt
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: body_f_synt
+
+- type: marking
+  id: AndroidTorsoMale
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: body_m
+
+- type: marking
+  id: AndroidTorsoMaleSynt
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: body_m_synt
+
+- type: marking
+  id: BS2Chest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bs2ipc_chest
+
+- type: marking
+  id: BSHChest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bshipc_chest
+
+- type: marking
+  id: HI2Chest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hi2ipc_chest
+
+- type: marking
+  id: HSIChest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hsiipc_chest
+
+- type: marking
+  id: IPCChest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ipc_chest
+
+- type: marking
+  id: IPSChest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ips_chest
+
+- type: marking
+  id: PawsitronsChest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: pawsitrons_chest
+
+- type: marking
+  id: SGMChest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: sgmipc_chest
+
+- type: marking
+  id: SteampunkChest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: staripc_chest
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: TajaranBelly1
+#  bodyPart: Chest
+#  markingCategory: Chest
+#  speciesRestriction: [Tajaran]
+#  sprites:
+#  - sprite: _Orion/Mobs/Customization/Tajaran/tajaran_chest.rsi
+#    state: belly1
+
+#- type: marking
+#  id: TajaranBelly3
+#  bodyPart: Chest
+#  markingCategory: Chest
+#  speciesRestriction: [Tajaran]
+#  sprites:
+#  - sprite: _Orion/Mobs/Customization/Tajaran/tajaran_chest.rsi
+#    state: belly3
+
+#- type: marking
+#  id: TajaranChest
+#  bodyPart: Chest
+#  markingCategory: Chest
+#  speciesRestriction: [Tajaran]
+#  sprites:
+#  - sprite: _Orion/Mobs/Customization/Tajaran/tajaran_chest.rsi
+#    state: chest
+# CorvaxGoob-end
+
+- type: marking
+  id: WTMChest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: wtmipc_chest
+
+- type: marking
+  id: XM2Chest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: xm2ipc_chest
+
+- type: marking
+  id: XMGChest
+  bodyPart: Chest
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: xmgipc_chest
+
+- type: marking
+  id: AndroidDefaultHead
+  bodyPart: Head
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android_default.rsi
+    state: head_f
+
+- type: marking
+  id: AndroidHeadFemaleSynt
+  bodyPart: Head
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android_heads.rsi
+    state: synt_f
+
+- type: marking
+  id: IPSHead
+  bodyPart: Head
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ips_head
+
+- type: marking
+  id: PawsitronsHead
+  bodyPart: Head
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: pawsitrons_head
+
+- type: marking
+  id: SGMHead
+  bodyPart: Head
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: sgmipc_head
+
+- type: marking
+  id: SteampunkHead
+  bodyPart: Head
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: staripc_head
+
+- type: marking
+  id: AndroidHeadBulbs
+  bodyPart: HeadTop
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Special
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: head_bulbs
+
+- type: marking
+  id: AndroidTempleLed
+  bodyPart: HeadTop
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Special
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: temple_led
+
+- type: marking
+  id: RobotAntennaHoly
+  bodyPart: HeadTop
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/holy_head.rsi
+    state: holy_head
+
+- type: marking
+  id: AndroidDefaultLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android_default.rsi
+    state: l_arm
+
+- type: marking
+  id: AndroidScrapArmLeft
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: l_arm_scrap
+
+- type: marking
+  id: AndroidSyntArmLeft
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: l_arm_synt
+
+- type: marking
+  id: BS2LArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bs2ipc_l_arm
+
+- type: marking
+  id: BSHLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bshipc_l_arm
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: CyberlimbLArmBishop
+#  bodyPart: LArm
+#  markingCategory: LeftArm
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/bishop.rsi
+#    state: l_arm
+
+#- type: marking
+#  id: CyberlimbLArmMorpheus
+#  bodyPart: LArm
+#  markingCategory: LeftArm
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/morpheus.rsi
+#    state: l_arm
+
+#- type: marking
+#  id: CyberlimbLArmNanotrasen
+#  bodyPart: LArm
+#  markingCategory: LeftArm
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/nanotrasen.rsi
+#    state: l_arm
+
+#- type: marking
+#  id: CyberlimbLArmXion
+#  bodyPart: LArm
+#  markingCategory: LeftArm
+#  speciesRestriction: [Dwarf, Felinid, Human, IPC]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/xion.rsi
+#    state: l_arm
+
+#- type: marking
+#  id: CyberlimbLArmZenghu
+#  bodyPart: LArm
+#  markingCategory: LeftArm
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/zenghu.rsi
+#    state: l_arm
+# CorvaxGoob-end
+
+- type: marking
+  id: HI2LArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hi2ipc_l_arm
+
+- type: marking
+  id: HSILArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hsiipc_l_arm
+
+- type: marking
+  id: IPCLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ipc_l_arm
+
+- type: marking
+  id: IPSLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ips_l_arm
+
+- type: marking
+  id: MCGLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: mcgipc_l_arm
+
+- type: marking
+  id: PawsitronsLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: pawsitrons_l_arm
+
+- type: marking
+  id: SGMLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: sgmipc_l_arm
+
+- type: marking
+  id: SteampunkLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: staripc_l_arm
+
+- type: marking
+  id: WTMLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: wtmipc_l_arm
+
+- type: marking
+  id: XMGLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: xmgipc_l_arm
+
+- type: marking
+  id: ZHPLArm
+  bodyPart: LArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: zhpipc_l_arm
+
+- type: marking
+  id: AndroidDefaultLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android_default.rsi
+    state: l_foot
+
+- type: marking
+  id: AndroidScrapFootLeft
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: l_foot_scrap
+
+- type: marking
+  id: AndroidSyntFootLeft
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: l_foot_synt
+
+- type: marking
+  id: HI2LFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hi2ipc_l_foot
+
+- type: marking
+  id: HSILFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hsiipc_l_foot
+
+- type: marking
+  id: IPCLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ipc_l_foot
+
+- type: marking
+  id: PawsitronsLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: pawsitrons_l_foot
+
+- type: marking
+  id: SGMLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: sgmipc_l_foot
+
+- type: marking
+  id: SteampunkLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: staripc_l_foot
+
+- type: marking
+  id: WTMLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: wtmipc_l_foot
+
+- type: marking
+  id: XM2LFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: xm2ipc_l_foot
+
+- type: marking
+  id: ZHPLFoot
+  bodyPart: LFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: zhpipc_l_foot
+
+- type: marking
+  id: AndroidScrapHandLeft
+  bodyPart: LHand
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: l_hand_scrap
+
+- type: marking
+  id: AndroidSyntHandLeft
+  bodyPart: LHand
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: l_hand_synt
+
+- type: marking
+  id: BS2LHand
+  bodyPart: LHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bs2ipc_l_hand
+
+- type: marking
+  id: BSHLHand
+  bodyPart: LHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bshipc_l_hand
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: CyberlimbLHandHephaestusTitan
+#  bodyPart: LHand
+#  markingCategory: LeftHand
+#  speciesRestriction: [Dwarf, Felinid, Human, IPC]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/hephaestus_titan.rsi
+#    state: l_hand
+
+#- type: marking
+#  id: CyberlimbLHandMorpheus
+#  bodyPart: LHand
+#  markingCategory: LeftHand
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/morpheus.rsi
+#    state: l_hand
+
+#- type: marking
+#  id: CyberlimbLHandXion
+#  bodyPart: LHand
+#  markingCategory: LeftHand
+#  speciesRestriction: [Dwarf, Felinid, Human, IPC]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/xion.rsi
+#    state: l_hand
+
+#- type: marking
+#  id: CyberlimbLHandZenghu
+#  bodyPart: LHand
+#  markingCategory: LeftHand
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/zenghu.rsi
+#    state: l_hand
+# CorvaxGoob-end
+
+- type: marking
+  id: IPCLHand
+  bodyPart: LHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ipc_l_hand
+
+- type: marking
+  id: IPSLHand
+  bodyPart: LHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ips_l_hand
+
+- type: marking
+  id: MCGLHand
+  bodyPart: LHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: mcgipc_l_hand
+
+- type: marking
+  id: PawsitronsLHand
+  bodyPart: LHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: pawsitrons_l_hand
+
+- type: marking
+  id: SGMLHand
+  bodyPart: LHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: sgmipc_l_hand
+
+- type: marking
+  id: SteampunkLHand
+  bodyPart: LHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: staripc_l_hand
+
+- type: marking
+  id: AndroidDefaultLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android_default.rsi
+    state: l_leg
+
+- type: marking
+  id: AndroidScrapLegLeft
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: l_leg_scrap
+
+- type: marking
+  id: AndroidSyntLegLeft
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: l_leg_synt
+
+- type: marking
+  id: BS2LLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bs2ipc_l_leg
+
+- type: marking
+  id: BSHLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bshipc_l_leg
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: CyberlimbLLegMorpheus
+#  bodyPart: LLeg
+#  markingCategory: LeftLeg
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/morpheus.rsi
+#    state: l_leg
+
+#- type: marking
+#  id: CyberlimbLLegNanotrasen
+#  bodyPart: LLeg
+#  markingCategory: LeftLeg
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/nanotrasen.rsi
+#    state: l_leg
+
+#- type: marking
+#  id: CyberlimbLLegXion
+#  bodyPart: LLeg
+#  markingCategory: LeftLeg
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/xion.rsi
+#    state: l_leg
+
+#- type: marking
+#  id: CyberlimbLLegZenghu
+#  bodyPart: LLeg
+#  markingCategory: LeftLeg
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/zenghu.rsi
+#    state: l_leg
+# CorvaxGoob-end
+
+- type: marking
+  id: HI2LLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hi2ipc_l_leg
+
+- type: marking
+  id: IPCLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ipc_l_leg
+
+- type: marking
+  id: IPSLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ips_l_leg
+
+- type: marking
+  id: PawsitronsLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: pawsitrons_l_leg
+
+- type: marking
+  id: SGMLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: sgmipc_l_leg
+
+- type: marking
+  id: SteampunkLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: staripc_l_leg
+
+- type: marking
+  id: WTMLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: wtmipc_l_leg
+
+- type: marking
+  id: XM2LLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: xm2ipc_l_leg
+
+- type: marking
+  id: ZHPLLeg
+  bodyPart: LLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: zhpipc_l_leg
+
+- type: marking
+  id: AndroidDefaultRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android_default.rsi
+    state: r_arm
+
+- type: marking
+  id: AndroidScrapArmRight
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: r_arm_scrap
+
+- type: marking
+  id: AndroidSyntArmRight
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: r_arm_synt
+
+- type: marking
+  id: BS2RArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bs2ipc_r_arm
+
+- type: marking
+  id: BSHRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bshipc_r_arm
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: CyberlimbRArmBishop
+#  bodyPart: RArm
+#  markingCategory: RightArm
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/bishop.rsi
+#    state: r_arm
+
+#- type: marking
+#  id: CyberlimbRArmMorpheus
+#  bodyPart: RArm
+#  markingCategory: RightArm
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/morpheus.rsi
+#    state: r_arm
+
+#- type: marking
+#  id: CyberlimbRArmNanotrasen
+#  bodyPart: RArm
+#  markingCategory: RightArm
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/nanotrasen.rsi
+#    state: r_arm
+
+#- type: marking
+#  id: CyberlimbRArmXion
+#  bodyPart: RArm
+#  markingCategory: RightArm
+#  speciesRestriction: [Dwarf, Felinid, Human, IPC]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/xion.rsi
+#    state: r_arm
+
+#- type: marking
+#  id: CyberlimbRArmZenghu
+#  bodyPart: RArm
+#  markingCategory: RightArm
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/zenghu.rsi
+#    state: r_arm
+# CorvaxGoob-end
+
+- type: marking
+  id: HI2RArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hi2ipc_r_arm
+
+- type: marking
+  id: HSIRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hsiipc_r_arm
+
+- type: marking
+  id: IPCRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ipc_r_arm
+
+- type: marking
+  id: IPSRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ips_r_arm
+
+- type: marking
+  id: MCGRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: mcgipc_r_arm
+
+- type: marking
+  id: PawsitronsRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: pawsitrons_r_arm
+
+- type: marking
+  id: SGMRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: sgmipc_r_arm
+
+- type: marking
+  id: SteampunkRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: staripc_r_arm
+
+- type: marking
+  id: WTMRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: wtmipc_r_arm
+
+- type: marking
+  id: XMGRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: xmgipc_r_arm
+
+- type: marking
+  id: ZHPRArm
+  bodyPart: RArm
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: zhpipc_r_arm
+
+- type: marking
+  id: AndroidDefaultRFoot
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android_default.rsi
+    state: r_foot
+
+- type: marking
+  id: AndroidScrapFootRight
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: r_foot_scrap
+
+- type: marking
+  id: AndroidSyntFootRight
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: r_foot_synt
+
+- type: marking
+  id: HI2RFoot
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hi2ipc_r_foot
+
+- type: marking
+  id: IPCRFoot
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ipc_r_foot
+
+- type: marking
+  id: PawsitronsRFoot
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: pawsitrons_r_foot
+
+- type: marking
+  id: SGMRFoot
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: sgmipc_r_foot
+
+- type: marking
+  id: SteampunkRFoot
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: staripc_r_foot
+
+- type: marking
+  id: WTMRFoot
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: wtmipc_r_foot
+
+- type: marking
+  id: XM2RFoot
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: xm2ipc_r_foot
+
+- type: marking
+  id: ZHPRFoot
+  bodyPart: RFoot
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: zhpipc_r_foot
+
+- type: marking
+  id: AndroidScrapHandRight
+  bodyPart: RHand
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: r_hand_scrap
+
+- type: marking
+  id: AndroidSyntHandRight
+  bodyPart: RHand
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: r_hand_synt
+
+- type: marking
+  id: BS2RHand
+  bodyPart: RHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bs2ipc_r_hand
+
+- type: marking
+  id: BSHRHand
+  bodyPart: RHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bshipc_r_hand
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: CyberlimbRHandHephaestusTitan
+#  bodyPart: RHand
+#  markingCategory: RightHand
+#  speciesRestriction: [Dwarf, Felinid, Human, IPC]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/hephaestus_titan.rsi
+#    state: r_hand
+
+#- type: marking
+#  id: CyberlimbRHandMorpheus
+#  bodyPart: RHand
+#  markingCategory: RightHand
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/morpheus.rsi
+#    state: r_hand
+
+#- type: marking
+#  id: CyberlimbRHandXion
+#  bodyPart: RHand
+#  markingCategory: RightHand
+#  speciesRestriction: [Dwarf, Felinid, Human, IPC]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/xion.rsi
+#    state: r_hand
+
+#- type: marking
+#  id: CyberlimbRHandZenghu
+#  bodyPart: RHand
+#  markingCategory: RightHand
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/zenghu.rsi
+#    state: r_hand
+# CorvaxGoob-end
+
+- type: marking
+  id: IPCRHand
+  bodyPart: RHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ipc_r_hand
+
+- type: marking
+  id: IPSRHand
+  bodyPart: RHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ips_r_hand
+
+- type: marking
+  id: MCGRHand
+  bodyPart: RHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: mcgipc_r_hand
+
+- type: marking
+  id: PawsitronsRHand
+  bodyPart: RHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: pawsitrons_r_hand
+
+- type: marking
+  id: SGMRHand
+  bodyPart: RHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: sgmipc_r_hand
+
+- type: marking
+  id: SteampunkRHand
+  bodyPart: RHand
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: staripc_r_hand
+
+- type: marking
+  id: AndroidDefaultRLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android_default.rsi
+    state: r_leg
+
+- type: marking
+  id: AndroidScrapLegRight
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: r_leg_scrap
+
+- type: marking
+  id: AndroidSyntLegRight
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: r_leg_synt
+
+- type: marking
+  id: BS2RLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bs2ipc_r_leg
+
+- type: marking
+  id: BSHRLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: bshipc_r_leg
+
+# CorvaxGoob-start: delete duble
+#- type: marking
+#  id: CyberlimbRLegBishop
+#  bodyPart: RLeg
+#  markingCategory: RightLeg
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/bishop.rsi
+#    state: r_leg
+
+#- type: marking
+#  id: CyberlimbRLegMorpheus
+#  bodyPart: RLeg
+#  markingCategory: RightLeg
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/morpheus.rsi
+#    state: r_leg
+
+#- type: marking
+#  id: CyberlimbRLegNanotrasen
+#  bodyPart: RLeg
+#  markingCategory: RightLeg
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/nanotrasen.rsi
+#    state: r_leg
+
+#- type: marking
+#  id: CyberlimbRLegZenghu
+#  bodyPart: RLeg
+#  markingCategory: RightLeg
+#  speciesRestriction: [Dwarf, Felinid, Human]
+#  coloring:
+#    default:
+#      type:
+#        !type:SimpleColoring
+#          color: "#FFFFFF"
+#  sprites:
+#  - sprite: _Arcane/Mobs/Customization/Cyberlimbs/zenghu.rsi
+#    state: r_leg
+# CorvaxGoob-end
+
+- type: marking
+  id: HI2RLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: hi2ipc_r_leg
+
+- type: marking
+  id: IPCRLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ipc_r_leg
+
+- type: marking
+  id: IPSRLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: ips_r_leg
+
+- type: marking
+  id: PawsitronsRLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: pawsitrons_r_leg
+
+- type: marking
+  id: SGMRLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: sgmipc_r_leg
+
+- type: marking
+  id: SteampunkRLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: staripc_r_leg
+
+- type: marking
+  id: WTMRLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: wtmipc_r_leg
+
+- type: marking
+  id: XM2RLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: xm2ipc_r_leg
+
+- type: marking
+  id: ZHPRLeg
+  bodyPart: RLeg
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_parts.rsi
+    state: zhpipc_r_leg
+
+- type: marking
+  id: AndroidCatTail
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:CategoryColoring
+          category: Hair
+    layers:
+      cat_tail_led:
+        type:
+          !type:CategoryColoring
+            category: Special
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: cat_tail
+  - sprite: _Arcane/Mobs/Customization/IPC/android.rsi
+    state: cat_tail_led
+
+- type: marking
+  id: IPCTailClawTail
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: claw_tail
+
+- type: marking
+  id: IPCTailClawTailAnim
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: claw_tail_anim
+
+- type: marking
+  id: IPCTailCordOutlet
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: cord_outlet
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: cord_outlet_plug
+
+- type: marking
+  id: IPCTailCutWire
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: cut_wire
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: cut_wire_copper
+
+- type: marking
+  id: IPCTailHologram
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: hologram_base
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: hologram_sparkles
+
+- type: marking
+  id: IPCTailJST
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: jst_tail
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: jst_plug
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: jst_wire1
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: jst_wire2
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: jst_wire3
+
+- type: marking
+  id: IPCTailMiniJack
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: mini_jack_base
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: mini_jack_plug
+
+- type: marking
+  id: IPCTailRat
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: rat_tail
+
+- type: marking
+  id: IPCTailSegmented
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: segmented_base
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: segmented_cover
+
+- type: marking
+  id: IPCTailUSB
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: usb_tail
+  - sprite: _Arcane/Mobs/Customization/IPC/ipc_tails.rsi
+    state: usb_plug
+
+- type: marking
+  id: WingsRoboticRGB
+  bodyPart: Tail
+#  speciesRestriction: [Ipc]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Arcane/Mobs/Customization/IPC/rgb_wings.rsi
+    state: robotic_light_rgb

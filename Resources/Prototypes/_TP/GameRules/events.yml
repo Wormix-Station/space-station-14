@@ -1,0 +1,7 @@
+# TP14 events that can happen randomly in a round.
+
+- type: entityTable
+  id: TP14EventsTable
+  table: !type:AllSelector
+    children:
+    - id: WhaleMigration

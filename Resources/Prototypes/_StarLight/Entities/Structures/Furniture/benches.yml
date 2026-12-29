@@ -6,7 +6,7 @@
   parent: ChairBase
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/pew_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/pew_end_left.rsi
     state: base
 
 - type: entity
@@ -16,7 +16,7 @@
   parent: ChairBase
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/pew_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/pew_end_right.rsi
     state: base
 
 - type: entity
@@ -26,7 +26,7 @@
   parent: ChairBase
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/pew_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/pew_middle.rsi
     state: base
 
 #Bench White
@@ -41,7 +41,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_corner.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -62,7 +62,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_end_left.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -83,7 +83,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_end_right.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -104,7 +104,7 @@
     anchored: true
   - type: Rotatable
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_middle.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -121,7 +121,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_corner.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -134,7 +134,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_end_left.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -147,7 +147,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_end_right.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -160,7 +160,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_middle.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -174,7 +174,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_corner.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -187,7 +187,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_end_left.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -200,7 +200,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_end_right.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -213,7 +213,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_middle.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -239,7 +239,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_corner.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -252,7 +252,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_end_left.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -265,7 +265,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_end_right.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -278,7 +278,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_middle.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -304,7 +304,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_corner.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_corner.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -317,7 +317,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_end_left.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_end_left.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -330,7 +330,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_end_right.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_end_right.rsi
     layers:
     - state: base
       color: "#767e82"
@@ -343,7 +343,7 @@
   parent: BenchComfy
   components:
   - type: Sprite
-    sprite: _Starlight/Structures/Furniture/Benches/bench_middle.rsi
+    sprite: _StarLight/Structures/Furniture/Benches/bench_middle.rsi
     layers:
     - state: base
       color: "#767e82"

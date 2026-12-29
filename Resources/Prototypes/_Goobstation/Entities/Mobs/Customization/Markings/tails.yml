@@ -1,4 +1,3 @@
-# Ported from Goob-station-Master
 # Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
 
 - type: marking
@@ -14,3 +13,19 @@
   sprites:
     - sprite: _Goobstation/Mobs/Customization/dog_markings.rsi
       state: dog_tail_standard
+
+- type: marking
+  id: SynthTailSynthliz
+  bodyPart: Tail
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Synth/synthliz_tails.rsi
+    state: tail_synthliz
+
+- type: marking
+  id: SynthTailSynthlizWag
+  bodyPart: Tail
+#  speciesRestriction: [Synth]
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Synth/synthliz_tails.rsi
+    state: tail_synthliz_wagging

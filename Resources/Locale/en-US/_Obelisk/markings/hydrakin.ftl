@@ -123,3 +123,7 @@ marking-HydrakinEyesOmega-eyes_omega = Hydrakin Eyes Omega
 marking-HydrakinProtoLeftArm-arm_left = Hydrakin Proto Left Arm
 marking-HydrakinHydraTailFeathers-hydra_seer_tail_feathers = Hydrakin Hydra Tail Feathers
 marking-HydrakinHydraTailFeathers-hydra_seer_tail_feathers_overlay = Hydrakin Hydra Tail Feathers
+
+marking-HydrakinEarsFinPainted = Fin Ears (painted)
+marking-HydrakinEarsFinPainted-ears_fin = ears fin
+marking-HydrakinEarsFinPainted-ears_fin_overlay = ears fin overlay
