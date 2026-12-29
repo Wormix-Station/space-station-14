@@ -47,6 +47,18 @@
           steps:
             - tool: Screwing
               doAfter: 1
+        # Wormix-Edit-Start
+        - to: double_bed_complete
+          completed:
+            - !type:SnapToGrid { }
+          steps:
+            - material: Steel
+              amount: 2
+              doAfter: 1
+            - material: Cloth
+              amount: 2
+              doAfter: 1
+        # Wormix-Edit-End
     - node: dogbed
       entity: DogBed
       edges:
@@ -58,6 +70,33 @@
           steps:
             - tool: Screwing
               doAfter: 1
+    # Wormix-Edit-Start
+    - node: double_bed_complete
+      entity: DoubleBed
+      edges:
+        - to: bed
+          completed:
+            - !type:SpawnPrototype
+              prototype: SheetSteel1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: MaterialCloth1
+              amount: 2
+          steps:
+            - tool: Screwing
+              doAfter: 1
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: SheetSteel1
+              amount: 4
+            - !type:SpawnPrototype
+              prototype: MaterialCloth1
+              amount: 4
+          steps:
+            - tool: Screwing
+              doAfter: 1
+    # Wormix-Edit-End
     - node: medicalbed
       entity: MedicalBed
       edges:

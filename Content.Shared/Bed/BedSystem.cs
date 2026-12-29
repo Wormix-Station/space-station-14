@@ -49,7 +49,7 @@ public sealed partial class BedSystem : EntitySystem
         Dirty(bed);
 
         // Single action entity, cannot strap multiple entities to the same bed.
-        DebugTools.AssertEqual(args.Strap.Comp.BuckledEntities.Count, 1);
+        // DebugTools.AssertEqual(args.Strap.Comp.BuckledEntities.Count, 1); // Wormix-Edit: DoubleBed allows 2
     }
 
     [SubscribeLocalEvent]
