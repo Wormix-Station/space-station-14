@@ -67,12 +67,9 @@ public sealed partial class DoubleBedSystem : EntitySystem
 
         // pick the free slot by actual occupancy instead of entity count
         var leftTaken = false;
-        var rightTaken = false;
         foreach (var buckled in strap.BuckledEntities)
         {
-            if (strap.BuckleOffsets.GetValueOrDefault(buckled, ent.Comp.LeftOffset) == ent.Comp.RightOffset)
-                rightTaken = true;
-            else
+            if (strap.BuckleOffsets.GetValueOrDefault(buckled, ent.Comp.LeftOffset) != ent.Comp.RightOffset)
                 leftTaken = true;
         }
 
