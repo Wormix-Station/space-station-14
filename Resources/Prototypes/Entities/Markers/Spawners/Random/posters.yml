@@ -66,6 +66,21 @@
     - id: PosterContrabandExoAcid
     - id: PosterContrabandExoRun
     - id: PosterContrabandExoChomp
+    # Wormix-Edit-Start
+    - id: PosterContrabandGoobChuckler
+    - id: PosterContrabandGoobYakub
+    - id: PosterContrabandGoobRedFOSS
+    - id: PosterContrabandInteQRecruitment
+    - id: PosterContrabandInteQWorkship
+    - id: PosterContrabandInteQWorkship2
+    - id: PosterContrabandInteQ
+    - id: PosterContrabandInteQNoSex
+    - id: PosterContrabandInteQVulp
+    - id: PosterContrabandInteQJulie
+    - id: PosterContrabandLustyXenomorph
+    - id: PosterContrabandBustyBackdoorXenoBabes6
+    - id: PosterContrabandBreadLies
+    # Wormix-Edit-End
 
 - type: entityTable
   id: LegitPosterTable
@@ -125,6 +140,58 @@
     - id: PosterLegitBotanyFear
     - id: PosterLegitRaptor
     - id: PosterLegitVulture
+    # Wormix-Edit-Start
+    - id: PosterLegitGoobWorkHard
+    - id: PosterLegitGoobMakeshift
+    - id: PosterLegitGoobCan
+    - id: PosterLegitGoobFaded
+    - id: PosterLegitGoobCandle
+    - id: PosterLegitGoobSuperMatter
+    - id: PosterLegitGoobWatching
+    - id: PosterLegitGoobSpaceAsshole
+    - id: PosterLegitGoobSmokeBreak
+    - id: PosterLegitGoobWallMeat
+    - id: PosterLegitGoobCoolS
+    - id: PosterLegitGoobBigBrotherAI
+    - id: PosterLegitGoobDurkPlush
+    - id: PosterLegitGoobWelderBomb
+    - id: PosterLegitGoobLokoAdvertisement
+    - id: PosterLegitGoobLouieVote
+    - id: PosterLegitGoobSlowDownClown
+    - id: PosterLegitGoobNTRAdvert
+    - id: PosterLegitBarDrinks
+    - id: PosterLegitBotanyFood
+    - id: PosterLegitHotDonkExplosion
+    - id: PosterLegitEatMeat
+    - id: PosterLegitMoreBread
+    - id: PosterLegitPieSlice
+    - id: PosterLegitPizzaHope
+    - id: PosterLegitUnitedEarthGovernment1
+    - id: PosterLegitUnitedEarthGovernment2
+    - id: PosterLegitUnitedEarthGovernment3
+    - id: PosterLegitUnitedEarthGovernment4
+    - id: PosterLegitUnitedEarthGovernment5
+    - id: PosterLegitUnitedEarthGovernment6
+    - id: PosterLegitUnitedEarthGovernment7
+    - id: PosterLegitUnitedEarthGovernment8
+    - id: PosterLegitUnitedEarthGovernment9
+    - id: PosterLegitUnitedEarthGovernment10
+    - id: PosterLegitUnitedEarthGovernment11
+    - id: PosterLegitUnitedEarthGovernment12
+    - id: PosterLegitUnitedEarthGovernment13
+    - id: PosterLegitEarthGovMC
+    - id: PosterLegitEarthGov
+    - id: PosterLegitEarthGov2
+    - id: PosterLegitEarthGov3
+    - id: PosterLegitEarthGov4
+    - id: PosterLegitEarthGov5
+    - id: PosterLegitEarthGov7
+    - id: PosterLegitEarthGov8
+    - id: PosterLegitEarthGov9
+    - id: PosterLegitEarthGov10
+    - id: PosterLegitEarthGov11
+    - id: PosterLegitEarthGov12
+    # Wormix-Edit-End
 
 - type: entity
   parent: MarkerBase
