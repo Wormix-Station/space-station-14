@@ -1,0 +1,51 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+- type: vendingMachineInventory
+  id: CaptainDrobeInventory
+  categories:
+  - name: vending-machine-category-uniforms
+    icon: { entity: ClothingUniformJumpsuitCaptain }
+    startingInventory:
+      ClothingHeadsetAltCommand: 1
+      ClothingHeadHatCaptain: 1
+      ClothingHeadHatCapcap: 1
+      ClothingHeadCaptainHat: 1
+      ClothingEyesGlassesSunglasses: 1
+      ClothingEyesGlassesCommand: 1
+      ClothingNeckCloakCap: 1
+      ClothingNeckCloakCapFormal: 1
+      ClothingNeckCaptainWide: 1
+      ClothingNeckMantleCap: 1
+      ClothingOuterWinterCap: 1
+      ClothingOuterArmorCaptainCarapace: 1
+      ClothingOuterCoatCaptain: 1
+      ClothingUniformJumpsuitCaptain: 1
+      ClothingUniformJumpskirtCaptain: 1
+      ClothingUniformJumpsuitCapFormal: 1
+      ClothingUniformJumpskirtCapFormalDress: 1
+      ClothingHandsGlovesCaptain: 1
+      ClothingHeadHatBeretCaptainWhite: 1
+      ClothingHeadHatCapcapWhite: 1
+      ClothingNeckCloakRoyalCaptain: 1
+      ClothingNeckWhiteMantleCaptain: 1
+      ClothingUniformJumpskirtWhiteCaptain: 1
+      ClothingUniformJumpsuitWhiteCaptain: 1
+      ClothingHandsGlovesCaptainWhite: 1
+      ClothingBeltWhiteSheath: 1
+      ClothingHeadHatBeretSheriff: 1
+      ClothingHeadHatCapcapSheriff: 1
+      ClothingUniformJumpsuitSheriff: 1
+      ClothingHandsGlovesSheriff: 1
+      ClothingBeltSheriffSheath: 1
+      ClothingEyesGlassesGarGiga: 1
+      ClothingUniformJumpsuitCommandCaptain: 1
+      ClothingBackpackCaptain: 1
+      ClothingBackpackDuffelCaptain: 1
+      ClothingBackpackSatchelCaptain: 1
+      ClothingShoesBootsLaceup: 1
+      MedalCase: 1
+      FlippoEngravedLighter: 1
+      ToyFigurineCaptain: 1
+      RubberStampCaptain: 1
+      PaperCaptainsThoughts: 5
+    contrabandInventory:
+      ClothingNeckCloakSyndicateAdmiral: 1

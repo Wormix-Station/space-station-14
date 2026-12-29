@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent: BaseFoodCondimentPacket
+  id: FoodCondimentPacketProtein
+  name: protein powder packet
+  description: Contains 10u of powdered protein. Mix with 20u of water
+  components:
+  - type: Solution # Wormix: было SolutionContainerManager
+    solution:
+      maxVol: 10
+      reagents:
+      - ReagentId: Protein
+        Quantity: 10
+  - type: Icon
+    state: packet-greygoo
+  - type: Appearance
+  - type: SolutionContainerVisuals
+    maxFillLevels: 2
+    fillBaseName: packet-solid-

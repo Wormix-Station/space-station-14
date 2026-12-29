@@ -1,0 +1,192 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackProteinbar
+  name: protein bar
+  description: SwoleMAX brand protein bars, guaranteed to get you feeling perfectly overconfident.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - chalky
+  - type: Sprite
+    sprite: _Goobstation/Objects/Consumable/Food/bay_food.rsi
+    state: proteinbar
+  - type: Item
+  - type: Edible
+    trash:
+    - FoodPacketProteinbarTrash
+  - type: Solution # Wormix: было SolutionContainerManager
+    solution:
+      maxVol: 15
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 2 # Goobstation - junk food less useful
+      - ReagentId: Protein
+        Quantity: 2 # Goobstation - junk food less useful
+      - ReagentId: CocoaPowder
+        Quantity: 1
+      - ReagentId: Theobromine
+        Quantity: 1
+
+# Sol Vend / Mars Mart
+- type: entity
+  parent: BaseItem
+  id: FoodSnackLunacakeWrapped
+  name: wrapped lunacake
+  description: Now with 20% less lawsuit enabling rhegolith!
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Objects/Consumable/Food/bay_food.rsi
+    state: lunacake_wrapped
+  - type: Item
+    heldPrefix: lunacake_wrapped
+    size: Tiny
+  - type: Tag
+    tags:
+      - FoodSnack
+  - type: SpawnItemsOnUse
+    items:
+      - id: FoodPacketLunacakeTrash
+      - id: FoodSnackLunacake
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackLunacake
+  name: lunacake
+  description: Now with 20% less lawsuit enabling rhegolith!
+  components:
+  - type: FlavorProfile
+    flavors:
+      - creamy # Wormix: в Goob vanilla, такого flavor в этом форке нет
+  - type: Sprite
+    sprite: _Goobstation/Objects/Consumable/Food/bay_food.rsi
+    state: lunacake
+  - type: Item
+
+# Weeb Vend
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackRedalertnuts
+  name: red alert nuts
+  description: A bag of Red Alert! brand spicy nuts. Goes well with your beer!
+  components:
+  - type: FlavorProfile
+    flavors:
+      - spicy
+  - type: Sprite
+    sprite: _Goobstation/Objects/Consumable/Food/bay_food.rsi
+    state: weebonuts
+  - type: Item
+  - type: Edible
+    trash:
+    - FoodPacketRedalertnutsTrash
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackRicecake
+  name: rice cake
+  description: Ancient earth snack food made from balled up rice.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - rice
+  - type: Sprite
+    sprite: _Goobstation/Objects/Consumable/Food/bay_food.rsi
+    state: ricecake
+  - type: Item
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackPokeysticks
+  name: pokey sticks
+  description: A bundle of chocolate coated bisquit sticks.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - sweet
+      - chocolate
+  - type: Sprite
+    sprite: _Goobstation/Objects/Consumable/Food/bay_food.rsi
+    state: pokeys
+  - type: Item
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackChocobanana
+  name: chocobanana
+  description: A chocolate and sprinkles coated banana. On a stick
+  components:
+  - type: FlavorProfile
+    flavors:
+      - sweet
+      - chocolate
+  - type: Sprite
+    sprite: _Goobstation/Objects/Consumable/Food/bay_food.rsi
+    state: chocobanana
+  - type: Item
+  - type: Edible
+    trash:
+    - FoodPacketStickTrash
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackDango
+  name: dango
+  description: Food dyed rice dumplings on a stick.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - rice
+      - sweet
+  - type: Sprite
+    sprite: _Goobstation/Objects/Consumable/Food/bay_food.rsi
+    state: dango
+  - type: Item
+  - type: Edible
+    trash:
+    - FoodPacketStickTrash
+
+# trash
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketLunacakeTrash
+  name: lunacake wrapper
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Objects/Consumable/Food/bay_trash.rsi
+    state: cakewrap
+  - type: Item
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketLunacakeTrash
+  id: FoodPacketRedalertnutsTrash
+  name: red alert nuts packet
+  components:
+  - type: Sprite
+    state: weebonuts
+  - type: Item
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketLunacakeTrash
+  id: FoodPacketStickTrash
+  name: stick
+  components:
+  - type: Sprite
+    state: stick
+  - type: Item
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketLunacakeTrash
+  id: FoodPacketProteinbarTrash
+  name: protein bar wrapper
+  components:
+  - type: Sprite
+    state: proteinbar
+  - type: Item

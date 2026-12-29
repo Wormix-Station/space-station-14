@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+- type: vendingMachineInventory
+  id: WeebVendInventory
+  categories:
+  - name: vending-machine-category-snacks
+    icon: { entity: FoodSnackRicecake }
+    startingInventory:
+      FoodSnackRedalertnuts: 3
+      FoodSnackRicecake: 3
+      FoodSnackPokeysticks: 3
+      FoodSnackChocobanana: 3
+      FoodSnackDango: 3

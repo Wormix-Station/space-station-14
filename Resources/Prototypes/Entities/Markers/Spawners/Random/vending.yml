@@ -33,6 +33,9 @@
       - id: VendingMachineSovietSoda #Boda
       - id: VendingMachineSpaceUp
       - id: VendingMachineStarkist
+      - id: VendingMachineFitness # Wormix
+      - id: VendingMachineWeeb # Wormix
+      - id: VendingMachineSweetToof # Wormix
 
 
 - type: entityTable
