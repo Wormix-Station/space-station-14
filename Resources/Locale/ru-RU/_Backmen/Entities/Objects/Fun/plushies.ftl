@@ -1,0 +1,9 @@
+ent-BasePlushieCat =
+    .desc = Мягкая игрушка, похожая на милого котёнка!
+ent-PlushieCatGrey = плюшевый серый кот
+ent-PlushieCatTuxedo = плюшевый кот-смокинг
+ent-PlushieCatBlack = плюшевый чёрный кот
+ent-PlushieCatOrange = плюшевый рыжий кот
+ent-PlushieCatSiames = плюшевый сиамский кот
+ent-PlushieCatTabby = плюшевый полосатый кот
+ent-PlushieCatWhite = плюшевый белый кот

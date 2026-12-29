@@ -1,0 +1,9 @@
+ent-BasePlushieCat =
+    .desc = A stuffed toy that resembles a cute kitty!
+ent-PlushieCatGrey = grey cat plushie
+ent-PlushieCatTuxedo = tuxedo cat plushie
+ent-PlushieCatBlack = black cat plushie
+ent-PlushieCatOrange = orange cat plushie
+ent-PlushieCatSiames = siames cat plushie
+ent-PlushieCatTabby = tabby cat plushie
+ent-PlushieCatWhite = white cat plushie
