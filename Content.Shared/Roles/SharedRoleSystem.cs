@@ -1,4 +1,7 @@
 using Content.Shared.Administration.Logs;
+// Wormix-Edit-Start
+using Content.Shared._ADT.Roles;
+// Wormix-Edit-End
 using Content.Shared.CCVar;
 using Content.Shared.Database;
 using Content.Shared.GameTicking;
@@ -187,6 +190,11 @@ public abstract partial class SharedRoleSystem : EntitySystem
         var update = MindRolesUpdate((mindId, mind));
 
         // RoleType refresh, Role time tracking, Update Admin playerlist
+
+        // Wormix-Edit-Start
+        var addMessage = new RoleAddingEvent(mindId, mind, mindRoleId.Value, mindRoleComp);
+        RaiseLocalEvent(mindId, addMessage);
+        // Wormix-Edit-End
 
         var message = new RoleAddedEvent(mindId, mind, update, silent);
         RaiseLocalEvent(mindId, message, true);
@@ -418,7 +426,11 @@ public abstract partial class SharedRoleSystem : EntitySystem
 
         foreach (var role in delete)
         {
-            PredictedDel(role);
+            // Wormix-Edit-Start
+            var removingMessage = new RoleRemovingEvent(mind.Owner, mind.Comp, role, Comp<MindRoleComponent>(role));
+            RaiseLocalEvent(mind, removingMessage);
+            EntityManager.DeleteEntity(role);
+            // Wormix-Edit-End
         }
 
         var update = MindRolesUpdate(mind);

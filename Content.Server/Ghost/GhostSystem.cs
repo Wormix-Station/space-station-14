@@ -10,6 +10,7 @@ using Content.Server.Medical.CrewMonitoring;
 using Content.Server.Mind;
 using Content.Server.Roles;
 using Content.Server.Roles.Jobs;
+using Content.Shared._ADT.Roles; // Wormix
 using Content.Shared._WL.CCVars;
 using Content.Shared.Actions;
 using Content.Shared.Actions.Components;
@@ -42,6 +43,7 @@ using Content.Shared.Movement.Events;
 using Content.Shared.Movement.Systems;
 using Content.Shared.NameModifier.EntitySystems;
 using Content.Shared.Popups;
+using Content.Shared.SSDIndicator; // Wormix
 using Content.Shared.Storage.Components;
 using Content.Shared.Tag;
 using Content.Shared.Warps;
@@ -89,6 +91,7 @@ namespace Content.Server.Ghost
         [Dependency] private GhostSpriteStateSystem _ghostState = default!;
         [Dependency] private RoleSystem _role = default!; // WL-Changes
         [Dependency] private SharedVisualBodySystem _visualBody = default!; // WL-Changes: GhostHair
+        [Dependency] private IPrototypeManager _prototypeManager = default!; // Wormix
 
         [Dependency] private EntityQuery<GhostComponent> _ghostQuery = default!;
         [Dependency] private EntityQuery<FollowerComponent> _followerQuery = default!;
@@ -96,6 +99,7 @@ namespace Content.Server.Ghost
 
         private static readonly ProtoId<TagPrototype> AllowGhostShownByEventTag = "AllowGhostShownByEvent";
         private static readonly ProtoId<DamageTypePrototype> AsphyxiationDamageType = "Asphyxiation";
+        public static readonly Color AntagonistButtonColor = Color.FromHex("#7F4141"); // Wormix
 
         public override void Initialize()
         {
@@ -344,7 +348,11 @@ namespace Content.Server.Ghost
                 return;
             }
 
-            var response = new GhostWarpsResponseEvent(GetPlayerWarps(player).Concat(GetLocationWarps()).ToList());
+            // Wormix-Edit-Start
+            var mindContainers = GetMindContainersWarps();
+            var places = GetLocationWarps();
+            var response = new GhostWarpsResponseEvent(mindContainers.Concat(places).ToList());
+            // Wormix-Edit-End
             RaiseNetworkEvent(response, args.SenderSession.Channel);
         }
 
@@ -363,6 +371,14 @@ namespace Content.Server.Ghost
                 Log.Warning($"User {args.SenderSession.Name} tried to warp to an invalid entity id: {msg.Target}");
                 return;
             }
+
+            // Wormix-Edit-Start
+            if (IsHiddenFromGhostWarps(target) || !IsValidWarpTarget(target))
+            {
+                Log.Warning($"User {args.SenderSession.Name} tried to warp to an invalid/hidden target: {ToPrettyString(target)}");
+                return;
+            }
+            // Wormix-Edit-End
 
             WarpTo(player, target);
         }
@@ -442,15 +458,137 @@ namespace Content.Server.Ghost
                 _physics.SetLinearVelocity(uid, Vector2.Zero, body: physics);
         }
 
-        private IEnumerable<GhostWarp> GetLocationWarps()
+        // Wormix-Edit-Start
+        private List<GhostWarp> GetMindContainersWarps()
         {
+            var warps = new List<GhostWarp>();
+
+            var query = EntityQueryEnumerator<MindContainerComponent>();
+
+            while (query.MoveNext(out var entity, out var mindContainer))
+            {
+                if (IsHiddenFromGhostWarps(entity))
+                    continue;
+
+                if (!IsValidWarpTarget(entity))
+                    continue;
+
+                if (TryComp<RoleCacheComponent>(entity, out var roleCacheComponent))
+                {
+                    var addedWarp = false;
+
+                    if (_prototypeManager.TryIndex(roleCacheComponent.LastJobPrototype, out var jobPrototype) &&
+                        _jobs.TryGetDepartment(jobPrototype.ID, out var departmentPrototype))
+                    {
+                        var departmentName = Loc.GetString($"department-{departmentPrototype.ID}");
+                        var jobName = Loc.GetString($"job-name-{jobPrototype.ID.ToLower()}");
+                        var warp = SetupWarp(entity, mindContainer, departmentName, departmentPrototype.Color, jobName);
+                        warp.Group |= WarpGroup.Department;
+
+                        warps.Add(warp);
+                        addedWarp = true;
+                    }
+
+                    if (roleCacheComponent.IsAntag &&
+                        _prototypeManager.TryIndex(roleCacheComponent.LastAntagPrototype, out var antagPrototype))
+                    {
+                        var antagName = Loc.GetString(antagPrototype.Name);
+                        var warp = SetupWarp(entity, mindContainer, antagName, AntagonistButtonColor, null);
+                        warp.Group |= WarpGroup.Antag;
+
+                        warps.Add(warp);
+                        addedWarp = true;
+                    }
+
+                    if (!addedWarp)
+                    {
+                        var warp = SetupWarp(entity, mindContainer,
+                            MetaData(entity).EntityPrototype?.Name ?? "",
+                            null, null);
+                        warp.Group |= WarpGroup.Other;
+
+                        warps.Add(warp);
+                    }
+                }
+                else
+                {
+                    var warp = SetupWarp(entity, mindContainer,
+                        MetaData(entity).EntityPrototype?.Name ?? "",
+                        null, null);
+                    warp.Group |= WarpGroup.Other;
+
+                    warps.Add(warp);
+                }
+            }
+
+            return warps;
+        }
+
+        private GhostWarp SetupWarp(EntityUid entity, MindContainerComponent mindContainer, string subGroup, Color? color, string? description)
+        {
+            var hasAnyMind = mindContainer.Mind != null;
+            var isDead = _mobState.IsDead(entity);
+            var isLeft = TryComp<SSDIndicatorComponent>(entity, out var indicator) && indicator.IsSSD && !isDead &&
+                hasAnyMind;
+
+            var metadata = Comp<MetaDataComponent>(entity);
+
+            if (!string.IsNullOrEmpty(description))
+            {
+                try
+                {
+                    var localizedDesc = Loc.GetString(description);
+                    if (localizedDesc != description)
+                        description = localizedDesc;
+                }
+                catch
+                {
+
+                }
+            }
+
+            if (string.IsNullOrEmpty(description))
+                description = metadata.EntityDescription;
+
+            var warp = new GhostWarp(GetNetEntity(entity), metadata.EntityName, subGroup, description, color);
+
+            if (isLeft)
+                warp.Group |= WarpGroup.Left;
+
+            if (HasComp<GhostComponent>(entity))
+            {
+                warp.Group |= WarpGroup.Ghost;
+            }
+            else
+            {
+                if (isDead)
+                    warp.Group |= WarpGroup.Dead;
+                else
+                    warp.Group |= WarpGroup.Alive;
+            }
+
+            warp.HasMind = hasAnyMind;
+
+            return warp;
+        }
+
+        private List<GhostWarp> GetLocationWarps()
+        {
+            var warps = new List<GhostWarp>();
             var allQuery = AllEntityQuery<WarpPointComponent>();
 
             while (allQuery.MoveNext(out var uid, out var warp))
             {
-                yield return new GhostWarp(GetNetEntity(uid), warp.Location == null ? Name(uid) : Loc.GetString(warp.Location), true);
+                if (IsHiddenFromGhostWarps(uid) || !IsValidWarpTarget(uid))
+                    continue;
+
+                var newWarp = new GhostWarp(GetNetEntity(uid), warp.Location ?? Name(uid), "", Description(uid), null);
+                warps.Add(newWarp);
             }
+
+            return warps;
         }
+        // Wormix-Edit-End
 
         private IEnumerable<GhostWarp> GetPlayerWarps(EntityUid? except = null)
         {
@@ -471,9 +609,25 @@ namespace Content.Server.Ghost
                 //WL-changes-end
 
                 if (_mobState.IsAlive(attached) || _mobState.IsCritical(attached))
-                    yield return new GhostWarp(GetNetEntity(attached), playerInfo, false);
+                    yield return new GhostWarp(GetNetEntity(attached), playerInfo, "", "", null); // Wormix
             }
         }
+
+        // Wormix-Edit-Start
+        private bool IsValidWarpTarget(EntityUid entity)
+        {
+            var transform = Transform(entity);
+            if (transform.MapID == MapId.Nullspace)
+                return false;
+
+            return true;
+        }
+
+        private bool IsHiddenFromGhostWarps(EntityUid entity)
+        {
+            return _tag.HasTag(entity, "HideFromGhostWarps");
+        }
+        // Wormix-Edit-End
 
         #endregion
 
