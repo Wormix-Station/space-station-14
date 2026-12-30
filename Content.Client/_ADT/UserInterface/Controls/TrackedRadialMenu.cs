@@ -6,10 +6,10 @@ using Robust.Shared.Timing;
 namespace Content.Client._ADT.UserInterface.Controls;
 
 [Virtual]
-public class TrackedRadialMenu : RadialMenu
+public partial class TrackedRadialMenu : RadialMenu // Wormix-Edit-Start: partial + injectable dependencies (RA0049/RA0051)
 {
-    [Dependency] private readonly IClyde _clyde = default!;
-    [Dependency] private readonly IEntityManager _entManager = default!;
+    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IEntityManager _entManager = default!;
 
     private EntityUid _trackedEntity;
 

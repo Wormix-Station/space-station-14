@@ -133,9 +133,6 @@ public sealed class FluxBarControl : Control
         handle.DrawTextureRectRegion(_markTex, markBox, markBox);
         if (_safeLimit is { } safe)
             handle.DrawLine(new(safe * Width, 0), new Vector2(safe * Width, Height), SafeLimitColor);
-
-
-        UIBox2 SizeBox(UIBox2 box) => new UIBox2(Vector2.Zero, box.Size);
     }
 
     protected override Vector2 MeasureOverride(Vector2 availableSize) => _emptyTex.Size * UIScale;

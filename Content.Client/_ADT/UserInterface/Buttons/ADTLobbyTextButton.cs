@@ -7,9 +7,9 @@ using Color = Robust.Shared.Maths.Color;
 namespace Content.Client._ADT.UserInterface.Buttons;
 
 [Virtual]
-public class ADTLobbyTextButton : TextureButton
+public partial class ADTLobbyTextButton : TextureButton // Wormix-Edit-Start: partial + injectable dependency (RA0049/RA0051)
 {
-    [Dependency] private readonly IResourceCache _resourceCache = default!;
+    [Dependency] private IResourceCache _resourceCache = default!;
 
     private readonly Font _font;
 

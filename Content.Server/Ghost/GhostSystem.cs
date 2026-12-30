@@ -673,9 +673,11 @@ namespace Content.Server.Ghost
             return true;
         }
 
+        private static readonly ProtoId<TagPrototype> HideFromGhostWarpsTag = "HideFromGhostWarps"; // Wormix
+
         private bool IsHiddenFromGhostWarps(EntityUid entity)
         {
-            return _tag.HasTag(entity, "HideFromGhostWarps");
+            return _tag.HasTag(entity, HideFromGhostWarpsTag);
         }
         // Wormix-Edit-End
 

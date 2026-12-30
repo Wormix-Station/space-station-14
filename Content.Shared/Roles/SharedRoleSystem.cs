@@ -429,7 +429,7 @@ public abstract partial class SharedRoleSystem : EntitySystem
             // Wormix-Edit-Start
             var removingMessage = new RoleRemovingEvent(mind.Owner, mind.Comp, role, Comp<MindRoleComponent>(role));
             RaiseLocalEvent(mind, removingMessage);
-            EntityManager.DeleteEntity(role);
+            Del(role); // Wormix
             // Wormix-Edit-End
         }
 

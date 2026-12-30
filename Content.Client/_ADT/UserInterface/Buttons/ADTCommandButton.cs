@@ -20,6 +20,7 @@ public class ADTCommandButton : ADTLobbyTextButton
 
     protected override void EnteredTree()
     {
+        base.EnteredTree(); // Wormix (RA0028)
         if (!CanPress())
         {
             Visible = false;

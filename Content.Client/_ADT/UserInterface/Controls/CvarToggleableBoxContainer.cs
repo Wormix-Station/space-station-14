@@ -3,9 +3,9 @@ using Robust.Shared.Configuration;
 
 namespace Content.Client._ADT.UserInterface.Controls;
 
-public sealed class CvarToggleableBoxContainer : BoxContainer
+public sealed partial class CvarToggleableBoxContainer : BoxContainer // Wormix-Edit-Start: partial + injectable dependency (RA0049/RA0051)
 {
-    [Dependency] private readonly IConfigurationManager _cfg = default!;
+    [Dependency] private IConfigurationManager _cfg = default!;
 
     private string? _cvar;
     [ViewVariables]
