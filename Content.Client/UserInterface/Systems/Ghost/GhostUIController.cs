@@ -154,6 +154,10 @@ public sealed partial class GhostUIController : UIController, IOnSystemChanged<G
         Gui.ReturnToBodyPressed -= ReturnToBody;
         Gui.GhostRolesPressed -= GhostRolesPressed;
         Gui.TargetWindow.WarpClicked -= OnWarpClicked;
+        // ADT: unsubscribe TargetWindow buttons, LoadGui subscribes them on every Load
+        Gui.TargetWindow.OnGhostnadoClicked -= OnGhostnadoClicked;
+        Gui.TargetWindow.OnWarpToRandomFollowedClicked -= OnWarpToRandomFollowedClicked;
+        Gui.TargetWindow.OnWarpToRandomClicked -= OnWarpToRandomClicked;
 
         Gui.Hide();
     }

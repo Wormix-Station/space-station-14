@@ -2,7 +2,7 @@
   id: Cargo
   name: department-Cargo
   description: department-Cargo-description
-  color: "#A46106"
+  color: "#8B5005" # ADT
   weight: -5
   roles:
   - CargoTechnician
@@ -23,7 +23,7 @@
   id: Civilian
   name: department-Civilian
   description: department-Civilian-description
-  color: "#7F7F7F"
+  color: "#8AD44A" # ADT
   weight: -4 # Lowest weight of all "regular" crew departments
   ignoreForDepartmentFallback: true
   roles:
@@ -61,7 +61,7 @@
   id: Engineering
   name: department-Engineering
   description: department-Engineering-description
-  color: "#EFB341"
+  color: "#D99A30" # ADT
   weight: -6
   roles:
   - AtmosphericTechnician
@@ -74,7 +74,7 @@
   id: Medical
   name: department-Medical
   description: department-Medical-description
-  color: "#52B4E9"
+  color: "#3FA0D6" # ADT
   weight: -7
   roles:
   - Chemist
@@ -89,7 +89,7 @@
   id: Science
   name: department-Science
   description: department-Science-description
-  color: "#D381C9"
+  color: "#B86EAA" # ADT
   weight: -8
   roles:
   - ResearchDirector
@@ -101,7 +101,7 @@
   id: Security
   name: department-Security
   description: department-Security-description
-  color: "#DE3A3A"
+  color: "#B42D2D" # ADT
   weight: -3 # Raised priority compared to most other crew departments
   roles:
   - HeadOfSecurity
@@ -141,7 +141,7 @@
   id: Silicon
   name: department-Silicon
   description: department-Silicon-description
-  color: "#D381C9"
+  color: "#B86EAA" # ADT
   weight: -9 # Displays after all regular crew departments, including Civilian, both because they're mechanically distinct and because they're subordinate to all crew by default
   roles:
   - Borg

@@ -154,13 +154,14 @@ public sealed class GhostWarpsRequestEvent : EntityEventArgs
 [Serializable, NetSerializable]
 public struct GhostWarp
 {
-    public GhostWarp(NetEntity entity, string displayName, string subGroup, string description, Color? color)
+    public GhostWarp(NetEntity entity, string displayName, string subGroup, string description, Color? color, int departmentWeight = 0)
     {
         Entity = entity;
         DisplayName = displayName;
         SubGroup = subGroup;
         Color = color;
         Description = description;
+        DepartmentWeight = departmentWeight;
     }
 
     public NetEntity Entity { get; }
@@ -170,6 +171,8 @@ public struct GhostWarp
     public string Description { get; }
 
     public Color? Color { get; }
+
+    public int DepartmentWeight { get; } // department sorting weight
 
     public WarpGroup Group { get; set; } = WarpGroup.Location;
 

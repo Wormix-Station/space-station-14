@@ -26,8 +26,6 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
         private Dictionary<string, List<GhostWarp>> _deadOther = [];
         private Dictionary<string, List<GhostWarp>> _leftOther = [];
 
-        private Dictionary<string, List<GhostWarp>> _aliveAntags = [];
-        private Dictionary<string, List<GhostWarp>> _deadAntags = []; // Отдельный словарь для мертвых антагов
         private Dictionary<string, List<GhostWarp>> _places = [];
         private Dictionary<string, List<GhostWarp>> _other = [];
 
@@ -62,8 +60,6 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
             _leftPlayers.Clear();
             _deadOther.Clear();
             _leftOther.Clear();
-            _aliveAntags.Clear();
-            _deadAntags.Clear();
             _places.Clear();
             _other.Clear();
 
@@ -84,9 +80,6 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
                 FilterLocalWarps(_alivePlayers, warp, WarpGroup.AliveDepartment);
                 FilterLocalWarps(_deadPlayers, warp, WarpGroup.DeadDepartment);
                 FilterLocalWarps(_leftPlayers, warp, WarpGroup.Left);
-
-                FilterLocalWarps(_aliveAntags, warp, WarpGroup.AliveAntag);
-                FilterLocalWarps(_deadAntags, warp, WarpGroup.DeadAntag);
 
                 FilterLocalWarps(_ghostPlayers, warp, WarpGroup.Ghost);
                 FilterLocalWarps(_other, warp, WarpGroup.AliveOther);
@@ -124,9 +117,9 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
         private void AddButtons()
         {
             // Проверяем наличие данных
-            var hasData = _aliveAntags.Count > 0 || _alivePlayers.Count > 0 ||
+            var hasData = _alivePlayers.Count > 0 ||
                           _ghostPlayers.Count > 0 || _leftPlayers.Count > 0 ||
-                          _deadPlayers.Count > 0 || _deadAntags.Count > 0 ||
+                          _deadPlayers.Count > 0 ||
                           _places.Count > 0 || _other.Count > 0 ||
                           _deadOther.Count > 0 || _leftOther.Count > 0;
 
@@ -144,8 +137,6 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
                 return;
             }
 
-            AddButtons(_aliveAntags, "ghost-teleport-menu-antagonists-label");
-            AddButtons(_deadAntags, "ghost-teleport-menu-dead-antagonists-label");
             AddButtons(_alivePlayers, "ghost-teleport-menu-alive-label");
             AddButtons(_ghostPlayers, "ghost-teleport-menu-ghosts-label");
             AddButtons(_leftPlayers, "ghost-teleport-menu-left-label", true);
@@ -182,7 +173,16 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
                 AlignContent = FlexBox.FlexAlignContent.SpaceBetween
             };
 
-            foreach (var (subCategory, warps) in sortedWarps)
+            // ADT: order department subgroups by weight (lightest priority first)
+            var sortedSubCategories = sortedWarps.OrderBy(kvp =>
+            {
+                var warps = kvp.Value;
+                if (warps == null || warps.Count == 0)
+                    return int.MaxValue;
+                return warps.Min(w => w.DepartmentWeight);
+            }).ToList();
+
+            foreach (var (subCategory, warps) in sortedSubCategories)
             {
                 if (warps.Count == 0)
                     continue;
