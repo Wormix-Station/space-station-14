@@ -1339,6 +1339,8 @@
     - MindRoleGhostRoleTeamAntagonist
     raffle:
       settings: default
+  - type: GhostVisibleAntag # ADT (ADT #3253)
+    name: ghost-role-information-SyndiCat-name
   - type: GhostTakeoverAvailable
   - type: AutoImplant
     implants:

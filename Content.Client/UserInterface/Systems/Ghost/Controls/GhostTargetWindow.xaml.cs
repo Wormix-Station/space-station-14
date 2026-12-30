@@ -23,10 +23,11 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
         private Dictionary<string, List<GhostWarp>> _deadPlayers = [];
         private Dictionary<string, List<GhostWarp>> _ghostPlayers = [];
         private Dictionary<string, List<GhostWarp>> _leftPlayers = [];
-        private Dictionary<string, List<GhostWarp>> _deadOther = [];
-        private Dictionary<string, List<GhostWarp>> _leftOther = [];
+        private Dictionary<string, List<GhostWarp>> _aliveAntags = []; // ADT (ADT #3253)
+        private Dictionary<string, List<GhostWarp>> _deadAntags = []; // ADT (ADT #3253)
 
         private Dictionary<string, List<GhostWarp>> _places = [];
+        private Dictionary<string, List<GhostWarp>> _unknown = []; // ADT (ADT #3253)
         private Dictionary<string, List<GhostWarp>> _other = [];
 
         public event Action<NetEntity>? WarpClicked;
@@ -58,17 +59,21 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
             _deadPlayers.Clear();
             _ghostPlayers.Clear();
             _leftPlayers.Clear();
-            _deadOther.Clear();
-            _leftOther.Clear();
+            _aliveAntags.Clear(); // ADT (ADT #3253)
+            _unknown.Clear(); // ADT (ADT #3253)
             _places.Clear();
-            _other.Clear();
+
+            var unknownLabel = Loc.GetString("game-ticker-unknown-role"); // ADT (ADT #3253)
 
             foreach (var warp in _originalGhostWarps)
             {
                 if (_showWithMindOnly && !warp.HasMind)
                     continue;
 
-                if (!string.IsNullOrEmpty(_searchText) && !warp.DisplayName.Contains(_searchText, StringComparison.OrdinalIgnoreCase))
+                if (!string.IsNullOrEmpty(_searchText)
+                    && !warp.DisplayName.Contains(_searchText, StringComparison.OrdinalIgnoreCase)
+                    && !warp.SubGroup.Contains(_searchText, StringComparison.OrdinalIgnoreCase) // ADT (ADT #3253)
+                    && !warp.Description.Contains(_searchText, StringComparison.OrdinalIgnoreCase)) // ADT (ADT #3253)
                     continue;
 
                 if (warp.Group == WarpGroup.Location)
@@ -77,14 +82,36 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
                     continue;
                 }
 
-                FilterLocalWarps(_alivePlayers, warp, WarpGroup.AliveDepartment);
-                FilterLocalWarps(_deadPlayers, warp, WarpGroup.DeadDepartment);
-                FilterLocalWarps(_leftPlayers, warp, WarpGroup.Left);
+                if (warp.Group.HasFlag(WarpGroup.Ghost)) // ADT-Edit-Start (ADT #3253)
+                {
+                    FilterLocalWarps(_ghostPlayers, warp, null);
+                    continue;
+                }
 
-                FilterLocalWarps(_ghostPlayers, warp, WarpGroup.Ghost);
-                FilterLocalWarps(_other, warp, WarpGroup.AliveOther);
-                FilterLocalWarps(_deadOther, warp, WarpGroup.DeadOther);
-                FilterLocalWarps(_leftOther, warp, WarpGroup.LeftOther);
+                if (warp.Group.HasFlag(WarpGroup.Antag))
+                {
+                    if (warp.Group.HasFlag(WarpGroup.Left))
+                        FilterLocalWarps(_leftPlayers, warp, null);
+                    else if (warp.Group.HasFlag(WarpGroup.Dead))
+                        FilterLocalWarps(_deadAntags, warp, null);
+                    else
+                        FilterLocalWarps(_aliveAntags, warp, null);
+                    continue;
+                }
+
+                if (warp.Group.HasFlag(WarpGroup.Department))
+                {
+                    if (warp.Group.HasFlag(WarpGroup.Left))
+                        FilterLocalWarps(_leftPlayers, warp, null);
+                    else if (warp.Group.HasFlag(WarpGroup.Dead))
+                        FilterLocalWarps(_deadPlayers, warp, null);
+                    else
+                        FilterLocalWarps(_alivePlayers, warp, null);
+                    continue;
+                }
+
+                if (warp.SubGroup == unknownLabel)
+                    FilterLocalWarps(_unknown, warp, null); // ADT-Edit-End
             }
         }
 
@@ -117,11 +144,11 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
         private void AddButtons()
         {
             // Проверяем наличие данных
-            var hasData = _alivePlayers.Count > 0 ||
+            var hasData = _aliveAntags.Count > 0 || _deadAntags.Count > 0 || // ADT (ADT #3253)
+                          _alivePlayers.Count > 0 ||
                           _ghostPlayers.Count > 0 || _leftPlayers.Count > 0 ||
                           _deadPlayers.Count > 0 ||
-                          _places.Count > 0 || _other.Count > 0 ||
-                          _deadOther.Count > 0 || _leftOther.Count > 0;
+                          _unknown.Count > 0 || _places.Count > 0;
 
             if (!hasData)
             {
@@ -137,15 +164,71 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
                 return;
             }
 
+            AddButtons(_aliveAntags, "ghost-teleport-menu-antagonists-label"); // ADT (ADT #3253)
+            AddButtons(_deadAntags, "ghost-teleport-menu-dead-antagonists-label"); // ADT (ADT #3253)
             AddButtons(_alivePlayers, "ghost-teleport-menu-alive-label");
             AddButtons(_ghostPlayers, "ghost-teleport-menu-ghosts-label");
             AddButtons(_leftPlayers, "ghost-teleport-menu-left-label", true);
             AddButtons(_deadPlayers, "ghost-teleport-menu-dead-label", true);
-            AddButtons(_deadOther, "ghost-teleport-menu-other-label", true);
-            AddButtons(_leftOther, "ghost-teleport-menu-other-label", true);
+            AddUnknownSection(); // ADT (ADT #3253)
             AddButtons(_places, "ghost-teleport-menu-locations-label", true);
-            AddButtons(_other, "ghost-teleport-menu-other-label", true);
         }
+
+        private void AddUnknownSection() // ADT-Edit-Start (ADT #3253)
+        {
+            if (_unknown.Count == 0)
+                return;
+
+            var mainContainer = new BoxContainer()
+            {
+                Orientation = BoxContainer.LayoutOrientation.Vertical,
+                HorizontalExpand = true,
+                SeparationOverride = 5
+            };
+
+            mainContainer.AddChild(CreateSectionHeader("ghost-teleport-menu-unknown-label"));
+
+            var subBox = new FlexBox()
+            {
+                AlignContent = FlexBox.FlexAlignContent.SpaceBetween
+            };
+
+            foreach (var warps in _unknown.Values)
+            foreach (var warp in warps)
+                subBox.AddChild(CreateWarpButton(warp));
+
+            mainContainer.AddChild(subBox);
+            GhostTeleportContainer.AddChild(mainContainer);
+        } // ADT-Edit-End
+
+        private Button CreateWarpButton(GhostWarp warp) // ADT-Edit-Start (ADT #3253)
+        {
+            var playerButton = new Button
+            {
+                Text = warp.DisplayName,
+                TextAlign = Label.AlignMode.Right,
+                HorizontalAlignment = HAlignment.Center,
+                VerticalAlignment = VAlignment.Center,
+                SizeFlagsStretchRatio = 1,
+                ModulateSelfOverride = warp.Color,
+                ToolTip = warp.Description,
+                TooltipDelay = 0.1f,
+                MinSize = new Vector2(150, 0),
+                ClipText = false,
+                HorizontalExpand = true,
+            };
+
+            // Уменьшаем шрифт для длинных имен
+            if (warp.DisplayName.Length > 20)
+            {
+                playerButton.Label.StyleClasses.Add("FontSizeSmall");
+            }
+
+            playerButton.Label.ModulateSelfOverride = GetTextColor(warp.Color);
+            playerButton.OnPressed += _ => WarpClicked?.Invoke(warp.Entity);
+
+            return playerButton;
+        } // ADT-Edit-End
 
         private void OnSearchTextChanged(LineEdit.LineEditEventArgs args)
         {
@@ -173,12 +256,12 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
                 AlignContent = FlexBox.FlexAlignContent.SpaceBetween
             };
 
-            // ADT: order department subgroups by weight (lightest priority first)
-            var sortedSubCategories = sortedWarps.OrderBy(kvp =>
+            // ADT: order department subgroups by weight, strongest department on top (ADT #3052)
+            var sortedSubCategories = sortedWarps.OrderByDescending(kvp =>
             {
                 var warps = kvp.Value;
                 if (warps == null || warps.Count == 0)
-                    return int.MaxValue;
+                    return int.MinValue;
                 return warps.Min(w => w.DepartmentWeight);
             }).ToList();
 
@@ -204,29 +287,7 @@ namespace Content.Client.UserInterface.Systems.Ghost.Controls
 
                 foreach (var warp in warps)
                 {
-                    var playerButton = new Button
-                    {
-                        Text = warp.DisplayName,
-                        TextAlign = Label.AlignMode.Right,
-                        HorizontalAlignment = HAlignment.Center,
-                        VerticalAlignment = VAlignment.Center,
-                        SizeFlagsStretchRatio = 1,
-                        ModulateSelfOverride = warp.Color,
-                        ToolTip = warp.Description,
-                        TooltipDelay = 0.1f,
-                        MinSize = new Vector2(150, 0), // MinSize вместо SetWidth
-                        ClipText = false,
-                        HorizontalExpand = true,
-                    };
-
-                    // Уменьшаем шрифт для длинных имен
-                    if (warp.DisplayName.Length > 20)
-                    {
-                        playerButton.Label.StyleClasses.Add("FontSizeSmall");
-                    }
-
-                    playerButton.Label.ModulateSelfOverride = GetTextColor(warp.Color);
-                    playerButton.OnPressed += _ => WarpClicked?.Invoke(warp.Entity);
+                    var playerButton = CreateWarpButton(warp); // ADT (ADT #3253)
 
                     if (!isOtherContainer)
                         subBox.AddChild(playerButton);

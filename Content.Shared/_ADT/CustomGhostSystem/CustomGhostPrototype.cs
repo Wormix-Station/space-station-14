@@ -10,7 +10,7 @@ using System.Linq;
 
 namespace Content.Shared._ADT.CustomGhostSystem;
 
-[Prototype("customGhost")]
+[Prototype]
 public sealed partial class CustomGhostPrototype : IPrototype, IInheritingPrototype
 {
     [IdDataField]

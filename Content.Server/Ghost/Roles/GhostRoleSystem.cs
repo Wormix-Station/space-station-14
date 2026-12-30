@@ -613,6 +613,11 @@ public sealed partial class GhostRoleSystem : EntitySystem
         _mindSystem.TransferTo(newMind, mob);
 
         _roleSystem.MindAddRoles(newMind.Owner, role.MindRoles, newMind.Comp);
+
+        // ADT-Edit-Start: ghost roles get their job for the ghost warp UI (ADT #3253)
+        if (role.JobProto is { } jobProto && !HasComp<GhostTakeoverAvailableComponent>(mob))
+            _roleSystem.MindAddJobRole(newMind.Owner, newMind.Comp, false, jobProto);
+        // ADT-Edit-End
     }
 
     /// <summary>

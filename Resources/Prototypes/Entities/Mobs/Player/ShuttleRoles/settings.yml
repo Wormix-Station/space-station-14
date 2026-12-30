@@ -758,6 +758,8 @@
       - MindRoleGhostRoleTeamAntagonist
       raffle:
         settings: default
+    - type: GhostVisibleAntag # ADT (ADT #3253)
+      name: ghost-role-information-syndie-soldier-teamlead-name
     - type: Loadout
       prototypes: [ SyndicateFootsoldierTeamLeaderGear ]
       roleLoadout: [ RoleSurvivalSyndicate ]
@@ -778,6 +780,8 @@
       - MindRoleGhostRoleTeamAntagonist
       raffle:
         settings: default
+    - type: GhostVisibleAntag # ADT (ADT #3253)
+      name: ghost-role-information-syndie-soldier-name
     - type: Loadout
       prototypes: [ SyndicateFootsoldierGear ]
       roleLoadout: [ RoleSurvivalSyndicate ]
@@ -816,6 +820,8 @@
       - MindRoleGhostRoleTeamAntagonist
       raffle:
         settings: default
+    - type: GhostVisibleAntag # ADT (ADT #3253)
+      name: ghost-role-information-pirate-name
     - type: Loadout
       prototypes: [ PirateScoonerAltA, PirateScoonerAltB, PirateScoonerAltC, PirateScoonerAltD ]
       roleLoadout: [ RoleSurvivalEVA ]
@@ -835,6 +841,8 @@
       - MindRoleGhostRoleTeamAntagonist
       raffle:
         settings: default
+    - type: GhostVisibleAntag # ADT (ADT #3253)
+      name: ghost-role-information-pirate-captain-name
     - type: Loadout
       prototypes: [ PirateCaptainScooner ]
       roleLoadout: [ RoleSurvivalEVA ]

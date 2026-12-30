@@ -144,6 +144,7 @@
     subtype: role-subtype-dragon
     exclusiveAntag: true
   - type: DragonRole
+  - type: GhostVisibleAntag # ADT (ADT #3253)
 
 # Ninja
 - type: entity
@@ -156,6 +157,7 @@
     subtype: role-subtype-ninja
     exclusiveAntag: true
   - type: NinjaRole
+  - type: GhostVisibleAntag # ADT (ADT #3253)
 
 # Paradox Clone
 - type: entity
@@ -180,6 +182,7 @@
     exclusiveAntag: true
     antagPrototype: Nukeops
   - type: NukeopsRole
+  - type: GhostVisibleAntag # ADT (ADT #3253)
 
 - type: entity
   parent: MindRoleNukeops
@@ -289,6 +292,7 @@
     roleType: TeamAntagonist
     subtype: role-subtype-traitor-reinforcement
     antagPrototype: GenericTeamAntagonist
+  - type: GhostVisibleAntag # ADT (ADT #3253)
 
 # Wizards
 - type: entity
@@ -301,6 +305,7 @@
     exclusiveAntag: true
     subtype: role-subtype-wizard
   - type: WizardRole
+  - type: GhostVisibleAntag # ADT (ADT #3253)
 
 # Xenoborgs
 - type: entity
@@ -314,6 +319,7 @@
     roleType: Silicon
     subtype: role-subtype-xenoborg-core
   - type: XenoborgRole
+  - type: GhostVisibleAntag # ADT (ADT #3253)
 
 - type: entity
   parent: BaseMindRoleAntag
@@ -326,6 +332,7 @@
     roleType: Silicon
     subtype: role-subtype-xenoborg
   - type: XenoborgRole
+  - type: GhostVisibleAntag # ADT (ADT #3253)
 
 # Zombie Squad
 - type: entity
@@ -339,6 +346,7 @@
     roleType: TeamAntagonist
     subtype: role-subtype-initial-infected
   - type: InitialInfectedRole
+  - type: GhostVisibleAntag # ADT (ADT #3253)
 
 - type: entity
   parent: MindRoleGhostRoleTeamAntagonistFlock
@@ -350,6 +358,7 @@
     exclusiveAntag: true
     subtype: role-subtype-zombie
   - type: ZombieRole
+  - type: GhostVisibleAntag # ADT (ADT #3253)
 
 # Changeling
 - type: entity

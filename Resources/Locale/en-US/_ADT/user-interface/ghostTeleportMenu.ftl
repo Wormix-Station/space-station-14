@@ -6,6 +6,7 @@ ghost-teleport-menu-ghosts-label = Ghosts
 ghost-teleport-menu-left-label = Left their body
 ghost-teleport-menu-locations-label = Locations and objects
 ghost-teleport-menu-other-label = Other
+ghost-teleport-menu-unknown-label = Unknown
 ghost-teleport-menu-count-label = Count
 ghost-teleport-menu-subgroup-label = {$name}: {$count}
 ghost-teleport-menu-no-targets = Nothing to show

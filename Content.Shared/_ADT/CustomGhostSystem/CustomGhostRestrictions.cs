@@ -1,6 +1,5 @@
 using Content.Shared.Players.PlayTimeTracking;
 using Content.Shared.Roles;
-using Robust.Shared.Configuration;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using System;
@@ -121,7 +120,6 @@ public sealed partial class PlaytimeJobRestriction : CustomGhostRestriction
 public sealed partial class PlaytimeDepartmentRestriction : CustomGhostRestriction
 {
     private static ISharedPlaytimeManager? _playtime = null;
-    private static IConfigurationManager? _cfg = null;
     private static IPrototypeManager? _proto = null;
 
     [DataField(required: true)]
