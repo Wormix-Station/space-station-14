@@ -7,6 +7,7 @@ using System.Linq;
 using System.Numerics;
 using System.Text;
 using Content.Client.Stylesheets;
+using Content.Client.Stylesheets.Fonts;
 using Content.Shared.Chemistry;
 using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.Components.SolutionManager;
@@ -62,7 +63,7 @@ public sealed partial class VendingMachineGridSlot
 
     private void InitializeErida()
     {
-        _nameFont = _resCache.NotoStack(size: 9);
+        _nameFont = new NotoFontFamilyStack(_resCache).GetFont(9);
         _nameLabel.FontOverride = _nameFont;
 
         // Inset by the highlight border thickness so the strip does not cover it.

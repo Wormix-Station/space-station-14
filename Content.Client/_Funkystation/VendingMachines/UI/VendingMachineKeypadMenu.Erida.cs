@@ -4,6 +4,7 @@
 // Ported from EridaGoob PR #107 (VendingMachine keypad UX)
 
 using Content.Client.Stylesheets;
+using Content.Client.Stylesheets.Fonts;
 using Robust.Client.ResourceManagement;
 using Robust.Client.UserInterface.Controls;
 
@@ -24,7 +25,7 @@ public sealed partial class VendingMachineKeypadMenu
 
     private void InitializeErida()
     {
-        _selectedNameLabel.FontOverride = _resCache.NotoStack(size: 9);
+        _selectedNameLabel.FontOverride = new NotoFontFamilyStack(_resCache).GetFont(9);
         _selectedNameLabel.SetWidth = SelectedNameWidth;
         BufferLabel.Parent?.AddChild(_selectedNameLabel);
     }
